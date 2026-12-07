@@ -1,0 +1,3 @@
+youtube-transcript-api>=1.2,<2
+yt-dlp>=2026.12
+PyYAML>=6.0

@@ -1,0 +1,39 @@
+# Doctors / channels in the PodVitals library (design doc §8.1).
+# The rest of the code never hardcodes a creator: add one here and re-run
+# `python fetcher/fetch_seed.py`.
+#
+# Fields
+#   id              stable slug, used in file paths and the database
+#   name            display name shown in the UI
+#   channel_handle  YouTube handle, without the @
+#   channel_id      UC… id; optional: fetch_seed.py looks it up from the handle
+#                   and prints it, paste it here to skip that lookup next time
+#   tags            specialty tags, used for filtering in the UI
+
+creators:
+  - id: gil_carvalho
+    name: Dr. Gil Carvalho
+    channel_handle: NutritionMadeSimple
+    channel_id: UCosmc75v-B2Dk7GWyEyFFMw
+    tags: [nutrition, cardiometabolic, supplements]
+
+  - id: michael_greger
+    name: Dr. Michael Greger
+    channel_handle: NutritionFactsOrg
+    channel_id: UCddn8dUxYdgJz3Qr5mjADtA
+    tags: [nutrition, plant-based]
+
+  # Formerly "Plant Chompers" (youtube.com/c/plantchompers).
+  # Interview format: host Chris MacAskill is not a doctor; most of what is said
+  # comes from guest researchers (e.g. Dr. Walter Willett).
+  - id: viva_longevity
+    name: Viva Longevity! (Chris MacAskill)
+    channel_handle: Viva-Longevity
+    channel_id: UCfaLzWu44t7TrOMxf5n2dYw
+    tags: [longevity, plant-based, interviews]
+
+  - id: physionic
+    name: Physionic  # TODO: presenter's name (not stated on the channel)
+    channel_handle: Physionic
+    channel_id: UCj3p_1jOCJXB_L_we-DjLbA
+    tags: [physiology, nutrition, study-analysis]
