@@ -1,0 +1,20 @@
+# PodVitals: working notes for Claude Code
+
+`Design Doc: PodVitals.md` is the source of truth. Read it before changing behaviour. When a decision changes, update the doc in the same change.
+
+## Layout
+- `fetcher/`: the only code that talks to YouTube; run locally, never in the app.
+- `scripts/build_index.py`: builds `data/podvitals.db` (SQLite + sqlite-vec). Full rebuild every time.
+- `backend/`: FastAPI. `models.py` is the single source of every shape (LLM schemas and API bodies). `chat.py` runs one turn: prep → search → answer → verify. Prompts are files in `backend/prompts/`.
+- `frontend/src/components/ui/`: shadcn components, generated; re-add with `npx shadcn add`, don't hand-edit. Our own components live in `frontend/src/features/`. `lib/types.ts` mirrors the API section of `backend/models.py`.
+
+## Rules
+- The database is read-only at runtime. SQL is fixed text with `?` parameters; LLM output is data, never SQL.
+- Never hardcode a creator: everything comes from `config/creators.yaml`.
+- Counts and agreement are computed in code, never by the model.
+- Keep it simple: no new framework or service without a reason written in the design doc.
+- Small, reviewable changes; one part per commit.
+
+## Commands
+- Backend: `uv run uvicorn backend.app:app --reload`, tests `uv run pytest`, lint `uv run ruff check .`, types `uv run mypy backend`.
+- Frontend (`frontend/`): `npm run dev` (proxies `/api` to :8000, or `PODVITALS_API`), `npm run build`, `npx tsc -b`.

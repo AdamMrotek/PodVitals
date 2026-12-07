@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PodVitals architecture</title>
+<meta name="claude:search" content="Architecture diagram of PodVitals, a chat-with-your-docs app over YouTube health video transcripts. Shows the offline ingestion and indexing flow and the runtime request path through a FastAPI container, a SQLite vector index and two LLM calls. A single wide system diagram meant to be screenshotted for a README.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: an engineer's diagram, calm and exact, made to be screenshotted into a README.
+   IDEA: a newspaper explainer graphic: two bands, offline and runtime, one path through each.
+   PICTURE: one wide SVG; the request path reads left to right, the index drops from offline into runtime.
+   COLOUR and TYPE: white ground, ink #121212, slate #2e6f8e for our code, red #e3120b for LLM calls; Inter.
+   LAYOUT: modest title, the figure at full width, caption and three short notes under it. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#e9eef1);--muted:light-dark(#5b6670,#9fb0bb);
+--band:light-dark(#f1f5f7,#16232a);--line:light-dark(#c9d5dc,#2c3e48);--code:light-dark(#2e6f8e,#7fb6d2);--codebg:light-dark(#e3ecf0,#1b3441);
+--llm:light-dark(#e3120b,#ff6b5e);--llmbg:light-dark(#fde7e6,#3a1d1b);--box:light-dark(#ffffff,#10191e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:clamp(24px,4vw,48px) max(4vw,16px)}
+h1{font-size:32px;line-height:1.05;margin:0 0 6px;letter-spacing:-0.01em;text-wrap:balance}
+.sub{color:var(--muted);margin:0 0 24px;max-width:70ch}
+figure{margin:0}
+.wrap{overflow-x:auto}
+svg{display:block;width:100%;min-width:900px;height:auto;color:var(--ink)}
+.band{fill:var(--band)}
+.cont{fill:none;stroke:var(--line);stroke-width:1.5;stroke-dasharray:6 5}
+.b{fill:var(--box);stroke:var(--line);stroke-width:1.5}
+.c{fill:var(--codebg);stroke:var(--code);stroke-width:1.5}
+.l{fill:var(--llmbg);stroke:var(--llm);stroke-width:1.5}
+.ar{fill:none;stroke:currentColor;stroke-width:1.5}
+.ar.ret{stroke:var(--code)}
+text{fill:currentColor;font-family:Inter,system-ui,sans-serif}
+.t{font-size:14px;font-weight:600}
+.d{font-size:12px;fill:var(--muted)}
+.al{font-size:11.5px;fill:var(--muted)}
+.bl{font-size:13px;font-weight:600;fill:var(--muted)}
+.num{font-weight:700}
+.tl{fill:var(--llm)}.tc{fill:var(--code)}
+figcaption{margin-top:16px;color:var(--muted);font-size:15px;max-width:80ch}
+.key{display:flex;flex-wrap:wrap;gap:8px 24px;margin:14px 0 0;padding:0;list-style:none;font-size:14px}
+.key span{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:8px}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px 32px;margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
+.notes h2{font-size:16px;margin:0 0 4px}
+.notes p{margin:0;color:var(--muted);font-size:15px}
+</style>
+</head>
+<body>
+<main>
+<h1>PodVitals architecture</h1>
+<p class="sub">Transcripts are fetched and indexed once, offline. At runtime one container answers each question in four steps; only two of them call an LLM.</p>
+
+<figure>
+<div class="wrap">
+<svg viewBox="0 0 1200 640" role="img" aria-label="Offline, a fetcher pulls YouTube transcripts into JSON files and an index script chunks and embeds them into a read-only SQLite file. At runtime the React app sends the question and chat history to FastAPI, which runs prep (small LLM), search (vector search in SQLite), answer (medium LLM) and verify (code), then returns the checked answer.">
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
+<marker id="ahc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="tc"/></marker>
+</defs>
+
+<!-- Offline band -->
+<rect class="band" x="0" y="0" width="1200" height="200" rx="10"/>
+<text class="bl" x="20" y="30">Offline, on my laptop (re-run to add videos)</text>
+
+<rect class="b" x="20" y="60" width="190" height="96" rx="8"/>
+<text class="t" x="36" y="88">YouTube</text>
+<text class="d" x="36" y="110">4 channels × 15 videos</text>
+<text class="d" x="36" y="128">18 h of speech</text>
+
+<rect class="c" x="260" y="60" width="190" height="96" rx="8"/>
+<text class="t" x="276" y="88">fetch_seed.py</text>
+<text class="d" x="276" y="110">yt-dlp: videos, chapters</text>
+<text class="d" x="276" y="128">transcript API, 2–5 s pauses</text>
+
+<rect class="b" x="500" y="60" width="190" height="96" rx="8"/>
+<text class="t" x="516" y="88">data/seed/*.json</text>
+<text class="d" x="516" y="110">timed transcript lines,</text>
+<text class="d" x="516" y="128">description, study links</text>
+
+<rect class="c" x="740" y="60" width="190" height="96" rx="8"/>
+<text class="t" x="756" y="88">build_index.py</text>
+<text class="d" x="756" y="110">clean, chunk ~2 min</text>
+<text class="d" x="756" y="128">embed with bge-small (local)</text>
+
+<rect class="c" x="980" y="60" width="200" height="96" rx="8"/>
+<text class="t" x="996" y="88">podvitals.db</text>
+<text class="d" x="996" y="110">SQLite + sqlite-vec</text>
+<text class="d" x="996" y="128">905 chunks with timestamps</text>
+
+<line class="ar" x1="210" y1="108" x2="258" y2="108" marker-end="url(#ah)"/><text class="al" x="234" y="100" text-anchor="middle">lists</text>
+<line class="ar" x1="450" y1="108" x2="498" y2="108" marker-end="url(#ah)"/><text class="al" x="474" y="100" text-anchor="middle">writes</text>
+<line class="ar" x1="690" y1="108" x2="738" y2="108" marker-end="url(#ah)"/><text class="al" x="714" y="100" text-anchor="middle">reads</text>
+<line class="ar" x1="930" y1="108" x2="978" y2="108" marker-end="url(#ah)"/><text class="al" x="954" y="100" text-anchor="middle">writes</text>
+
+<!-- index drops into the container -->
+<polyline class="ar" points="1080,156 1080,236 615,236 615,346" marker-end="url(#ah)"/>
+<text class="al" x="1070" y="228" text-anchor="end">baked into the image, opened read-only</text>
+
+<!-- Runtime band -->
+<text class="bl" x="20" y="272">Runtime</text>
+
+<rect class="b" x="20" y="340" width="190" height="96" rx="8"/>
+<text class="t" x="36" y="368">React app</text>
+<text class="d" x="36" y="390">keeps the chat, sends</text>
+<text class="d" x="36" y="408">history with each question</text>
+
+<rect class="cont" x="262" y="290" width="926" height="176" rx="10"/>
+<text class="bl" x="280" y="316">FastAPI, one container, no state</text>
+
+<rect class="l" x="290" y="348" width="180" height="96" rx="8"/>
+<text class="t" x="306" y="376"><tspan class="num tl">1</tspan>  Prep</text>
+<text class="d" x="306" y="398">question → search phrase</text>
+<text class="d" x="306" y="416">+ doctor filter (JSON)</text>
+
+<rect class="c" x="525" y="348" width="180" height="96" rx="8"/>
+<text class="t" x="541" y="376"><tspan class="num tc">2</tspan>  Search</text>
+<text class="d" x="541" y="398">bge embed, nearest chunks</text>
+<text class="d" x="541" y="416">too far → “not covered”</text>
+
+<rect class="l" x="760" y="348" width="180" height="96" rx="8"/>
+<text class="t" x="776" y="376"><tspan class="num tl">3</tspan>  Answer</text>
+<text class="d" x="776" y="398">excerpts as S1, S2…</text>
+<text class="d" x="776" y="416">strict JSON schema</text>
+
+<rect class="c" x="995" y="348" width="180" height="96" rx="8"/>
+<text class="t" x="1011" y="376"><tspan class="num tc">4</tspan>  Verify</text>
+<text class="d" x="1011" y="398">drop bad citations, check</text>
+<text class="d" x="1011" y="416">quotes, count agreement</text>
+
+<line class="ar" x1="210" y1="388" x2="288" y2="388" marker-end="url(#ah)"/>
+<text class="al" x="249" y="372" text-anchor="middle">question</text>
+<text class="al" x="249" y="406" text-anchor="middle">+ history</text>
+<line class="ar" x1="470" y1="396" x2="523" y2="396" marker-end="url(#ah)"/><text class="al" x="497" y="388" text-anchor="middle">phrase</text>
+<line class="ar" x1="705" y1="396" x2="758" y2="396" marker-end="url(#ah)"/><text class="al" x="731" y="388" text-anchor="middle">top 5</text>
+<line class="ar" x1="940" y1="396" x2="993" y2="396" marker-end="url(#ah)"/><text class="al" x="966" y="388" text-anchor="middle">draft</text>
+
+<!-- Groq, the only call that leaves the container -->
+<rect class="l" x="290" y="510" width="650" height="56" rx="8"/>
+<text class="t" x="306" y="535">Groq API</text>
+<text class="d" x="306" y="554">OpenAI SDK · gpt-oss-20b for prep · gpt-oss-120b for answers · the only outside call</text>
+<line class="ar" x1="380" y1="444" x2="380" y2="508" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<line class="ar" x1="850" y1="444" x2="850" y2="508" marker-end="url(#ah)" marker-start="url(#ah)"/>
+
+<!-- response back to the browser -->
+<polyline class="ar ret" points="1085,444 1085,610 115,610 115,438" marker-end="url(#ahc)"/>
+<text class="al" x="595" y="602" text-anchor="middle">answer + cited sources + stats + debug, and one JSON log line per question</text>
+</svg>
+</div>
+<figcaption>The question takes the runtime path left to right; the index is the only thing that crosses from offline to runtime. Stats and agreement are counted in code (step 4), never by the model.</figcaption>
+<ul class="key">
+<li><span style="background:var(--llmbg);outline:1.5px solid var(--llm)"></span>LLM call</li>
+<li><span style="background:var(--codebg);outline:1.5px solid var(--code)"></span>Our code</li>
+<li><span style="background:var(--box);outline:1.5px solid var(--line)"></span>Data or client</li>
+</ul>
+</figure>
+
+<section class="notes">
+<div><h2>Small model plans, code searches</h2><p>The prep model only fills two fields. Code drops unknown doctors and binds both as query parameters; the database never sees model text as SQL.</p></div>
+<div><h2>Stateless server</h2><p>The browser keeps the chat. Earlier excerpts are rebuilt from chunk ids with the same S# numbers, so the prompt only grows at the end and Groq’s cache reuses it.</p></div>
+<div><h2>Checked before shown</h2><p>Citations outside the context are removed, quotes not found word for word are hidden, and a doctor with no valid source is dropped.</p></div>
+</section>
+</main>
+</body>
+</html>
