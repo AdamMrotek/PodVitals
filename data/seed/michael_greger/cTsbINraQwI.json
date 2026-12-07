@@ -1,0 +1,1698 @@
+{
+ "schema_version": 2,
+ "video_id": "cTsbINraQwI",
+ "creator_id": "michael_greger",
+ "url": "https://www.youtube.com/watch?v=cTsbINraQwI",
+ "title": "Podcast: How to Lower Your LDL Cholesterol (Part 2)",
+ "published_at": "2026-11-12T12:59:59+00:00",
+ "duration_sec": 734,
+ "channel": {
+  "name": "NutritionFacts.org",
+  "id": "UCddn8dUxYdgJz3Qr5mjADtA",
+  "handle": "@NutritionFactsOrg",
+  "url": "https://www.youtube.com/channel/UCddn8dUxYdgJz3Qr5mjADtA"
+ },
+ "description": "New research on supplements and red yeast rice. This episode features audio from:\nhttps://nutritionfacts.org/video/why-i-dont-recommend-policosanol-cholesterol-lowering-supplements/\nhttps://nutritionfacts.org/video/why-i-dont-recommend-red-yeast-rice-cholesterol-lowering-supplements/\nhttps://nutritionfacts.org/video/how-to-lower-cholesterol-with-supplements-that-actually-work/\nVisit the video pages for all sources and doctor's notes related to this podcast.\n\nhttps://NutritionFacts.org\n• Subscribe: https://nutritionfacts.org/subscribe\n• Donate: https://nutritionfacts.org/donate\n• Podcast : https://nutritionfacts.org/audio\n• Books: https://nutritionfacts.org/books\n• Shop: https://drgreger.org\n• Facebook: https://www.facebook.com/NutritionFacts.org\n• Twitter: https://twitter.com/nutrition_facts\n• Instagram: https://www.instagram.com/nutrition_facts_org",
+ "links": [
+  "https://nutritionfacts.org/video/why-i-dont-recommend-policosanol-cholesterol-lowering-supplements/",
+  "https://nutritionfacts.org/video/why-i-dont-recommend-red-yeast-rice-cholesterol-lowering-supplements/",
+  "https://nutritionfacts.org/video/how-to-lower-cholesterol-with-supplements-that-actually-work/",
+  "https://NutritionFacts.org",
+  "https://nutritionfacts.org/subscribe",
+  "https://nutritionfacts.org/donate",
+  "https://nutritionfacts.org/audio",
+  "https://nutritionfacts.org/books",
+  "https://drgreger.org",
+  "https://www.facebook.com/NutritionFacts.org",
+  "https://twitter.com/nutrition_facts",
+  "https://www.instagram.com/nutrition_facts_org"
+ ],
+ "study_links": [],
+ "chapters": [
+  {
+   "start_sec": 0,
+   "end_sec": 34,
+   "title": "Introduction"
+  },
+  {
+   "start_sec": 34,
+   "end_sec": 181,
+   "title": "The truth about polycosinol"
+  },
+  {
+   "start_sec": 181,
+   "end_sec": 448,
+   "title": "Risks of red yeast rice"
+  },
+  {
+   "start_sec": 448,
+   "end_sec": 668,
+   "title": "Supplements and whole foods"
+  },
+  {
+   "start_sec": 668,
+   "end_sec": 734,
+   "title": "Podcast closing information"
+  }
+ ],
+ "tags": [],
+ "thumbnail_url": "https://i.ytimg.com/vi/cTsbINraQwI/maxresdefault.jpg",
+ "metadata_fetched_at": "2026-12-06T22:01:39+00:00",
+ "transcript": {
+  "language_code": "en",
+  "is_generated": true,
+  "fetched_at": "2026-12-06T21:50:49+00:00"
+ },
+ "snippets": [
+  {
+   "start": 0.0,
+   "duration": 4.4,
+   "text": "Have you ever felt like putting off the"
+  },
+  {
+   "start": 2.32,
+   "duration": 4.32,
+   "text": "healthy changes you need to make to your"
+  },
+  {
+   "start": 4.4,
+   "duration": 5.0,
+   "text": "diet [music] and lifestyle? Well, your"
+  },
+  {
+   "start": 6.64,
+   "duration": 5.92,
+   "text": "future self will thank you for the"
+  },
+  {
+   "start": 9.4,
+   "duration": 5.4,
+   "text": "changes you make today."
+  },
+  {
+   "start": 12.56,
+   "duration": 5.84,
+   "text": "Welcome to the Nutrition Facts podcast."
+  },
+  {
+   "start": 14.8,
+   "duration": 5.52,
+   "text": "I'm your host, Dr. Michael Greger."
+  },
+  {
+   "start": 18.4,
+   "duration": 4.08,
+   "text": "Today, we continue our series on the"
+  },
+  {
+   "start": 20.32,
+   "duration": 5.2,
+   "text": "critically important topic of how to"
+  },
+  {
+   "start": 22.48,
+   "duration": 6.2,
+   "text": "lower LDL cholesterol, the primary"
+  },
+  {
+   "start": 25.52,
+   "duration": 4.52,
+   "text": "driver of our primary killer. [music]"
+  },
+  {
+   "start": 28.68,
+   "duration": 3.52,
+   "text": "And we start with a story about a"
+  },
+  {
+   "start": 30.04,
+   "duration": 4.12,
+   "text": "dietary supplement that might lead you"
+  },
+  {
+   "start": 32.2,
+   "duration": 3.16,
+   "text": "astray. [music]"
+  },
+  {
+   "start": 34.16,
+   "duration": 3.44,
+   "text": "According to cholesterol-lowering"
+  },
+  {
+   "start": 35.36,
+   "duration": 4.56,
+   "text": "guidelines, dietary modifications are"
+  },
+  {
+   "start": 37.6,
+   "duration": 4.36,
+   "text": "the cornerstone for starting to control"
+  },
+  {
+   "start": 39.92,
+   "duration": 4.24,
+   "text": "the circulating concentrations of LDL"
+  },
+  {
+   "start": 41.96,
+   "duration": 4.68,
+   "text": "cholesterol. But what about dietary"
+  },
+  {
+   "start": 44.16,
+   "duration": 4.72,
+   "text": "supplements, so-called nutraceuticals"
+  },
+  {
+   "start": 46.64,
+   "duration": 4.12,
+   "text": "you can buy online or over-the-counter?"
+  },
+  {
+   "start": 48.88,
+   "duration": 4.44,
+   "text": "For many of them, the evidence is very"
+  },
+  {
+   "start": 50.76,
+   "duration": 5.84,
+   "text": "limited and therefore often debatable. A"
+  },
+  {
+   "start": 53.32,
+   "duration": 5.48,
+   "text": "perfect example is policosanol, a waxy"
+  },
+  {
+   "start": 56.6,
+   "duration": 4.92,
+   "text": "extract from sugarcane, that showed an"
+  },
+  {
+   "start": 58.8,
+   "duration": 4.56,
+   "text": "impressive 24% reduction in LDL"
+  },
+  {
+   "start": 61.52,
+   "duration": 4.4,
+   "text": "cholesterol over placebo, more than"
+  },
+  {
+   "start": 63.36,
+   "duration": 5.2,
+   "text": "twice as effective as phytosterols."
+  },
+  {
+   "start": 65.92,
+   "duration": 5.64,
+   "text": "Policosanol even rivaled or beat out a"
+  },
+  {
+   "start": 68.56,
+   "duration": 5.44,
+   "text": "statin drug for lowering cholesterol."
+  },
+  {
+   "start": 71.56,
+   "duration": 4.64,
+   "text": "So, if I recommend people consider"
+  },
+  {
+   "start": 74.0,
+   "duration": 5.0,
+   "text": "taking phytosterol supplements, why"
+  },
+  {
+   "start": 76.2,
+   "duration": 4.96,
+   "text": "don't I recommend policosanol, since it"
+  },
+  {
+   "start": 79.0,
+   "duration": 4.28,
+   "text": "works more than twice as well at a tiny"
+  },
+  {
+   "start": 81.16,
+   "duration": 4.64,
+   "text": "fraction of the dose and is cheaper,"
+  },
+  {
+   "start": 83.28,
+   "duration": 4.2,
+   "text": "too? Well, over 50 studies have reported"
+  },
+  {
+   "start": 85.8,
+   "duration": 5.24,
+   "text": "substantial reductions in cholesterol"
+  },
+  {
+   "start": 87.48,
+   "duration": 5.92,
+   "text": "with as little as 2 mg of policosanol."
+  },
+  {
+   "start": 91.04,
+   "duration": 4.36,
+   "text": "In contrast, it takes a thousand times"
+  },
+  {
+   "start": 93.4,
+   "duration": 4.6,
+   "text": "that dose, 2 full grams of phytosterols,"
+  },
+  {
+   "start": 95.4,
+   "duration": 4.36,
+   "text": "to have less than half the effect."
+  },
+  {
+   "start": 98.0,
+   "duration": 3.96,
+   "text": "Almost all these studies, though, were"
+  },
+  {
+   "start": 99.76,
+   "duration": 5.28,
+   "text": "sponsored by the commercial enterprise"
+  },
+  {
+   "start": 101.96,
+   "duration": 5.44,
+   "text": "in Cuba that markets policosanol."
+  },
+  {
+   "start": 105.04,
+   "duration": 5.28,
+   "text": "Independent researchers failed to"
+  },
+  {
+   "start": 107.4,
+   "duration": 5.84,
+   "text": "replicate positive outcomes, though they"
+  },
+  {
+   "start": 110.32,
+   "duration": 4.88,
+   "text": "didn't use the exact same formulation."
+  },
+  {
+   "start": 113.24,
+   "duration": 3.88,
+   "text": "So, the Cuban researchers continue to"
+  },
+  {
+   "start": 115.2,
+   "duration": 3.84,
+   "text": "claim that the efficacy is attributed to"
+  },
+  {
+   "start": 117.12,
+   "duration": 3.92,
+   "text": "the unique purity and composition of"
+  },
+  {
+   "start": 119.04,
+   "duration": 5.04,
+   "text": "their preparation."
+  },
+  {
+   "start": 121.04,
+   "duration": 5.52,
+   "text": "Okay, so this study independently tested"
+  },
+  {
+   "start": 124.08,
+   "duration": 4.92,
+   "text": "the authentic Cuban policosanol"
+  },
+  {
+   "start": 126.56,
+   "duration": 4.84,
+   "text": "preparation and it totally flopped. It"
+  },
+  {
+   "start": 129.0,
+   "duration": 5.16,
+   "text": "didn't work. They used 10 mg, which is a"
+  },
+  {
+   "start": 131.4,
+   "duration": 4.6,
+   "text": "typical dose. This independent study"
+  },
+  {
+   "start": 134.16,
+   "duration": 5.32,
+   "text": "used up to eight times that dose and saw"
+  },
+  {
+   "start": 136.0,
+   "duration": 7.16,
+   "text": "a drop in LDL between 2% and 8%."
+  },
+  {
+   "start": 139.48,
+   "duration": 6.24,
+   "text": "The problem is that the placebo also led"
+  },
+  {
+   "start": 143.16,
+   "duration": 5.28,
+   "text": "to an 8% drop, so none of the doses"
+  },
+  {
+   "start": 145.72,
+   "duration": 5.0,
+   "text": "worked compared to a sugar pill."
+  },
+  {
+   "start": 148.44,
+   "duration": 4.0,
+   "text": "The bottom line is that policosanols"
+  },
+  {
+   "start": 150.72,
+   "duration": 3.56,
+   "text": "lost their luster as"
+  },
+  {
+   "start": 152.44,
+   "duration": 3.64,
+   "text": "cholesterol-lowering agents,"
+  },
+  {
+   "start": 154.28,
+   "duration": 3.92,
+   "text": "but if you didn't know any better and"
+  },
+  {
+   "start": 156.08,
+   "duration": 4.04,
+   "text": "just check the latest meta-analysis and"
+  },
+  {
+   "start": 158.2,
+   "duration": 4.0,
+   "text": "saw the significant drop in LDL"
+  },
+  {
+   "start": 160.12,
+   "duration": 4.48,
+   "text": "cholesterol on par with statin drugs,"
+  },
+  {
+   "start": 162.2,
+   "duration": 3.92,
+   "text": "you might run out and buy some."
+  },
+  {
+   "start": 164.6,
+   "duration": 4.0,
+   "text": "You'd have to know to look at the"
+  },
+  {
+   "start": 166.12,
+   "duration": 6.36,
+   "text": "subgroup analysis,"
+  },
+  {
+   "start": 168.6,
+   "duration": 7.8,
+   "text": "and that remarkable 55-point drop in LDL"
+  },
+  {
+   "start": 172.48,
+   "duration": 6.0,
+   "text": "cholesterol turns into a big fat zero"
+  },
+  {
+   "start": 176.4,
+   "duration": 5.36,
+   "text": "when performed by researchers who hadn't"
+  },
+  {
+   "start": 178.48,
+   "duration": 5.08,
+   "text": "been paid to promote it."
+  },
+  {
+   "start": 181.76,
+   "duration": 3.64,
+   "text": "When it comes to nutritional supplements"
+  },
+  {
+   "start": 183.56,
+   "duration": 5.4,
+   "text": "and blood cholesterol, does anything"
+  },
+  {
+   "start": 185.4,
+   "duration": 5.92,
+   "text": "work? Yes, red yeast rice and"
+  },
+  {
+   "start": 188.96,
+   "duration": 4.68,
+   "text": "phytosterols work. Next, I'll explain"
+  },
+  {
+   "start": 191.32,
+   "duration": 5.32,
+   "text": "why red yeast rice is a"
+  },
+  {
+   "start": 193.64,
+   "duration": 4.56,
+   "text": "terrible idea."
+  },
+  {
+   "start": 196.64,
+   "duration": 4.2,
+   "text": "Among cholesterol-lowering dietary"
+  },
+  {
+   "start": 198.2,
+   "duration": 5.0,
+   "text": "supplements, red yeast rice extract,"
+  },
+  {
+   "start": 200.84,
+   "duration": 3.88,
+   "text": "produced by a purplish-red mold, is one"
+  },
+  {
+   "start": 203.2,
+   "duration": 3.2,
+   "text": "of the only things have been shown to"
+  },
+  {
+   "start": 204.72,
+   "duration": 4.2,
+   "text": "actually reduce the risk of"
+  },
+  {
+   "start": 206.4,
+   "duration": 5.12,
+   "text": "cardiovascular events. Based on studies"
+  },
+  {
+   "start": 208.92,
+   "duration": 4.84,
+   "text": "including more than 10,000 patients, red"
+  },
+  {
+   "start": 211.52,
+   "duration": 4.28,
+   "text": "yeast rice extract cut the risk of a"
+  },
+  {
+   "start": 213.76,
+   "duration": 3.8,
+   "text": "subsequent heart attack in half and"
+  },
+  {
+   "start": 215.8,
+   "duration": 4.24,
+   "text": "significantly decreased not just sudden"
+  },
+  {
+   "start": 217.56,
+   "duration": 5.52,
+   "text": "death, but premature death in general."
+  },
+  {
+   "start": 220.04,
+   "duration": 5.56,
+   "text": "No wonder, since it can decrease LDL"
+  },
+  {
+   "start": 223.08,
+   "duration": 4.96,
+   "text": "cholesterol by an average of 36 points,"
+  },
+  {
+   "start": 225.6,
+   "duration": 4.8,
+   "text": "comparable to what's seen with low doses"
+  },
+  {
+   "start": 228.04,
+   "duration": 4.6,
+   "text": "of cholesterol-lowering statin drugs."
+  },
+  {
+   "start": 230.4,
+   "duration": 5.96,
+   "text": "That's because it"
+  },
+  {
+   "start": 232.64,
+   "duration": 6.76,
+   "text": "is a statin drug. The mold produces"
+  },
+  {
+   "start": 236.36,
+   "duration": 5.12,
+   "text": "lovastatin, the identical compound in"
+  },
+  {
+   "start": 239.4,
+   "duration": 3.88,
+   "text": "the pill sold as Mevacor."
+  },
+  {
+   "start": 241.48,
+   "duration": 3.76,
+   "text": "In fact, that's how the drug was first"
+  },
+  {
+   "start": 243.28,
+   "duration": 4.52,
+   "text": "produced by having that exact mold make"
+  },
+  {
+   "start": 245.24,
+   "duration": 4.64,
+   "text": "it. No wonder it's lowering cholesterol"
+  },
+  {
+   "start": 247.8,
+   "duration": 4.0,
+   "text": "and saving lives."
+  },
+  {
+   "start": 249.88,
+   "duration": 4.12,
+   "text": "So, are red yeast rice supplements"
+  },
+  {
+   "start": 251.8,
+   "duration": 4.44,
+   "text": "suitable substitutes for statins?"
+  },
+  {
+   "start": 254.0,
+   "duration": 5.12,
+   "text": "Unfortunately, no. Since there's such a"
+  },
+  {
+   "start": 256.24,
+   "duration": 4.04,
+   "text": "large variability in statin content, so"
+  },
+  {
+   "start": 259.12,
+   "duration": 3.0,
+   "text": "predicting your own assuming"
+  },
+  {
+   "start": 260.28,
+   "duration": 3.64,
+   "text": "dose-related efficacy and safety is"
+  },
+  {
+   "start": 262.12,
+   "duration": 3.0,
+   "text": "practically impossible."
+  },
+  {
+   "start": 263.92,
+   "duration": 3.36,
+   "text": "For example, this study on the"
+  },
+  {
+   "start": 265.12,
+   "duration": 3.96,
+   "text": "variability and strength of red yeast"
+  },
+  {
+   "start": 267.28,
+   "duration": 4.84,
+   "text": "rice supplements purchased from the"
+  },
+  {
+   "start": 269.08,
+   "duration": 5.0,
+   "text": "mainstream retailers GNC, Walgreens,"
+  },
+  {
+   "start": 272.12,
+   "duration": 5.04,
+   "text": "Walmart, and Whole Foods,"
+  },
+  {
+   "start": 274.08,
+   "duration": 4.92,
+   "text": "researchers analyzed 28 brands of red"
+  },
+  {
+   "start": 277.16,
+   "duration": 3.64,
+   "text": "yeast rice supplements,"
+  },
+  {
+   "start": 279.0,
+   "duration": 4.52,
+   "text": "and the active ingredient lovastatin,"
+  },
+  {
+   "start": 280.8,
+   "duration": 5.44,
+   "text": "also known as monacolin K, was not"
+  },
+  {
+   "start": 283.52,
+   "duration": 5.32,
+   "text": "detected at all in two brands. And in"
+  },
+  {
+   "start": 286.24,
+   "duration": 4.72,
+   "text": "the other 26 brands, the quantity ranged"
+  },
+  {
+   "start": 288.84,
+   "duration": 3.6,
+   "text": "more than 60-fold."
+  },
+  {
+   "start": 290.96,
+   "duration": 3.12,
+   "text": "Following the manufacturers'"
+  },
+  {
+   "start": 292.44,
+   "duration": 3.92,
+   "text": "recommendations for daily servings, the"
+  },
+  {
+   "start": 294.08,
+   "duration": 4.6,
+   "text": "quantity consumed per day would range"
+  },
+  {
+   "start": 296.36,
+   "duration": 4.0,
+   "text": "more than 100-fold."
+  },
+  {
+   "start": 298.68,
+   "duration": 3.4,
+   "text": "In the United States, manufacturers"
+  },
+  {
+   "start": 300.36,
+   "duration": 3.88,
+   "text": "don't list the amount, but in Europe,"
+  },
+  {
+   "start": 302.08,
+   "duration": 5.08,
+   "text": "where they do, not a single supplement"
+  },
+  {
+   "start": 304.24,
+   "duration": 4.72,
+   "text": "matched what it said on the label. Nine"
+  },
+  {
+   "start": 307.16,
+   "duration": 3.76,
+   "text": "were lower, 24 were higher, and three"
+  },
+  {
+   "start": 308.96,
+   "duration": 4.92,
+   "text": "basically had nothing. So, in other"
+  },
+  {
+   "start": 310.92,
+   "duration": 5.24,
+   "text": "words, buyer beware. An independent US"
+  },
+  {
+   "start": 313.88,
+   "duration": 4.36,
+   "text": "laboratory recently analyzed 10 popular"
+  },
+  {
+   "start": 316.16,
+   "duration": 4.96,
+   "text": "red yeast rice products, and most didn't"
+  },
+  {
+   "start": 318.24,
+   "duration": 6.28,
+   "text": "contain any. And those results were even"
+  },
+  {
+   "start": 321.12,
+   "duration": 6.16,
+   "text": "worse than previous years. But wait,"
+  },
+  {
+   "start": 324.52,
+   "duration": 5.4,
+   "text": "what's this about 30% being contaminated"
+  },
+  {
+   "start": 327.28,
+   "duration": 4.64,
+   "text": "with a kidney toxin called citrinin,"
+  },
+  {
+   "start": 329.92,
+   "duration": 4.8,
+   "text": "exceeding the allowable safety limit by"
+  },
+  {
+   "start": 331.92,
+   "duration": 4.48,
+   "text": "65-fold?"
+  },
+  {
+   "start": 334.72,
+   "duration": 3.64,
+   "text": "The US Food and Drug Administration has"
+  },
+  {
+   "start": 336.4,
+   "duration": 4.76,
+   "text": "been warning consumers for years to"
+  },
+  {
+   "start": 338.36,
+   "duration": 5.04,
+   "text": "avoid red yeast rice products because"
+  },
+  {
+   "start": 341.16,
+   "duration": 5.08,
+   "text": "they contain kidney toxins, including"
+  },
+  {
+   "start": 343.4,
+   "duration": 4.8,
+   "text": "citrinin, type of mold toxin, which is"
+  },
+  {
+   "start": 346.24,
+   "duration": 4.0,
+   "text": "considered toxic to the kidneys, liver,"
+  },
+  {
+   "start": 348.2,
+   "duration": 4.8,
+   "text": "and fetus. Found at high levels"
+  },
+  {
+   "start": 350.24,
+   "duration": 4.36,
+   "text": "contaminating up to 80% of red yeast"
+  },
+  {
+   "start": 353.0,
+   "duration": 4.04,
+   "text": "rice product."
+  },
+  {
+   "start": 354.6,
+   "duration": 4.96,
+   "text": "Given that it's also classified as a DNA"
+  },
+  {
+   "start": 357.04,
+   "duration": 4.48,
+   "text": "damaging compound, Europe dropped the"
+  },
+  {
+   "start": 359.56,
+   "duration": 3.8,
+   "text": "maximum amount permitted in food"
+  },
+  {
+   "start": 361.52,
+   "duration": 3.16,
+   "text": "supplements down to 100 micrograms per"
+  },
+  {
+   "start": 363.36,
+   "duration": 3.44,
+   "text": "kilogram."
+  },
+  {
+   "start": 364.68,
+   "duration": 4.4,
+   "text": "37 red yeast rice supplements were"
+  },
+  {
+   "start": 366.8,
+   "duration": 5.32,
+   "text": "screened. Guess how many exceeded the"
+  },
+  {
+   "start": 369.08,
+   "duration": 5.88,
+   "text": "safety limit? 97%."
+  },
+  {
+   "start": 372.12,
+   "duration": 5.44,
+   "text": "36 out of 37. Only a single product was"
+  },
+  {
+   "start": 374.96,
+   "duration": 4.6,
+   "text": "compliant. And all of them contained the"
+  },
+  {
+   "start": 377.56,
+   "duration": 4.08,
+   "text": "toxin, even though four of the products"
+  },
+  {
+   "start": 379.56,
+   "duration": 4.96,
+   "text": "swore that they were, quote unquote,"
+  },
+  {
+   "start": 381.64,
+   "duration": 5.0,
+   "text": "citrinin free. Liars."
+  },
+  {
+   "start": 384.52,
+   "duration": 4.84,
+   "text": "The bottom line is this toxin is almost"
+  },
+  {
+   "start": 386.64,
+   "duration": 4.8,
+   "text": "always present and above safety levels."
+  },
+  {
+   "start": 389.36,
+   "duration": 3.76,
+   "text": "In Japan, there was an outbreak of"
+  },
+  {
+   "start": 391.44,
+   "duration": 3.72,
+   "text": "serious kidney problems linked to red"
+  },
+  {
+   "start": 393.12,
+   "duration": 4.96,
+   "text": "yeast rice supplement causing hundreds"
+  },
+  {
+   "start": 395.16,
+   "duration": 4.76,
+   "text": "of hospitalizations and five deaths."
+  },
+  {
+   "start": 398.08,
+   "duration": 4.04,
+   "text": "Which is particularly alarming because"
+  },
+  {
+   "start": 399.92,
+   "duration": 5.44,
+   "text": "the supplement company had evidently"
+  },
+  {
+   "start": 402.12,
+   "duration": 6.44,
+   "text": "addressed the known citrinin concern by"
+  },
+  {
+   "start": 405.36,
+   "duration": 5.24,
+   "text": "using a mold strain reportedly incapable"
+  },
+  {
+   "start": 408.56,
+   "duration": 4.52,
+   "text": "of producing citrinin. Turns out the"
+  },
+  {
+   "start": 410.6,
+   "duration": 4.04,
+   "text": "batch was contaminated by another type"
+  },
+  {
+   "start": 413.08,
+   "duration": 3.6,
+   "text": "of mold that made a different kind of"
+  },
+  {
+   "start": 414.64,
+   "duration": 3.84,
+   "text": "kidney toxin. So,"
+  },
+  {
+   "start": 416.68,
+   "duration": 4.32,
+   "text": "as far as I'm concerned, if you want to"
+  },
+  {
+   "start": 418.48,
+   "duration": 4.96,
+   "text": "take a statin drug, just take a statin"
+  },
+  {
+   "start": 421.0,
+   "duration": 3.76,
+   "text": "drug. So, by law, you know exactly how"
+  },
+  {
+   "start": 423.44,
+   "duration": 3.72,
+   "text": "much you're getting and you don't have"
+  },
+  {
+   "start": 424.76,
+   "duration": 4.6,
+   "text": "to worry about mold toxin contamination"
+  },
+  {
+   "start": 427.16,
+   "duration": 4.16,
+   "text": "issues. Modern medicine contains the"
+  },
+  {
+   "start": 429.36,
+   "duration": 3.2,
+   "text": "lots of examples of natural substances"
+  },
+  {
+   "start": 431.32,
+   "duration": 2.8,
+   "text": "whose active ingredients were"
+  },
+  {
+   "start": 432.56,
+   "duration": 4.24,
+   "text": "identified, isolated, studied,"
+  },
+  {
+   "start": 434.12,
+   "duration": 4.68,
+   "text": "standardized, and regulated to create a"
+  },
+  {
+   "start": 436.8,
+   "duration": 4.44,
+   "text": "product whose net benefits outweigh the"
+  },
+  {
+   "start": 438.8,
+   "duration": 4.64,
+   "text": "harms. Without these steps, we're left"
+  },
+  {
+   "start": 441.24,
+   "duration": 4.24,
+   "text": "relying on anecdotes, hearsay, and blind"
+  },
+  {
+   "start": 443.44,
+   "duration": 4.76,
+   "text": "faith that a substance will have its"
+  },
+  {
+   "start": 445.48,
+   "duration": 4.32,
+   "text": "desired effect."
+  },
+  {
+   "start": 448.2,
+   "duration": 3.88,
+   "text": "Finally today, the whole food"
+  },
+  {
+   "start": 449.8,
+   "duration": 4.4,
+   "text": "equivalents of some of the most powerful"
+  },
+  {
+   "start": 452.08,
+   "duration": 3.36,
+   "text": "cholesterol lowering supplements."
+  },
+  {
+   "start": 454.2,
+   "duration": 2.96,
+   "text": "Of all the cholesterol lowering"
+  },
+  {
+   "start": 455.44,
+   "duration": 4.64,
+   "text": "supplements, the best available evidence"
+  },
+  {
+   "start": 457.16,
+   "duration": 5.08,
+   "text": "is for phytosterols, which I suggested"
+  },
+  {
+   "start": 460.08,
+   "duration": 4.32,
+   "text": "trying and red yeast rice, which I"
+  },
+  {
+   "start": 462.24,
+   "duration": 4.56,
+   "text": "strongly suggested avoiding. Also"
+  },
+  {
+   "start": 464.4,
+   "duration": 4.96,
+   "text": "considered an A level of evidence is"
+  },
+  {
+   "start": 466.8,
+   "duration": 4.12,
+   "text": "viscous soluble fiber, that sticky fiber"
+  },
+  {
+   "start": 469.36,
+   "duration": 4.56,
+   "text": "that's part of the portfolio diet, which"
+  },
+  {
+   "start": 470.92,
+   "duration": 5.2,
+   "text": "recommends 20 g a day from foods like"
+  },
+  {
+   "start": 473.92,
+   "duration": 3.96,
+   "text": "oats, barley, eggplant, okra, apples,"
+  },
+  {
+   "start": 476.12,
+   "duration": 4.12,
+   "text": "oranges, or berries."
+  },
+  {
+   "start": 477.88,
+   "duration": 4.8,
+   "text": "Each serving of these foods only has a"
+  },
+  {
+   "start": 480.24,
+   "duration": 5.2,
+   "text": "few grams, so getting 20 on a daily"
+  },
+  {
+   "start": 482.68,
+   "duration": 5.28,
+   "text": "basis might be a challenge. That's where"
+  },
+  {
+   "start": 485.44,
+   "duration": 6.04,
+   "text": "psyllium can come in. Powdered psyllium"
+  },
+  {
+   "start": 487.96,
+   "duration": 5.6,
+   "text": "seed husk has more than 2 g of viscous"
+  },
+  {
+   "start": 491.48,
+   "duration": 3.72,
+   "text": "fiber per teaspoon."
+  },
+  {
+   "start": 493.56,
+   "duration": 3.4,
+   "text": "Based on dozens of randomized controlled"
+  },
+  {
+   "start": 495.2,
+   "duration": 4.4,
+   "text": "trials, psyllium, also known as"
+  },
+  {
+   "start": 496.96,
+   "duration": 6.16,
+   "text": "plantago, can reduce LDL cholesterol by"
+  },
+  {
+   "start": 499.6,
+   "duration": 6.4,
+   "text": "13 or 14 points. The psyllium husk works"
+  },
+  {
+   "start": 503.12,
+   "duration": 5.96,
+   "text": "best reducing LDL by more than 16 or 17"
+  },
+  {
+   "start": 506.0,
+   "duration": 5.64,
+   "text": "points. Dose-wise, a tablespoon a day"
+  },
+  {
+   "start": 509.08,
+   "duration": 3.56,
+   "text": "should get you about a 10% drop in LDL."
+  },
+  {
+   "start": 511.64,
+   "duration": 2.76,
+   "text": "Just make sure you follow the"
+  },
+  {
+   "start": 512.64,
+   "duration": 3.04,
+   "text": "instructions and take it with lots of"
+  },
+  {
+   "start": 514.4,
+   "duration": 3.28,
+   "text": "water."
+  },
+  {
+   "start": 515.68,
+   "duration": 3.92,
+   "text": "Though even a three or four point drop"
+  },
+  {
+   "start": 517.68,
+   "duration": 4.44,
+   "text": "in LDL could be considered clinically"
+  },
+  {
+   "start": 519.6,
+   "duration": 3.88,
+   "text": "important. Here's all the dietary"
+  },
+  {
+   "start": 522.12,
+   "duration": 3.8,
+   "text": "supplements found to lower LDL"
+  },
+  {
+   "start": 523.48,
+   "duration": 4.68,
+   "text": "cholesterol by at least 10 points."
+  },
+  {
+   "start": 525.92,
+   "duration": 4.44,
+   "text": "Bergamot appears to lead the pack."
+  },
+  {
+   "start": 528.16,
+   "duration": 4.04,
+   "text": "There's only been about a half dozen"
+  },
+  {
+   "start": 530.36,
+   "duration": 3.96,
+   "text": "studies with a few hundred people, but"
+  },
+  {
+   "start": 532.2,
+   "duration": 4.44,
+   "text": "bergamot resulted in a remarkable"
+  },
+  {
+   "start": 534.32,
+   "duration": 5.32,
+   "text": "55-point drop in LDL, thought to be"
+  },
+  {
+   "start": 536.64,
+   "duration": 5.28,
+   "text": "because it seems to act like a PCSK9"
+  },
+  {
+   "start": 539.64,
+   "duration": 5.16,
+   "text": "inhibitor. Any safety issues with"
+  },
+  {
+   "start": 541.92,
+   "duration": 4.32,
+   "text": "bergamot? Bergamot contains bergamottin,"
+  },
+  {
+   "start": 544.8,
+   "duration": 3.84,
+   "text": "which is one of the constituents of"
+  },
+  {
+   "start": 546.24,
+   "duration": 4.8,
+   "text": "grapefruit that suppresses the detox"
+  },
+  {
+   "start": 548.64,
+   "duration": 4.24,
+   "text": "enzymes in our liver and intestines,"
+  },
+  {
+   "start": 551.04,
+   "duration": 3.52,
+   "text": "potentially increasing levels of certain"
+  },
+  {
+   "start": 552.88,
+   "duration": 3.6,
+   "text": "drugs we may be taking. So if you're on"
+  },
+  {
+   "start": 554.56,
+   "duration": 3.64,
+   "text": "any medications, make sure to talk to"
+  },
+  {
+   "start": 556.48,
+   "duration": 3.44,
+   "text": "your doctor first."
+  },
+  {
+   "start": 558.2,
+   "duration": 5.32,
+   "text": "There was a report of a case of Earl"
+  },
+  {
+   "start": 559.92,
+   "duration": 6.24,
+   "text": "Grey tea intoxication. Earl Grey is just"
+  },
+  {
+   "start": 563.52,
+   "duration": 4.76,
+   "text": "black tea flavored with bergamot."
+  },
+  {
+   "start": 566.16,
+   "duration": 3.44,
+   "text": "A man was drinking a gallon a day and"
+  },
+  {
+   "start": 568.28,
+   "duration": 2.68,
+   "text": "ended up with muscle cramps and"
+  },
+  {
+   "start": 569.6,
+   "duration": 3.84,
+   "text": "twitches, thought to be due to a"
+  },
+  {
+   "start": 570.96,
+   "duration": 6.32,
+   "text": "compound called bergapten. So don't"
+  },
+  {
+   "start": 573.44,
+   "duration": 5.44,
+   "text": "drink a gallon of Earl Grey tea a day."
+  },
+  {
+   "start": 577.28,
+   "duration": 2.92,
+   "text": "Higher doses of bergamot extract"
+  },
+  {
+   "start": 578.88,
+   "duration": 3.12,
+   "text": "supplements don't necessarily have a"
+  },
+  {
+   "start": 580.2,
+   "duration": 3.64,
+   "text": "greater effect. So, if you do want to"
+  },
+  {
+   "start": 582.0,
+   "duration": 4.76,
+   "text": "try it, I would recommend the lowest"
+  },
+  {
+   "start": 583.84,
+   "duration": 5.84,
+   "text": "effective dose of 500 mg a day. Uh the"
+  },
+  {
+   "start": 586.76,
+   "duration": 5.64,
+   "text": "latest study got away with only 375 mg a"
+  },
+  {
+   "start": 589.68,
+   "duration": 4.92,
+   "text": "day, but only got half the effect."
+  },
+  {
+   "start": 592.4,
+   "duration": 5.76,
+   "text": "Artichoke extracts are next on the list."
+  },
+  {
+   "start": 594.6,
+   "duration": 5.92,
+   "text": "13 studies gave people 50 to 2,700 mg of"
+  },
+  {
+   "start": 598.16,
+   "duration": 4.92,
+   "text": "artichoke extract for a few months and"
+  },
+  {
+   "start": 600.52,
+   "duration": 4.6,
+   "text": "saw drops in LDL of 17 or 18 points."
+  },
+  {
+   "start": 603.08,
+   "duration": 5.12,
+   "text": "Again, more is not necessarily better"
+  },
+  {
+   "start": 605.12,
+   "duration": 5.32,
+   "text": "with doses under 500 mg perhaps working"
+  },
+  {
+   "start": 608.2,
+   "duration": 3.68,
+   "text": "better than higher doses. Of course,"
+  },
+  {
+   "start": 610.44,
+   "duration": 4.12,
+   "text": "this is assuming there's actually"
+  },
+  {
+   "start": 611.88,
+   "duration": 4.6,
+   "text": "artichoke in your artichoke supplement."
+  },
+  {
+   "start": 614.56,
+   "duration": 3.68,
+   "text": "One study found that only three out of"
+  },
+  {
+   "start": 616.48,
+   "duration": 3.96,
+   "text": "seven dietary artichoke supplements"
+  },
+  {
+   "start": 618.24,
+   "duration": 3.48,
+   "text": "contained as much as one of the"
+  },
+  {
+   "start": 620.44,
+   "duration": 2.52,
+   "text": "purported active ingredients you'd"
+  },
+  {
+   "start": 621.72,
+   "duration": 3.16,
+   "text": "expect."
+  },
+  {
+   "start": 622.96,
+   "duration": 3.44,
+   "text": "Another study found all sorts of issues,"
+  },
+  {
+   "start": 624.88,
+   "duration": 3.44,
+   "text": "not only lower concentrations than"
+  },
+  {
+   "start": 626.4,
+   "duration": 4.0,
+   "text": "expected, but non-disclosed fillers and"
+  },
+  {
+   "start": 628.32,
+   "duration": 3.48,
+   "text": "other plants entirely."
+  },
+  {
+   "start": 630.4,
+   "duration": 3.32,
+   "text": "That's the problem with dietary"
+  },
+  {
+   "start": 631.8,
+   "duration": 3.68,
+   "text": "supplements. They're so poorly regulated"
+  },
+  {
+   "start": 633.72,
+   "duration": 2.6,
+   "text": "it's hard to know what's actually in"
+  },
+  {
+   "start": 635.48,
+   "duration": 2.16,
+   "text": "them."
+  },
+  {
+   "start": 636.32,
+   "duration": 2.8,
+   "text": "At the very least, you should test your"
+  },
+  {
+   "start": 637.64,
+   "duration": 2.96,
+   "text": "cholesterol before and after starting a"
+  },
+  {
+   "start": 639.12,
+   "duration": 2.68,
+   "text": "purported cholesterol-lowering"
+  },
+  {
+   "start": 640.6,
+   "duration": 3.56,
+   "text": "supplement to make sure at least you're"
+  },
+  {
+   "start": 641.8,
+   "duration": 4.84,
+   "text": "getting some benefit. Ideally though,"
+  },
+  {
+   "start": 644.16,
+   "duration": 4.16,
+   "text": "we'd use the whole food. In the case of"
+  },
+  {
+   "start": 646.64,
+   "duration": 3.8,
+   "text": "artichokes, that may be 100 g of"
+  },
+  {
+   "start": 648.32,
+   "duration": 3.72,
+   "text": "artichoke hearts a day, it's about half"
+  },
+  {
+   "start": 650.44,
+   "duration": 2.76,
+   "text": "a cup."
+  },
+  {
+   "start": 652.04,
+   "duration": 3.28,
+   "text": "I think they're delicious. I could"
+  },
+  {
+   "start": 653.2,
+   "duration": 4.0,
+   "text": "totally do that. But, I hadn't been able"
+  },
+  {
+   "start": 655.32,
+   "duration": 5.0,
+   "text": "to find any canned or jarred artichoke"
+  },
+  {
+   "start": 657.2,
+   "duration": 5.96,
+   "text": "hearts without added salt. The solution?"
+  },
+  {
+   "start": 660.32,
+   "duration": 5.12,
+   "text": "Frozen. Look for no salt added artichoke"
+  },
+  {
+   "start": 663.16,
+   "duration": 5.32,
+   "text": "hearts in the frozen vegetable section"
+  },
+  {
+   "start": 665.44,
+   "duration": 5.28,
+   "text": "in your local [music] grocery store."
+  },
+  {
+   "start": 668.48,
+   "duration": 3.92,
+   "text": "Visit nutritionfacts.org/audio"
+  },
+  {
+   "start": 670.72,
+   "duration": 3.28,
+   "text": "to see all the podcast episodes with"
+  },
+  {
+   "start": 672.4,
+   "duration": 3.52,
+   "text": "descriptions that include links to their"
+  },
+  {
+   "start": 674.0,
+   "duration": 3.72,
+   "text": "[music] associated videos."
+  },
+  {
+   "start": 675.92,
+   "duration": 3.8,
+   "text": "Sources cited and other details are"
+  },
+  {
+   "start": 677.72,
+   "duration": 4.2,
+   "text": "available on each video's [music] page."
+  },
+  {
+   "start": 679.72,
+   "duration": 3.6,
+   "text": "Information about buying books, How Not"
+  },
+  {
+   "start": 681.92,
+   "duration": 2.84,
+   "text": "to Die, How Not to Diet, and [music] How"
+  },
+  {
+   "start": 683.32,
+   "duration": 3.04,
+   "text": "Not to Age is at"
+  },
+  {
+   "start": 684.76,
+   "duration": 3.52,
+   "text": "nutritionfacts.org/books"
+  },
+  {
+   "start": 686.36,
+   "duration": 6.16,
+   "text": "and all proceeds I [music] receive from"
+  },
+  {
+   "start": 688.28,
+   "duration": 7.28,
+   "text": "sales of all my books goes directly to"
+  },
+  {
+   "start": 692.52,
+   "duration": 6.28,
+   "text": "charity. Now, I've got a new book in the"
+  },
+  {
+   "start": 695.56,
+   "duration": 4.6,
+   "text": "publication pipeline, How Not to Hurt."
+  },
+  {
+   "start": 698.8,
+   "duration": 5.16,
+   "text": "It's going to be available December"
+  },
+  {
+   "start": 700.16,
+   "duration": 5.12,
+   "text": "15th, 2026. And don't forget to sign up"
+  },
+  {
+   "start": 703.96,
+   "duration": 3.88,
+   "text": "to our [music] free newsletter,"
+  },
+  {
+   "start": 705.28,
+   "duration": 4.75,
+   "text": "nutritionfacts.org/subscribe,"
+  },
+  {
+   "start": 707.84,
+   "duration": 4.08,
+   "text": "to stay updated on the latest bite-size"
+  },
+  {
+   "start": 710.03,
+   "duration": 4.45,
+   "text": "[music] videos and articles."
+  },
+  {
+   "start": 711.92,
+   "duration": 4.52,
+   "text": "Nutritionfacts.org is a science-based"
+  },
+  {
+   "start": 714.48,
+   "duration": 4.06,
+   "text": "nonprofit, and everything on the website"
+  },
+  {
+   "start": 716.44,
+   "duration": 4.2,
+   "text": "is free. There are no ads, no corporate"
+  },
+  {
+   "start": 718.54,
+   "duration": 3.78,
+   "text": "[music] sponsorships, no kickbacks."
+  },
+  {
+   "start": 720.64,
+   "duration": 3.24,
+   "text": "Strictly uncommercial, not selling"
+  },
+  {
+   "start": 722.32,
+   "duration": 3.6,
+   "text": "anything, just put it up as a public"
+  },
+  {
+   "start": 723.88,
+   "duration": 4.2,
+   "text": "service, as a labor of love, as a"
+  },
+  {
+   "start": 725.92,
+   "duration": 4.8,
+   "text": "tribute to my [music] grandmother, whose"
+  },
+  {
+   "start": 728.08,
+   "duration": 6.24,
+   "text": "own life was saved with evidence-based"
+  },
+  {
+   "start": 730.72,
+   "duration": 3.6,
+   "text": "nutrition. Thanks for listening. [music]"
+  }
+ ]
+}

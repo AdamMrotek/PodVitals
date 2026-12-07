@@ -1,0 +1,952 @@
+{
+ "schema_version": 2,
+ "video_id": "mkzyY-rS-jM",
+ "creator_id": "physionic",
+ "url": "https://www.youtube.com/watch?v=mkzyY-rS-jM",
+ "title": "New Research implicates Mitochondria in Insulin Resistance (and we can Reverse it!)",
+ "published_at": "2026-12-03T13:00:23+00:00",
+ "duration_sec": 425,
+ "channel": {
+  "name": "Physionic",
+  "id": "UCj3p_1jOCJXB_L_we-DjLbA",
+  "handle": "@Physionic",
+  "url": "https://www.youtube.com/channel/UCj3p_1jOCJXB_L_we-DjLbA"
+ },
+ "description": "*JOIN THE PHYSIONIC INSIDERS [PREMIUM CONTENT]*\nJoin the Physionic Insiders: https://links.physionic.org/video-5\n\n*HEALTH AUTONOMY [COURSE]*\nLearn to Analyze & Apply Studies for Yourself: https://bit.ly/healthautonomy\n\n*JOIN THE COMMUNITY*\nJoin my Community [It’s Free!]: https://bit.ly/PhysionicCommunity2\n\n*EMAIL LIST*\n1-2 Weekly Email of Value [It’s Free!]: http://bit.ly/2AXIzK6\n\n*HIRE ME FOR CONSULTING:* \nConsulting: https://bit.ly/3dmUl2H \n\nCreated with Biorender\n\n0:00 - Introduction\n0:19 - The Classics\n1:35 - A New Mechanism\n4:13 - Fighting Miro\n\nReferences [Funding/Conflicts are provided in the free article (found in the email list and Physionic Community Article Library)]\n**[Study 1145]** Heintz EC, Dantas WS, Taylor AL, et al. Miro1 mediates skeletal muscle insulin resistance in type 2 diabetes. *Nature Communications*. 2026;17:10702. doi:10.1038/s41467-026-77278-6.\n\n**[Study 1146]** Kirwan JP, Solomon TPJ, Wojta DM, Staten MA, Holloszy JO. Effects of 7 days of exercise training on insulin sensitivity and responsiveness in type 2 diabetes mellitus. *American Journal of Physiology – Endocrinology and Metabolism*. 2009;297:E151–E156. doi:10.1152/ajpendo.00210.2009.\n\n**[Study 1147]** Meex RCR, Schrauwen-Hinderling VB, Moonen-Kornips E, et al. Restoration of muscle mitochondrial function and metabolic flexibility in type 2 diabetes by exercise training is paralleled by increased myocellular fat storage and improved insulin sensitivity. *Diabetes*. 2010;59(3):572–579. doi:10.2337/db09-1322.\n\n**[Study 1148]** AbouAssi H, Slentz CA, Mikus CR, et al. The effects of aerobic, resistance, and combination training on insulin sensitivity and secretion in overweight adults from STRRIDE AT/RT: a randomized trial. *Journal of Applied Physiology*. 2015;118:1474–1482. doi:10.1152/japplphysiol.00509.2014.\n\n**[Study 1149]** Jacques M, Landen S, Alvarez Romero J, et al. Methylome and proteome integration in human skeletal muscle uncover group and individual responses to high-intensity interval training. *FASEB Journal*. 2023;37:e23184. doi:10.1096/fj.202300840RR.\n\nPlease use the following link to submit your critique: https://bit.ly/PhysionicCritique\n\nDisclaimer: None of the information provided by this brand is a replacement for your physician's advice. This brand is information for the sake of knowledge and the options of choice it provides, not in any way a personalized prescription. Please consult your physician before making any health related changes.",
+ "links": [
+  "https://links.physionic.org/video-5",
+  "https://bit.ly/healthautonomy",
+  "https://bit.ly/PhysionicCommunity2",
+  "http://bit.ly/2AXIzK6",
+  "https://bit.ly/3dmUl2H",
+  "https://bit.ly/PhysionicCritique"
+ ],
+ "study_links": [],
+ "chapters": [
+  {
+   "start_sec": 0,
+   "end_sec": 19,
+   "title": "Introduction"
+  },
+  {
+   "start_sec": 19,
+   "end_sec": 95,
+   "title": "The Classics"
+  },
+  {
+   "start_sec": 95,
+   "end_sec": 253,
+   "title": "A New Mechanism"
+  },
+  {
+   "start_sec": 253,
+   "end_sec": 425,
+   "title": "Fighting Miro"
+  }
+ ],
+ "tags": [],
+ "thumbnail_url": "https://i.ytimg.com/vi_webp/mkzyY-rS-jM/maxresdefault.webp",
+ "metadata_fetched_at": "2026-12-06T22:11:43+00:00",
+ "transcript": {
+  "language_code": "en",
+  "is_generated": true,
+  "fetched_at": "2026-12-06T22:11:37+00:00"
+ },
+ "snippets": [
+  {
+   "start": 0.1,
+   "duration": 5.5,
+   "text": "No gimmicks. There's a big study that"
+  },
+  {
+   "start": 2.7,
+   "duration": 5.9,
+   "text": "recently released that clearly shows a"
+  },
+  {
+   "start": 5.6,
+   "duration": 4.9,
+   "text": "new form of insulin resistance, a new"
+  },
+  {
+   "start": 8.6,
+   "duration": 4.1,
+   "text": "mechanism more like"
+  },
+  {
+   "start": 10.5,
+   "duration": 3.5,
+   "text": "has to do with your mitochondria. You"
+  },
+  {
+   "start": 12.7,
+   "duration": 3.9,
+   "text": "know that one"
+  },
+  {
+   "start": 14.0,
+   "duration": 4.9,
+   "text": "and your metabolism. The great news is"
+  },
+  {
+   "start": 16.6,
+   "duration": 4.6,
+   "text": "that we already know how to fix it and"
+  },
+  {
+   "start": 18.9,
+   "duration": 4.1,
+   "text": "it's not complicated. The traditional"
+  },
+  {
+   "start": 21.2,
+   "duration": 4.4,
+   "text": "view of insulin resistance is that your"
+  },
+  {
+   "start": 23.0,
+   "duration": 4.5,
+   "text": "cells, especially your muscle cells, but"
+  },
+  {
+   "start": 25.6,
+   "duration": 3.9,
+   "text": "certainly other tissues like your liver"
+  },
+  {
+   "start": 27.5,
+   "duration": 4.5,
+   "text": "are no longer responding to the hormone"
+  },
+  {
+   "start": 29.5,
+   "duration": 3.9,
+   "text": "insulin binding to the external insulin"
+  },
+  {
+   "start": 32.0,
+   "duration": 3.1,
+   "text": "receptors."
+  },
+  {
+   "start": 33.4,
+   "duration": 4.0,
+   "text": "Typically, your pancreas secretes"
+  },
+  {
+   "start": 35.1,
+   "duration": 4.9,
+   "text": "insulin to control elevated blood sugar"
+  },
+  {
+   "start": 37.4,
+   "duration": 5.0,
+   "text": "and that insulin travels to your cells"
+  },
+  {
+   "start": 40.0,
+   "duration": 5.0,
+   "text": "where it binds the insulin receptor. And"
+  },
+  {
+   "start": 42.4,
+   "duration": 4.8,
+   "text": "that ultimately leads to a reaction"
+  },
+  {
+   "start": 45.0,
+   "duration": 3.9,
+   "text": "within your cells. Now, I won't detail"
+  },
+  {
+   "start": 47.2,
+   "duration": 4.0,
+   "text": "all the interactions, but that"
+  },
+  {
+   "start": 48.9,
+   "duration": 5.8,
+   "text": "ultimately leads to a transport protein"
+  },
+  {
+   "start": 51.2,
+   "duration": 6.2,
+   "text": "called GLUT to embed itself into your"
+  },
+  {
+   "start": 54.7,
+   "duration": 5.6,
+   "text": "cell membrane, allowing sugar from the"
+  },
+  {
+   "start": 57.4,
+   "duration": 5.2,
+   "text": "blood into the cells to be metabolized."
+  },
+  {
+   "start": 60.3,
+   "duration": 4.9,
+   "text": "This effectively reduces blood sugar,"
+  },
+  {
+   "start": 62.6,
+   "duration": 4.9,
+   "text": "blood glucose. You can already tell from"
+  },
+  {
+   "start": 65.2,
+   "duration": 5.8,
+   "text": "that simple explanation that there's"
+  },
+  {
+   "start": 67.5,
+   "duration": 5.5,
+   "text": "plenty of complexity as so many systems"
+  },
+  {
+   "start": 71.0,
+   "duration": 3.3,
+   "text": "have to work for that blood glucose, the"
+  },
+  {
+   "start": 73.0,
+   "duration": 4.1,
+   "text": "blood sugar to be taken out of the"
+  },
+  {
+   "start": 74.3,
+   "duration": 5.4,
+   "text": "blood. If any one of those system fails"
+  },
+  {
+   "start": 77.1,
+   "duration": 5.8,
+   "text": "or is inhibited somehow, we get into"
+  },
+  {
+   "start": 79.7,
+   "duration": 5.7,
+   "text": "some deep problems. Now, imagine if the"
+  },
+  {
+   "start": 82.9,
+   "duration": 4.7,
+   "text": "insulin receptor doesn't translate the"
+  },
+  {
+   "start": 85.4,
+   "duration": 4.3,
+   "text": "signal that it's been bound by insulin"
+  },
+  {
+   "start": 87.6,
+   "duration": 5.2,
+   "text": "into the cell. Suddenly, insulin is"
+  },
+  {
+   "start": 89.7,
+   "duration": 5.3,
+   "text": "binding and well, nothing's happening."
+  },
+  {
+   "start": 92.8,
+   "duration": 5.0,
+   "text": "That's why insulin resistance is often"
+  },
+  {
+   "start": 95.0,
+   "duration": 4.8,
+   "text": "called insulin insensitivity. It's just"
+  },
+  {
+   "start": 97.8,
+   "duration": 4.3,
+   "text": "not sensitive to insulin."
+  },
+  {
+   "start": 99.8,
+   "duration": 4.9,
+   "text": "That's the classical understanding with"
+  },
+  {
+   "start": 102.1,
+   "duration": 6.9,
+   "text": "a lot of details stripped away, like the"
+  },
+  {
+   "start": 104.7,
+   "duration": 6.6,
+   "text": "signaling proteins IRS or AKT or AS160,"
+  },
+  {
+   "start": 109.0,
+   "duration": 5.1,
+   "text": "but at least you have some understanding"
+  },
+  {
+   "start": 111.3,
+   "duration": 4.4,
+   "text": "now. That insulin signaling happens at"
+  },
+  {
+   "start": 114.1,
+   "duration": 4.8,
+   "text": "the cell membrane"
+  },
+  {
+   "start": 115.7,
+   "duration": 6.79,
+   "text": "and the cytoplasm, but this new study"
+  },
+  {
+   "start": 118.9,
+   "duration": 6.09,
+   "text": "turns its to the mitochondrion, a"
+  },
+  {
+   "start": 122.49,
+   "duration": 5.8,
+   "text": "different section of your muscle cells,"
+  },
+  {
+   "start": 124.99,
+   "duration": 6.0,
+   "text": "intimately tied to metabolism. Here we"
+  },
+  {
+   "start": 128.29,
+   "duration": 6.0,
+   "text": "see a suspicious change between the"
+  },
+  {
+   "start": 130.99,
+   "duration": 6.3,
+   "text": "cells of people with strong insulin"
+  },
+  {
+   "start": 134.29,
+   "duration": 5.3,
+   "text": "resistance, mild insulin resistance, and"
+  },
+  {
+   "start": 137.29,
+   "duration": 4.4,
+   "text": "no insulin resistance. We're looking at"
+  },
+  {
+   "start": 139.59,
+   "duration": 5.7,
+   "text": "the accumulation of proteins within your"
+  },
+  {
+   "start": 141.69,
+   "duration": 5.5,
+   "text": "cells called myro one. Specifically,"
+  },
+  {
+   "start": 145.29,
+   "duration": 4.1,
+   "text": "this is called a fractionation"
+  },
+  {
+   "start": 147.19,
+   "duration": 4.0,
+   "text": "experiment, meaning that we're isolating"
+  },
+  {
+   "start": 149.39,
+   "duration": 4.5,
+   "text": "the mitochondria in the cell and then"
+  },
+  {
+   "start": 151.19,
+   "duration": 4.9,
+   "text": "measuring myro one levels. The left is"
+  },
+  {
+   "start": 153.89,
+   "duration": 4.3,
+   "text": "the myro one protein, and the right"
+  },
+  {
+   "start": 156.09,
+   "duration": 3.8,
+   "text": "graph is the gene expression that"
+  },
+  {
+   "start": 158.19,
+   "duration": 2.9,
+   "text": "precedes the myro one protein"
+  },
+  {
+   "start": 159.89,
+   "duration": 2.7,
+   "text": "production."
+  },
+  {
+   "start": 161.09,
+   "duration": 3.8,
+   "text": "The darker the splotch on the left, the"
+  },
+  {
+   "start": 162.59,
+   "duration": 4.2,
+   "text": "more myro one is present. That's in"
+  },
+  {
+   "start": 164.89,
+   "duration": 4.6,
+   "text": "non-insulin resistant people on the"
+  },
+  {
+   "start": 166.79,
+   "duration": 5.1,
+   "text": "left, overweight moderate resist insulin"
+  },
+  {
+   "start": 169.49,
+   "duration": 4.6,
+   "text": "resistant in the middle, and strongly"
+  },
+  {
+   "start": 171.89,
+   "duration": 4.0,
+   "text": "insulin resistant on the right. Clearly,"
+  },
+  {
+   "start": 174.09,
+   "duration": 3.9,
+   "text": "regardless of if you look at the gene"
+  },
+  {
+   "start": 175.89,
+   "duration": 4.4,
+   "text": "expression or the protein levels, people"
+  },
+  {
+   "start": 177.99,
+   "duration": 5.9,
+   "text": "with insulin resistance have more myro"
+  },
+  {
+   "start": 180.29,
+   "duration": 5.8,
+   "text": "one protein around their mitochondria."
+  },
+  {
+   "start": 183.89,
+   "duration": 3.8,
+   "text": "Obviously, this is just an association."
+  },
+  {
+   "start": 186.09,
+   "duration": 3.2,
+   "text": "We're just observing that there's a"
+  },
+  {
+   "start": 187.69,
+   "duration": 4.8,
+   "text": "difference, but it doesn't prove"
+  },
+  {
+   "start": 189.29,
+   "duration": 5.2,
+   "text": "anything, not even anything nefarious."
+  },
+  {
+   "start": 192.49,
+   "duration": 3.9,
+   "text": "Things start to get suspicious when we"
+  },
+  {
+   "start": 194.49,
+   "duration": 5.2,
+   "text": "do some animal experiments feeding"
+  },
+  {
+   "start": 196.39,
+   "duration": 5.4,
+   "text": "animals a well, frankly, crap diet full"
+  },
+  {
+   "start": 199.69,
+   "duration": 4.3,
+   "text": "of fat, fructose, and cholesterol mixed"
+  },
+  {
+   "start": 201.79,
+   "duration": 4.2,
+   "text": "together. If we then measure myro one"
+  },
+  {
+   "start": 203.99,
+   "duration": 4.5,
+   "text": "protein comparing the low calorie to"
+  },
+  {
+   "start": 205.99,
+   "duration": 4.8,
+   "text": "compare to a low calorie healthier diet"
+  },
+  {
+   "start": 208.49,
+   "duration": 4.0,
+   "text": "on the left there to the bad diet that I"
+  },
+  {
+   "start": 210.79,
+   "duration": 3.9,
+   "text": "just mentioned on the right side, well,"
+  },
+  {
+   "start": 212.49,
+   "duration": 4.2,
+   "text": "there's a five or sixfold difference in"
+  },
+  {
+   "start": 214.69,
+   "duration": 3.8,
+   "text": "myro one expression. Beyond that,"
+  },
+  {
+   "start": 216.69,
+   "duration": 4.6,
+   "text": "further experiments where myro one is"
+  },
+  {
+   "start": 218.49,
+   "duration": 5.9,
+   "text": "genetically forced down in muscle cells,"
+  },
+  {
+   "start": 221.29,
+   "duration": 6.0,
+   "text": "there is a significant improvement in"
+  },
+  {
+   "start": 224.39,
+   "duration": 4.5,
+   "text": "that gluco glucose uptake from the blood"
+  },
+  {
+   "start": 227.29,
+   "duration": 4.6,
+   "text": "that we discussed."
+  },
+  {
+   "start": 228.89,
+   "duration": 5.0,
+   "text": "There's plenty more on exactly how myro"
+  },
+  {
+   "start": 231.89,
+   "duration": 3.8,
+   "text": "one changes the mitochondria and the"
+  },
+  {
+   "start": 233.89,
+   "duration": 3.9,
+   "text": "intricate link that it has within our"
+  },
+  {
+   "start": 235.69,
+   "duration": 3.7,
+   "text": "cells to insulin resistance. You can get"
+  },
+  {
+   "start": 237.79,
+   "duration": 3.5,
+   "text": "all those details in my extended"
+  },
+  {
+   "start": 239.39,
+   "duration": 3.7,
+   "text": "analysis available for all Physionic"
+  },
+  {
+   "start": 241.29,
+   "duration": 3.6,
+   "text": "insiders. Link to join is in the"
+  },
+  {
+   "start": 243.09,
+   "duration": 4.9,
+   "text": "description. This all means that"
+  },
+  {
+   "start": 244.89,
+   "duration": 5.9,
+   "text": "elevated myo one on mitochondria in our"
+  },
+  {
+   "start": 247.99,
+   "duration": 4.5,
+   "text": "cells contributes to insulin resistance."
+  },
+  {
+   "start": 250.79,
+   "duration": 4.1,
+   "text": "Some things to keep in mind that we're"
+  },
+  {
+   "start": 252.49,
+   "duration": 4.2,
+   "text": "looking at a mixture of human and animal"
+  },
+  {
+   "start": 254.89,
+   "duration": 4.8,
+   "text": "research focused primarily on muscle"
+  },
+  {
+   "start": 256.69,
+   "duration": 4.8,
+   "text": "with evidence of myo one in humans, but"
+  },
+  {
+   "start": 259.69,
+   "duration": 3.7,
+   "text": "the causation evidence is coming from"
+  },
+  {
+   "start": 261.49,
+   "duration": 4.3,
+   "text": "animal and cell research."
+  },
+  {
+   "start": 263.39,
+   "duration": 5.2,
+   "text": "Have no fear, though. I know you're"
+  },
+  {
+   "start": 265.79,
+   "duration": 6.5,
+   "text": "suddenly feeling fearful. This same"
+  },
+  {
+   "start": 268.59,
+   "duration": 6.1,
+   "text": "study bridges a further gap by including"
+  },
+  {
+   "start": 272.29,
+   "duration": 7.0,
+   "text": "more human research by showing how we"
+  },
+  {
+   "start": 274.69,
+   "duration": 7.7,
+   "text": "can slash myo one levels in our cells."
+  },
+  {
+   "start": 279.29,
+   "duration": 5.3,
+   "text": "Look hither. Up top, we're measuring"
+  },
+  {
+   "start": 282.39,
+   "duration": 4.3,
+   "text": "GLUT. Remember, that's the protein that"
+  },
+  {
+   "start": 284.59,
+   "duration": 4.1,
+   "text": "allows blood glucose into the cells. We"
+  },
+  {
+   "start": 286.69,
+   "duration": 4.9,
+   "text": "want that to happen so that we can"
+  },
+  {
+   "start": 288.69,
+   "duration": 4.8,
+   "text": "reduce blood sugar glucose levels."
+  },
+  {
+   "start": 291.59,
+   "duration": 4.0,
+   "text": "Importantly, we're measuring GLUT 4."
+  },
+  {
+   "start": 293.49,
+   "duration": 4.6,
+   "text": "That's the specific protein at the cell"
+  },
+  {
+   "start": 295.59,
+   "duration": 4.7,
+   "text": "membrane, not the total levels, which"
+  },
+  {
+   "start": 298.09,
+   "duration": 4.1,
+   "text": "could be at the cell membrane where we"
+  },
+  {
+   "start": 300.29,
+   "duration": 4.3,
+   "text": "need it to be or elsewhere. Now, the"
+  },
+  {
+   "start": 302.19,
+   "duration": 5.3,
+   "text": "bottom graph, we're only going to focus"
+  },
+  {
+   "start": 304.59,
+   "duration": 4.9,
+   "text": "on myo one there. You already know which"
+  },
+  {
+   "start": 307.49,
+   "duration": 3.3,
+   "text": "direction we want that to go. Now, if"
+  },
+  {
+   "start": 309.49,
+   "duration": 3.6,
+   "text": "you're interested in some additional"
+  },
+  {
+   "start": 310.79,
+   "duration": 4.1,
+   "text": "effects of exercise on mitochondria in"
+  },
+  {
+   "start": 313.09,
+   "duration": 3.6,
+   "text": "relation to myo one, check out my"
+  },
+  {
+   "start": 314.89,
+   "duration": 3.8,
+   "text": "extended analysis for the Physionic"
+  },
+  {
+   "start": 316.69,
+   "duration": 3.2,
+   "text": "Insiders. The link to join is in the"
+  },
+  {
+   "start": 318.69,
+   "duration": 4.0,
+   "text": "description."
+  },
+  {
+   "start": 319.89,
+   "duration": 5.8,
+   "text": "The intervention here is good old"
+  },
+  {
+   "start": 322.69,
+   "duration": 5.5,
+   "text": "exercise indicated in the light blue"
+  },
+  {
+   "start": 325.69,
+   "duration": 5.0,
+   "text": "before and after exercise. Notice that"
+  },
+  {
+   "start": 328.19,
+   "duration": 5.0,
+   "text": "the GLUT 4 is doubled on the cell"
+  },
+  {
+   "start": 330.69,
+   "duration": 4.9,
+   "text": "membrane after exercise and also notice"
+  },
+  {
+   "start": 333.19,
+   "duration": 4.9,
+   "text": "that myo one is cut, especially relative"
+  },
+  {
+   "start": 335.59,
+   "duration": 4.5,
+   "text": "to those that didn't exercise. In fact,"
+  },
+  {
+   "start": 338.09,
+   "duration": 4.4,
+   "text": "we have plenty of direct evidence that"
+  },
+  {
+   "start": 340.09,
+   "duration": 4.7,
+   "text": "exercise as a whole improves insulin"
+  },
+  {
+   "start": 342.49,
+   "duration": 4.5,
+   "text": "insensitivity or insulin resistance."
+  },
+  {
+   "start": 344.79,
+   "duration": 4.5,
+   "text": "Uniquely, this main study that we've"
+  },
+  {
+   "start": 346.99,
+   "duration": 5.3,
+   "text": "been focused on is not the only one to"
+  },
+  {
+   "start": 349.29,
+   "duration": 5.5,
+   "text": "show that exercise can slash myo one."
+  },
+  {
+   "start": 352.29,
+   "duration": 5.9,
+   "text": "There are other studies measuring Rote"
+  },
+  {
+   "start": 354.79,
+   "duration": 7.2,
+   "text": "one, which is an older name for myo one."
+  },
+  {
+   "start": 358.19,
+   "duration": 3.8,
+   "text": "It is written in Sanskrit."
+  },
+  {
+   "start": 362.19,
+   "duration": 4.8,
+   "text": "And these studies confirm that exercise"
+  },
+  {
+   "start": 364.39,
+   "duration": 4.7,
+   "text": "reduces myo one as well. So, this all"
+  },
+  {
+   "start": 367.0,
+   "duration": 4.3,
+   "text": "means that exercise improves insulin"
+  },
+  {
+   "start": 369.1,
+   "duration": 4.7,
+   "text": "resistance dramatically. No surprise"
+  },
+  {
+   "start": 371.3,
+   "duration": 4.5,
+   "text": "there. But, one of the ways that it does"
+  },
+  {
+   "start": 373.8,
+   "duration": 4.1,
+   "text": "that is by reducing the accumulation of"
+  },
+  {
+   "start": 375.8,
+   "duration": 5.3,
+   "text": "an insulin resistance promoting protein"
+  },
+  {
+   "start": 377.89,
+   "duration": 5.1,
+   "text": "found on mitochondria called myro one."
+  },
+  {
+   "start": 381.1,
+   "duration": 3.4,
+   "text": "As for the specifics on the exercise,"
+  },
+  {
+   "start": 383.0,
+   "duration": 3.1,
+   "text": "the reality is"
+  },
+  {
+   "start": 384.5,
+   "duration": 4.4,
+   "text": "that if you have insulin resistance,"
+  },
+  {
+   "start": 386.1,
+   "duration": 5.1,
+   "text": "almost any exercise will have these"
+  },
+  {
+   "start": 388.89,
+   "duration": 5.0,
+   "text": "effects from resistance training to long"
+  },
+  {
+   "start": 391.19,
+   "duration": 4.3,
+   "text": "duration exercise like aerobic exercise."
+  },
+  {
+   "start": 393.89,
+   "duration": 4.2,
+   "text": "If you're keen to have evidence of a"
+  },
+  {
+   "start": 395.5,
+   "duration": 5.0,
+   "text": "system that has been shown in a small"
+  },
+  {
+   "start": 398.1,
+   "duration": 4.6,
+   "text": "study to impact myro one directly, we're"
+  },
+  {
+   "start": 400.5,
+   "duration": 5.3,
+   "text": "talking about aerobic exercise at 80 to"
+  },
+  {
+   "start": 402.69,
+   "duration": 6.7,
+   "text": "85% of maximum heart rate for a weekly"
+  },
+  {
+   "start": 405.8,
+   "duration": 5.4,
+   "text": "volume of around 250 to 300 minutes."
+  },
+  {
+   "start": 409.39,
+   "duration": 3.9,
+   "text": "There are plenty of other ways of"
+  },
+  {
+   "start": 411.19,
+   "duration": 5.6,
+   "text": "improving insulin sensitivity, combating"
+  },
+  {
+   "start": 413.3,
+   "duration": 5.1,
+   "text": "insulin resistance. I detail plenty more"
+  },
+  {
+   "start": 416.8,
+   "duration": 2.8,
+   "text": "right here."
+  },
+  {
+   "start": 418.39,
+   "duration": 4.3,
+   "text": "I hope this was fascinating and"
+  },
+  {
+   "start": 419.6,
+   "duration": 6.9,
+   "text": "informative. How cool is science, eh?"
+  },
+  {
+   "start": 422.69,
+   "duration": 3.8,
+   "text": "Catch you in the next one. Tootles."
+  }
+ ]
+}

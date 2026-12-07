@@ -1,0 +1,892 @@
+{
+ "schema_version": 2,
+ "video_id": "WftKkLzq-d8",
+ "creator_id": "physionic",
+ "url": "https://www.youtube.com/watch?v=WftKkLzq-d8",
+ "title": "Creatine may help more than we thought - New Study",
+ "published_at": "2026-11-19T13:00:22+00:00",
+ "duration_sec": 389,
+ "channel": {
+  "name": "Physionic",
+  "id": "UCj3p_1jOCJXB_L_we-DjLbA",
+  "handle": "@Physionic",
+  "url": "https://www.youtube.com/channel/UCj3p_1jOCJXB_L_we-DjLbA"
+ },
+ "description": "*JOIN THE PHYSIONIC INSIDERS [PREMIUM CONTENT]*\nJoin the Physionic Insiders: https://links.physionic.org/video-1\n\n*HEALTH AUTONOMY [COURSE]*\nLearn to Analyze & Apply Studies for Yourself: https://bit.ly/healthautonomy\n\n*JOIN THE COMMUNITY*\nJoin my Community [It’s Free!]: https://bit.ly/PhysionicCommunity2\n\n*EMAIL LIST*\n1-2 Weekly Email of Value [It’s Free!]: http://bit.ly/2AXIzK6\n\n*HIRE ME FOR CONSULTING:* \nConsulting: https://bit.ly/3dmUl2H \n\nCreated with Biorender\n\n0:00 - Introduction\n0:21 - Just Creatine being Creatine\n2:40 - I’m looking for Consistency in a Relationship\n\nReferences [Funding/Conflicts are provided in the free article (found in the email list and Physionic Community Article Library)]\n[Study 1133] Chun J, Liu Y, Kibler GL, et al. Effects of creatine supplementation with and without exercise and diet intervention on body composition, cognitive function, and markers of health in middle-aged and older adults. Journal of the International Society of Sports Nutrition. 2026;23(suppl 1):2716273.\n\n[Study 1134] Gotshalk LA, Volek JS, Staron RS, Denegar CR, Hagerman FC, Kraemer WJ. Creatine supplementation improves muscular performance in older men. Medicine & Science in Sports & Exercise. 2002;34(3):537–543.\n\n[Study 1135] Chami J, Candow DG. Effect of creatine supplementation dosing strategies on aging muscle performance. Journal of Nutrition, Health & Aging. 2019;23(3):281–285.\n\n[Study 435] Desai I, Pandit A, Smith-Ryan AE, et al. The effect of creatine supplementation on lean body mass with and without resistance training. Nutrients. 2025;17(6):1081.\n\n[Study 1136] Stout JR, Graves BS, Cramer JT, Goldstein ER, Costa PB, Smith AE, Walter AA. Effects of creatine supplementation on the onset of neuromuscular fatigue threshold and muscle strength in elderly men and women (64–86 years). Journal of Nutrition, Health & Aging. 2007;11(6):459–464.\n\n[3] Gotshalk LA, Kraemer WJ, Mendonca MA, et al. Creatine supplementation improves muscular performance in older women. European Journal of Applied Physiology. 2008;102(2):223–231.\n\nPlease use the following link to submit your critique: https://bit.ly/PhysionicCritique\n\nDisclaimer: None of the information provided by this brand is a replacement for your physician's advice. This brand is information for the sake of knowledge and the options of choice it provides, not in any way a personalized prescription. Please consult your physician before making any health related changes",
+ "links": [
+  "https://links.physionic.org/video-1",
+  "https://bit.ly/healthautonomy",
+  "https://bit.ly/PhysionicCommunity2",
+  "http://bit.ly/2AXIzK6",
+  "https://bit.ly/3dmUl2H",
+  "https://bit.ly/PhysionicCritique"
+ ],
+ "study_links": [],
+ "chapters": [
+  {
+   "start_sec": 0,
+   "end_sec": 21,
+   "title": "Introduction"
+  },
+  {
+   "start_sec": 21,
+   "end_sec": 160,
+   "title": "Just Creatine being Creatine"
+  },
+  {
+   "start_sec": 160,
+   "end_sec": 389,
+   "title": "I’m looking for Consistency in a Relationship"
+  }
+ ],
+ "tags": [],
+ "thumbnail_url": "https://i.ytimg.com/vi_webp/WftKkLzq-d8/maxresdefault.webp",
+ "metadata_fetched_at": "2026-12-06T22:12:24+00:00",
+ "transcript": {
+  "language_code": "en",
+  "is_generated": true,
+  "fetched_at": "2026-12-06T22:12:17+00:00"
+ },
+ "snippets": [
+  {
+   "start": 0.1,
+   "duration": 4.5,
+   "text": "Creatine has been all the rage of late."
+  },
+  {
+   "start": 2.8,
+   "duration": 4.5,
+   "text": "Although there have been hundreds of"
+  },
+  {
+   "start": 4.6,
+   "duration": 4.9,
+   "text": "studies on it for decades at this point."
+  },
+  {
+   "start": 7.3,
+   "duration": 4.8,
+   "text": "The thing is, creatine has mostly been"
+  },
+  {
+   "start": 9.5,
+   "duration": 6.2,
+   "text": "studied in the context of exercise. Now,"
+  },
+  {
+   "start": 12.1,
+   "duration": 7.6,
+   "text": "new research using new doses has started"
+  },
+  {
+   "start": 15.7,
+   "duration": 6.1,
+   "text": "to turn the long eye of Sauron to find"
+  },
+  {
+   "start": 19.7,
+   "duration": 5.3,
+   "text": "the benefits of creatine even when we"
+  },
+  {
+   "start": 21.8,
+   "duration": 5.7,
+   "text": "don't exercise. This study had a clever"
+  },
+  {
+   "start": 25.0,
+   "duration": 5.0,
+   "text": "design. They still study people who"
+  },
+  {
+   "start": 27.5,
+   "duration": 4.7,
+   "text": "exercised, but they also included people"
+  },
+  {
+   "start": 30.0,
+   "duration": 5.2,
+   "text": "who didn't. As a randomized"
+  },
+  {
+   "start": 32.2,
+   "duration": 5.4,
+   "text": "placebo-controlled trial, these four"
+  },
+  {
+   "start": 35.2,
+   "duration": 4.2,
+   "text": "arms of the trial make for some"
+  },
+  {
+   "start": 37.6,
+   "duration": 5.8,
+   "text": "fascinating comparisons because it"
+  },
+  {
+   "start": 39.4,
+   "duration": 6.9,
+   "text": "answers two graded questions. One, does"
+  },
+  {
+   "start": 43.4,
+   "duration": 6.7,
+   "text": "creatine help even without exercise? And"
+  },
+  {
+   "start": 46.3,
+   "duration": 6.0,
+   "text": "two, how much more benefit do we achieve"
+  },
+  {
+   "start": 50.1,
+   "duration": 4.7,
+   "text": "from creatine when we stack it with"
+  },
+  {
+   "start": 52.3,
+   "duration": 4.5,
+   "text": "exercise? Well, we have muscle strength"
+  },
+  {
+   "start": 54.8,
+   "duration": 3.6,
+   "text": "measures that paint a pretty"
+  },
+  {
+   "start": 56.8,
+   "duration": 2.8,
+   "text": "mind-blowing"
+  },
+  {
+   "start": 58.4,
+   "duration": 3.8,
+   "text": "picture."
+  },
+  {
+   "start": 59.6,
+   "duration": 4.8,
+   "text": "It's simple to read. If the lines go up,"
+  },
+  {
+   "start": 62.2,
+   "duration": 5.0,
+   "text": "that's more strength. The horizontal"
+  },
+  {
+   "start": 64.4,
+   "duration": 5.1,
+   "text": "axis is the baseline, so six weeks and"
+  },
+  {
+   "start": 67.2,
+   "duration": 4.7,
+   "text": "12 weeks, and the colored lines are the"
+  },
+  {
+   "start": 69.5,
+   "duration": 4.7,
+   "text": "creatine supplemented groups. The sad"
+  },
+  {
+   "start": 71.9,
+   "duration": 4.2,
+   "text": "gray lines are the non-supplemented. The"
+  },
+  {
+   "start": 74.2,
+   "duration": 5.0,
+   "text": "darker the line, the exercise was"
+  },
+  {
+   "start": 76.1,
+   "duration": 5.6,
+   "text": "included. Note how three different lines"
+  },
+  {
+   "start": 79.2,
+   "duration": 5.2,
+   "text": "went up. That's both exercise conditions"
+  },
+  {
+   "start": 81.7,
+   "duration": 5.3,
+   "text": "and the creatine alone condition. In"
+  },
+  {
+   "start": 84.4,
+   "duration": 5.7,
+   "text": "plain language, this points to creatine"
+  },
+  {
+   "start": 87.0,
+   "duration": 5.2,
+   "text": "having a substantial muscle strength"
+  },
+  {
+   "start": 90.1,
+   "duration": 5.8,
+   "text": "benefit"
+  },
+  {
+   "start": 92.2,
+   "duration": 6.5,
+   "text": "independent of exercise. In fact, to"
+  },
+  {
+   "start": 95.9,
+   "duration": 5.4,
+   "text": "answer the second question, there is no"
+  },
+  {
+   "start": 98.7,
+   "duration": 4.6,
+   "text": "detected benefit of exercise over"
+  },
+  {
+   "start": 101.3,
+   "duration": 4.2,
+   "text": "creatine."
+  },
+  {
+   "start": 103.3,
+   "duration": 4.6,
+   "text": "So, now"
+  },
+  {
+   "start": 105.5,
+   "duration": 6.0,
+   "text": "I can label this video as forget"
+  },
+  {
+   "start": 107.9,
+   "duration": 5.4,
+   "text": "exercise. Creatine is a magic exercise"
+  },
+  {
+   "start": 111.5,
+   "duration": 3.2,
+   "text": "pill or I don't know, something like"
+  },
+  {
+   "start": 113.3,
+   "duration": 5.1,
+   "text": "that. What do you think?"
+  },
+  {
+   "start": 114.7,
+   "duration": 5.17,
+   "text": "Maybe I could add a shocked expression"
+  },
+  {
+   "start": 118.4,
+   "duration": 3.19,
+   "text": "like I'm discovering"
+  },
+  {
+   "start": 119.87,
+   "duration": 3.73,
+   "text": "[laughter] like I'm discovering new and"
+  },
+  {
+   "start": 121.59,
+   "duration": 4.2,
+   "text": "edit myself in a lab. I don't know,"
+  },
+  {
+   "start": 123.59,
+   "duration": 5.1,
+   "text": "something that get the juices flowing in"
+  },
+  {
+   "start": 125.79,
+   "duration": 5.4,
+   "text": "the brain. Okay, okay, let's let's roll"
+  },
+  {
+   "start": 128.69,
+   "duration": 4.5,
+   "text": "this back a bit. This was one measure"
+  },
+  {
+   "start": 131.19,
+   "duration": 3.4,
+   "text": "and it was not true for some other"
+  },
+  {
+   "start": 133.19,
+   "duration": 3.9,
+   "text": "measures. For example, the same"
+  },
+  {
+   "start": 134.59,
+   "duration": 4.8,
+   "text": "experiment but looking at leg strength,"
+  },
+  {
+   "start": 137.09,
+   "duration": 4.9,
+   "text": "creatine had a notable benefit, but it"
+  },
+  {
+   "start": 139.39,
+   "duration": 4.6,
+   "text": "was not as powerful as exercise and"
+  },
+  {
+   "start": 141.99,
+   "duration": 4.1,
+   "text": "creatine together. Several other"
+  },
+  {
+   "start": 143.99,
+   "duration": 3.9,
+   "text": "measures also didn't improve"
+  },
+  {
+   "start": 146.09,
+   "duration": 3.7,
+   "text": "appreciably. There's also some"
+  },
+  {
+   "start": 147.89,
+   "duration": 4.2,
+   "text": "statistical weaknesses to the"
+  },
+  {
+   "start": 149.79,
+   "duration": 4.9,
+   "text": "comparisons. So, unlike what I just"
+  },
+  {
+   "start": 152.09,
+   "duration": 4.5,
+   "text": "said, the results are less consistent"
+  },
+  {
+   "start": 154.69,
+   "duration": 3.8,
+   "text": "than we'd want. Though they still lean"
+  },
+  {
+   "start": 156.59,
+   "duration": 3.3,
+   "text": "toward creatine having an independent"
+  },
+  {
+   "start": 158.49,
+   "duration": 3.3,
+   "text": "muscle strength effect, which is pretty"
+  },
+  {
+   "start": 159.89,
+   "duration": 4.2,
+   "text": "cool. Much like a healthy relationship"
+  },
+  {
+   "start": 161.79,
+   "duration": 3.5,
+   "text": "though, we want consistency"
+  },
+  {
+   "start": 164.09,
+   "duration": 3.9,
+   "text": "unless you're one of those people that"
+  },
+  {
+   "start": 165.29,
+   "duration": 5.0,
+   "text": "really thrives on drama. As usual, I"
+  },
+  {
+   "start": 167.99,
+   "duration": 5.0,
+   "text": "looked at the literature to see if this"
+  },
+  {
+   "start": 170.29,
+   "duration": 5.2,
+   "text": "study that's hot off the press really is"
+  },
+  {
+   "start": 172.99,
+   "duration": 4.5,
+   "text": "the only one as it seems to be discussed"
+  },
+  {
+   "start": 175.49,
+   "duration": 3.4,
+   "text": "on social media right now. And guess"
+  },
+  {
+   "start": 177.49,
+   "duration": 3.7,
+   "text": "what?"
+  },
+  {
+   "start": 178.89,
+   "duration": 4.0,
+   "text": "Not even close. There are multiple"
+  },
+  {
+   "start": 181.19,
+   "duration": 4.4,
+   "text": "studies that have looked at creatine's"
+  },
+  {
+   "start": 182.89,
+   "duration": 4.7,
+   "text": "independent effects. The novelty of this"
+  },
+  {
+   "start": 185.59,
+   "duration": 3.6,
+   "text": "new study is that it's a longer study"
+  },
+  {
+   "start": 187.59,
+   "duration": 3.4,
+   "text": "and they incorporated many more measures"
+  },
+  {
+   "start": 189.19,
+   "duration": 3.7,
+   "text": "like brain measurements, reaction time,"
+  },
+  {
+   "start": 190.99,
+   "duration": 3.5,
+   "text": "and much more of that."
+  },
+  {
+   "start": 192.89,
+   "duration": 3.4,
+   "text": "I'm covering those details in my"
+  },
+  {
+   "start": 194.49,
+   "duration": 3.3,
+   "text": "extended analysis available for"
+  },
+  {
+   "start": 196.29,
+   "duration": 3.6,
+   "text": "Physiqonomics insiders. If you're"
+  },
+  {
+   "start": 197.79,
+   "duration": 5.9,
+   "text": "interested, the link to join is in the"
+  },
+  {
+   "start": 199.89,
+   "duration": 7.4,
+   "text": "description. Then our next question is,"
+  },
+  {
+   "start": 203.69,
+   "duration": 4.9,
+   "text": "do these results hold up? The answer is"
+  },
+  {
+   "start": 207.29,
+   "duration": 3.4,
+   "text": "yes."
+  },
+  {
+   "start": 208.59,
+   "duration": 4.6,
+   "text": "A little bit of no, a little bit of yes."
+  },
+  {
+   "start": 210.69,
+   "duration": 5.0,
+   "text": "This study found no benefit of creatine,"
+  },
+  {
+   "start": 213.19,
+   "duration": 4.6,
+   "text": "but that study wasn't looking at muscle"
+  },
+  {
+   "start": 215.69,
+   "duration": 4.1,
+   "text": "strength, only lean mass, of which"
+  },
+  {
+   "start": 217.79,
+   "duration": 3.8,
+   "text": "muscle mass is only a part. Another"
+  },
+  {
+   "start": 219.79,
+   "duration": 4.7,
+   "text": "study also showed no effect, but that"
+  },
+  {
+   "start": 221.59,
+   "duration": 5.0,
+   "text": "study suffered from a big methodological"
+  },
+  {
+   "start": 224.49,
+   "duration": 4.8,
+   "text": "issue in that it did not reach something"
+  },
+  {
+   "start": 226.59,
+   "duration": 4.9,
+   "text": "called statistical power"
+  },
+  {
+   "start": 229.29,
+   "duration": 4.7,
+   "text": "as they needed 42 participants to"
+  },
+  {
+   "start": 231.49,
+   "duration": 4.8,
+   "text": "potentially detect a moderate effect and"
+  },
+  {
+   "start": 233.99,
+   "duration": 4.7,
+   "text": "ended the study with only 33"
+  },
+  {
+   "start": 236.29,
+   "duration": 4.2,
+   "text": "participants, which is a big hit,"
+  },
+  {
+   "start": 238.69,
+   "duration": 4.7,
+   "text": "limiting the study's ability to detect"
+  },
+  {
+   "start": 240.49,
+   "duration": 5.7,
+   "text": "an effect if there is one. So, that's"
+  },
+  {
+   "start": 243.39,
+   "duration": 6.0,
+   "text": "two studies that either quasi assess it"
+  },
+  {
+   "start": 246.19,
+   "duration": 5.3,
+   "text": "or have issues. What about the others?"
+  },
+  {
+   "start": 249.39,
+   "duration": 4.0,
+   "text": "All of them showed creatine independent"
+  },
+  {
+   "start": 251.49,
+   "duration": 3.8,
+   "text": "benefits on the main measure of"
+  },
+  {
+   "start": 253.39,
+   "duration": 3.9,
+   "text": "interest, strength."
+  },
+  {
+   "start": 255.29,
+   "duration": 3.9,
+   "text": "As just one example, you can see that"
+  },
+  {
+   "start": 257.29,
+   "duration": 4.1,
+   "text": "the creatine group experienced a slight"
+  },
+  {
+   "start": 259.19,
+   "duration": 4.7,
+   "text": "increase in strength in both bench press"
+  },
+  {
+   "start": 261.39,
+   "duration": 4.6,
+   "text": "and the squat. Two very similar"
+  },
+  {
+   "start": 263.89,
+   "duration": 3.8,
+   "text": "exercises, if not identical, to what we"
+  },
+  {
+   "start": 265.99,
+   "duration": 3.9,
+   "text": "discussed earlier. These benefits were"
+  },
+  {
+   "start": 267.69,
+   "duration": 3.9,
+   "text": "not seen in the placebo. I would like to"
+  },
+  {
+   "start": 269.89,
+   "duration": 4.1,
+   "text": "mention that this particular study was"
+  },
+  {
+   "start": 271.59,
+   "duration": 4.8,
+   "text": "in people in their 60s and 70s. It"
+  },
+  {
+   "start": 273.99,
+   "duration": 4.7,
+   "text": "included only men."
+  },
+  {
+   "start": 276.39,
+   "duration": 5.7,
+   "text": "But there was a follow-up study done in"
+  },
+  {
+   "start": 278.69,
+   "duration": 5.9,
+   "text": "women only that confirmed these results."
+  },
+  {
+   "start": 282.09,
+   "duration": 4.2,
+   "text": "Full disclosure, I could not get access"
+  },
+  {
+   "start": 284.59,
+   "duration": 3.5,
+   "text": "to this full study. So, that"
+  },
+  {
+   "start": 286.29,
+   "duration": 3.9,
+   "text": "interpretation is based on the abstract"
+  },
+  {
+   "start": 288.09,
+   "duration": 4.6,
+   "text": "alone. These kinds of results are"
+  },
+  {
+   "start": 290.19,
+   "duration": 4.8,
+   "text": "confirmed in other studies looking at"
+  },
+  {
+   "start": 292.69,
+   "duration": 5.2,
+   "text": "people in their 70s as well."
+  },
+  {
+   "start": 294.99,
+   "duration": 4.7,
+   "text": "A few years back now, I wrote a book on"
+  },
+  {
+   "start": 297.89,
+   "duration": 3.6,
+   "text": "creatine. It's an e-book. I don't sell"
+  },
+  {
+   "start": 299.69,
+   "duration": 3.0,
+   "text": "it anymore except I offer it to"
+  },
+  {
+   "start": 301.49,
+   "duration": 3.1,
+   "text": "Physiqonomics Insiders if you're"
+  },
+  {
+   "start": 302.69,
+   "duration": 4.1,
+   "text": "interested. Also happy to discuss this"
+  },
+  {
+   "start": 304.59,
+   "duration": 3.9,
+   "text": "stuff in my weekly live sessions I do"
+  },
+  {
+   "start": 306.79,
+   "duration": 4.6,
+   "text": "with the Insiders. As usual, the link to"
+  },
+  {
+   "start": 308.49,
+   "duration": 4.8,
+   "text": "join is in the description. Now,"
+  },
+  {
+   "start": 311.39,
+   "duration": 3.6,
+   "text": "this all means that the stronger"
+  },
+  {
+   "start": 313.29,
+   "duration": 3.8,
+   "text": "evidence points to creatine having"
+  },
+  {
+   "start": 314.99,
+   "duration": 3.9,
+   "text": "exercise independent effects in"
+  },
+  {
+   "start": 317.09,
+   "duration": 4.0,
+   "text": "promoting greater muscle strength,"
+  },
+  {
+   "start": 318.89,
+   "duration": 3.9,
+   "text": "including in people in advanced years"
+  },
+  {
+   "start": 321.09,
+   "duration": 4.1,
+   "text": "like in their 70s."
+  },
+  {
+   "start": 322.79,
+   "duration": 5.4,
+   "text": "Here's the thing though. This study also"
+  },
+  {
+   "start": 325.19,
+   "duration": 4.7,
+   "text": "tried a new dose. Since most studies"
+  },
+  {
+   "start": 328.19,
+   "duration": 5.1,
+   "text": "looking at creatine paired with exercise"
+  },
+  {
+   "start": 329.89,
+   "duration": 6.1,
+   "text": "have used 3 or 5 g doses, this studied"
+  },
+  {
+   "start": 333.29,
+   "duration": 4.8,
+   "text": "up to 10 g of creatine. Now, most"
+  },
+  {
+   "start": 335.99,
+   "duration": 4.8,
+   "text": "studies did not report any statistically"
+  },
+  {
+   "start": 338.09,
+   "duration": 5.7,
+   "text": "significant side effects. Though one may"
+  },
+  {
+   "start": 340.79,
+   "duration": 5.2,
+   "text": "have shown some signal for bloating and"
+  },
+  {
+   "start": 343.79,
+   "duration": 5.8,
+   "text": "constipation. Beyond that, no other side"
+  },
+  {
+   "start": 345.99,
+   "duration": 5.3,
+   "text": "effects were detected. So, look, sure,"
+  },
+  {
+   "start": 349.59,
+   "duration": 3.3,
+   "text": "I'd like to see a bit more data, but"
+  },
+  {
+   "start": 351.29,
+   "duration": 3.4,
+   "text": "based on what we have so far, the"
+  },
+  {
+   "start": 352.89,
+   "duration": 4.7,
+   "text": "evidence is strong enough to consider"
+  },
+  {
+   "start": 354.69,
+   "duration": 5.0,
+   "text": "creatine if you resistance train, sure,"
+  },
+  {
+   "start": 357.59,
+   "duration": 4.4,
+   "text": "but especially if you're getting into"
+  },
+  {
+   "start": 359.69,
+   "duration": 4.2,
+   "text": "your later 50s and certainly beyond,"
+  },
+  {
+   "start": 361.99,
+   "duration": 3.5,
+   "text": "even without dedicated exercise,"
+  },
+  {
+   "start": 363.89,
+   "duration": 4.9,
+   "text": "considering the impact on quality of"
+  },
+  {
+   "start": 365.5,
+   "duration": 5.9,
+   "text": "life that it could have. My, and by my,"
+  },
+  {
+   "start": 368.8,
+   "duration": 5.4,
+   "text": "I mean our because I'm including you"
+  },
+  {
+   "start": 371.39,
+   "duration": 5.2,
+   "text": "now. Creatine fascination has been"
+  },
+  {
+   "start": 374.19,
+   "duration": 4.7,
+   "text": "delved into many times before here on"
+  },
+  {
+   "start": 376.6,
+   "duration": 7.2,
+   "text": "Physionic. You'll get your fill right"
+  },
+  {
+   "start": 378.89,
+   "duration": 7.0,
+   "text": "here if you so wish, milord, milady,"
+  },
+  {
+   "start": 383.8,
+   "duration": 3.8,
+   "text": "m'doggo."
+  },
+  {
+   "start": 385.89,
+   "duration": 4.8,
+   "text": "Hope this was all helpful. I'll catch"
+  },
+  {
+   "start": 387.6,
+   "duration": 3.1,
+   "text": "you in the next one. See you."
+  }
+ ]
+}

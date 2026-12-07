@@ -1,0 +1,2566 @@
+{
+ "schema_version": 2,
+ "video_id": "jn1nOXLZPEI",
+ "creator_id": "michael_greger",
+ "url": "https://www.youtube.com/watch?v=jn1nOXLZPEI",
+ "title": "Podcast: My Portfolio Plus Powder Recipe!",
+ "published_at": "2026-11-26T12:59:58+00:00",
+ "duration_sec": 1266,
+ "channel": {
+  "name": "NutritionFacts.org",
+  "id": "UCddn8dUxYdgJz3Qr5mjADtA",
+  "handle": "@NutritionFactsOrg",
+  "url": "https://www.youtube.com/channel/UCddn8dUxYdgJz3Qr5mjADtA"
+ },
+ "description": "A DIY way to lower LDL cholesterol. This episode features audio from https://nutritionfacts.org/video/how-to-lower-cholesterol-with-dr-gregers-portfolio-plus-powder-recipes/  \nVisit the video page for all sources and doctor's notes related to this podcast.\n\nhttps://NutritionFacts.org\n• Subscribe: https://nutritionfacts.org/subscribe\n• Donate: https://nutritionfacts.org/donate\n• Podcast : https://nutritionfacts.org/audio\n• Books: https://nutritionfacts.org/books\n• Shop: https://drgreger.org\n• Facebook: https://www.facebook.com/NutritionFacts.org\n• Twitter: https://twitter.com/nutrition_facts\n• Instagram: https://www.instagram.com/nutrition_facts_org",
+ "links": [
+  "https://nutritionfacts.org/video/how-to-lower-cholesterol-with-dr-gregers-portfolio-plus-powder-recipes/",
+  "https://NutritionFacts.org",
+  "https://nutritionfacts.org/subscribe",
+  "https://nutritionfacts.org/donate",
+  "https://nutritionfacts.org/audio",
+  "https://nutritionfacts.org/books",
+  "https://drgreger.org",
+  "https://www.facebook.com/NutritionFacts.org",
+  "https://twitter.com/nutrition_facts",
+  "https://www.instagram.com/nutrition_facts_org"
+ ],
+ "study_links": [],
+ "chapters": [
+  {
+   "start_sec": 0,
+   "end_sec": 126,
+   "title": "Introduction to series"
+  },
+  {
+   "start_sec": 126,
+   "end_sec": 273,
+   "title": "Review of dietary foundation"
+  },
+  {
+   "start_sec": 273,
+   "end_sec": 440,
+   "title": "Creating the bland powder"
+  },
+  {
+   "start_sec": 440,
+   "end_sec": 840,
+   "title": "Formulating the base mixture"
+  },
+  {
+   "start_sec": 840,
+   "end_sec": 957,
+   "title": "Managing unpalatable items"
+  },
+  {
+   "start_sec": 957,
+   "end_sec": 1150,
+   "title": "Integrating into daily meals"
+  },
+  {
+   "start_sec": 1150,
+   "end_sec": 1266,
+   "title": "Tracking and conclusion"
+  }
+ ],
+ "tags": [],
+ "thumbnail_url": "https://i.ytimg.com/vi/jn1nOXLZPEI/maxresdefault.jpg",
+ "metadata_fetched_at": "2026-12-06T22:00:59+00:00",
+ "transcript": {
+  "language_code": "en",
+  "is_generated": true,
+  "fetched_at": "2026-12-06T21:41:23+00:00"
+ },
+ "snippets": [
+  {
+   "start": 0.32,
+   "duration": 3.84,
+   "text": "Have you ever felt like [music] putting"
+  },
+  {
+   "start": 1.92,
+   "duration": 4.96,
+   "text": "off the healthy changes you need to make"
+  },
+  {
+   "start": 4.16,
+   "duration": 5.44,
+   "text": "to your diet and lifestyle? Well, your"
+  },
+  {
+   "start": 6.88,
+   "duration": 6.0,
+   "text": "future self will thank you for the"
+  },
+  {
+   "start": 9.6,
+   "duration": 5.28,
+   "text": "changes you make today."
+  },
+  {
+   "start": 12.88,
+   "duration": 5.12,
+   "text": "Welcome to the Nutrition Facts podcast."
+  },
+  {
+   "start": 14.88,
+   "duration": 6.16,
+   "text": "I'm your host, Dr. Michael Greer."
+  },
+  {
+   "start": 18.0,
+   "duration": 5.52,
+   "text": "Today, I dawn my chef's hat and my"
+  },
+  {
+   "start": 21.04,
+   "duration": 3.6,
+   "text": "mighty cruciferocose"
+  },
+  {
+   "start": 23.52,
+   "duration": 3.44,
+   "text": "apron [music]"
+  },
+  {
+   "start": 24.64,
+   "duration": 3.52,
+   "text": "to bring you the grand finale of our"
+  },
+  {
+   "start": 26.96,
+   "duration": 3.84,
+   "text": "extended series on the critically"
+  },
+  {
+   "start": 28.16,
+   "duration": 6.63,
+   "text": "[music] important topic of lowering LDL"
+  },
+  {
+   "start": 30.8,
+   "duration": 6.4,
+   "text": "cholesterol. Over this extended 16 video"
+  },
+  {
+   "start": 34.8,
+   "duration": 5.6,
+   "text": "series, I've tried to identify every"
+  },
+  {
+   "start": 37.2,
+   "duration": 5.2,
+   "text": "cholesterol-lowering food, herb, spice,"
+  },
+  {
+   "start": 40.4,
+   "duration": 4.72,
+   "text": "and safe supplement to create a"
+  },
+  {
+   "start": 42.4,
+   "duration": 5.92,
+   "text": "portfolio of things to do on a daily or"
+  },
+  {
+   "start": 45.12,
+   "duration": 6.8,
+   "text": "monthly basis to drive LDL as low as"
+  },
+  {
+   "start": 48.32,
+   "duration": 6.24,
+   "text": "possible. The problem is it's quite a"
+  },
+  {
+   "start": 51.92,
+   "duration": 3.92,
+   "text": "list. I mean, that's great, right? IT"
+  },
+  {
+   "start": 54.56,
+   "duration": 2.72,
+   "text": "MEANS THERE'S LOTS of things we can do"
+  },
+  {
+   "start": 55.84,
+   "duration": 3.84,
+   "text": "to lower our cholesterol, so you can"
+  },
+  {
+   "start": 57.28,
+   "duration": 5.44,
+   "text": "pick and choose to figure out what works"
+  },
+  {
+   "start": 59.68,
+   "duration": 5.04,
+   "text": "best for you. But if you want to try to"
+  },
+  {
+   "start": 62.72,
+   "duration": 4.96,
+   "text": "do it all,"
+  },
+  {
+   "start": 64.72,
+   "duration": 5.52,
+   "text": "how might you go about it? First, we"
+  },
+  {
+   "start": 67.68,
+   "duration": 4.8,
+   "text": "start by reducing or eliminating"
+  },
+  {
+   "start": 70.24,
+   "duration": 4.48,
+   "text": "concentrated source of the three things"
+  },
+  {
+   "start": 72.48,
+   "duration": 3.92,
+   "text": "that primarily raise our LDL"
+  },
+  {
+   "start": 74.72,
+   "duration": 3.52,
+   "text": "cholesterol, which is saturated fat,"
+  },
+  {
+   "start": 76.4,
+   "duration": 4.16,
+   "text": "trans fat, and dietary cholesterol. And"
+  },
+  {
+   "start": 78.24,
+   "duration": 4.4,
+   "text": "so, cutting down on meat, dairy, eggs,"
+  },
+  {
+   "start": 80.56,
+   "duration": 5.12,
+   "text": "and processed foods that contain"
+  },
+  {
+   "start": 82.64,
+   "duration": 5.28,
+   "text": "partially hydrogenated oils, or tropical"
+  },
+  {
+   "start": 85.68,
+   "duration": 4.56,
+   "text": "oils, coconut oil, palm oil, or palm"
+  },
+  {
+   "start": 87.92,
+   "duration": 3.68,
+   "text": "kernel oil. It's kind of silly to go out"
+  },
+  {
+   "start": 90.24,
+   "duration": 3.2,
+   "text": "of our way to add all these"
+  },
+  {
+   "start": 91.6,
+   "duration": 4.16,
+   "text": "cholesterol-lowering foods if we are"
+  },
+  {
+   "start": 93.44,
+   "duration": 4.8,
+   "text": "actively every day eating cholesterol"
+  },
+  {
+   "start": 95.76,
+   "duration": 4.8,
+   "text": "raising food. So, ideally, we end up"
+  },
+  {
+   "start": 98.24,
+   "duration": 5.04,
+   "text": "centering our diets around unprocessed"
+  },
+  {
+   "start": 100.56,
+   "duration": 5.28,
+   "text": "plant foods, but some plants are better"
+  },
+  {
+   "start": 103.28,
+   "duration": 5.52,
+   "text": "than others. I'm looking at you, iceberg"
+  },
+  {
+   "start": 105.84,
+   "duration": 5.2,
+   "text": "lettuce. So, in my book, How Not to Die,"
+  },
+  {
+   "start": 108.8,
+   "duration": 4.88,
+   "text": "now in its 10th anniversary edition, I"
+  },
+  {
+   "start": 111.04,
+   "duration": 4.72,
+   "text": "created my daily dozen checklist of all"
+  },
+  {
+   "start": 113.68,
+   "duration": 4.48,
+   "text": "the healthiest of healthy foods and"
+  },
+  {
+   "start": 115.76,
+   "duration": 4.48,
+   "text": "habits that I encourage everyone to fit"
+  },
+  {
+   "start": 118.16,
+   "duration": 3.68,
+   "text": "into their daily routine. For details,"
+  },
+  {
+   "start": 120.24,
+   "duration": 4.56,
+   "text": "you can check it out at your local"
+  },
+  {
+   "start": 121.84,
+   "duration": 5.84,
+   "text": "public library or download the free app"
+  },
+  {
+   "start": 124.8,
+   "duration": 4.4,
+   "text": "Dr. Greor's Daily Does. In the appendix"
+  },
+  {
+   "start": 127.68,
+   "duration": 3.2,
+   "text": "of How Not to Die, I emphasize the"
+  },
+  {
+   "start": 129.2,
+   "duration": 4.64,
+   "text": "importance of a regular, reliable source"
+  },
+  {
+   "start": 130.88,
+   "duration": 4.72,
+   "text": "of vitamin B12, vitamin D if you don't"
+  },
+  {
+   "start": 133.84,
+   "duration": 3.68,
+   "text": "get enough sunshine, and a good source"
+  },
+  {
+   "start": 135.6,
+   "duration": 6.0,
+   "text": "of iodine. You also may want to consider"
+  },
+  {
+   "start": 137.52,
+   "duration": 6.72,
+   "text": "taking a gluten-free source of DHA."
+  },
+  {
+   "start": 141.6,
+   "duration": 5.12,
+   "text": "Then, in my last few videos in this"
+  },
+  {
+   "start": 144.24,
+   "duration": 4.56,
+   "text": "series, I tweaked the daily dozen for"
+  },
+  {
+   "start": 146.72,
+   "duration": 4.72,
+   "text": "cholesterol-lowering, adding and"
+  },
+  {
+   "start": 148.8,
+   "duration": 4.88,
+   "text": "specifying all the things with special"
+  },
+  {
+   "start": 151.44,
+   "duration": 4.56,
+   "text": "cholesterol lowering property. All beans"
+  },
+  {
+   "start": 153.68,
+   "duration": 4.64,
+   "text": "and berries are good, but a tablespoon"
+  },
+  {
+   "start": 156.0,
+   "duration": 4.32,
+   "text": "of black soybeans and two tablespoons of"
+  },
+  {
+   "start": 158.32,
+   "duration": 4.4,
+   "text": "dried barberries appear particularly"
+  },
+  {
+   "start": 160.32,
+   "duration": 4.72,
+   "text": "potent. Fruits and veggies are all"
+  },
+  {
+   "start": 162.72,
+   "duration": 4.56,
+   "text": "great, but we have that special data on"
+  },
+  {
+   "start": 165.04,
+   "duration": 4.16,
+   "text": "apples and artichokes. Bumping up ground"
+  },
+  {
+   "start": 167.28,
+   "duration": 4.48,
+   "text": "flax to three tablespoons a day. Then"
+  },
+  {
+   "start": 169.2,
+   "duration": 5.6,
+   "text": "there's that weird Brazil nut thing and"
+  },
+  {
+   "start": 171.76,
+   "duration": 6.32,
+   "text": "specific spices in specific amounts, the"
+  },
+  {
+   "start": 174.8,
+   "duration": 5.68,
+   "text": "silly, the steroids. Um, if any of this"
+  },
+  {
+   "start": 178.08,
+   "duration": 5.04,
+   "text": "is unfamiliar, please go back and watch"
+  },
+  {
+   "start": 180.48,
+   "duration": 5.04,
+   "text": "those videos where I do a deep dive into"
+  },
+  {
+   "start": 183.12,
+   "duration": 4.16,
+   "text": "the data to go through the pros and cons"
+  },
+  {
+   "start": 185.52,
+   "duration": 3.84,
+   "text": "of each so you can make up your own"
+  },
+  {
+   "start": 187.28,
+   "duration": 4.96,
+   "text": "mind. I go through all the supplements,"
+  },
+  {
+   "start": 189.36,
+   "duration": 5.12,
+   "text": "why, you know, taking red yeast rice is"
+  },
+  {
+   "start": 192.24,
+   "duration": 4.64,
+   "text": "such a bad idea, the risk and benefits"
+  },
+  {
+   "start": 194.48,
+   "duration": 5.44,
+   "text": "of statin drugs based on your 10-year"
+  },
+  {
+   "start": 196.88,
+   "duration": 5.36,
+   "text": "risk, which I show you how to calculate."
+  },
+  {
+   "start": 199.92,
+   "duration": 5.04,
+   "text": "Okay? And then in my book, How Not to"
+  },
+  {
+   "start": 202.24,
+   "duration": 5.04,
+   "text": "Age, I recommended adding to the list of"
+  },
+  {
+   "start": 204.96,
+   "duration": 4.56,
+   "text": "daily recommendations, vinegar to boost"
+  },
+  {
+   "start": 207.28,
+   "duration": 5.68,
+   "text": "the enzyme A&PK, coffee to boost"
+  },
+  {
+   "start": 209.52,
+   "duration": 5.2,
+   "text": "autophagy, wheat germ for the spermine,"
+  },
+  {
+   "start": 212.96,
+   "duration": 3.44,
+   "text": "strawberries and papaley for the"
+  },
+  {
+   "start": 214.72,
+   "duration": 5.12,
+   "text": "cenolytic compounds for setting"
+  },
+  {
+   "start": 216.4,
+   "duration": 5.6,
+   "text": "propolamine, green tea to boost, nerf"
+  },
+  {
+   "start": 219.84,
+   "duration": 4.48,
+   "text": "two defenses, potassium based salt"
+  },
+  {
+   "start": 222.0,
+   "duration": 5.12,
+   "text": "substitutes, chili peppers, mushrooms"
+  },
+  {
+   "start": 224.32,
+   "duration": 4.32,
+   "text": "for erothion, purple sweet potatoes,"
+  },
+  {
+   "start": 227.12,
+   "duration": 3.92,
+   "text": "pumpkin seeds, cranberries, nutritional"
+  },
+  {
+   "start": 228.64,
+   "duration": 4.64,
+   "text": "yeast, cocoa powder, and black sesame"
+  },
+  {
+   "start": 231.04,
+   "duration": 4.4,
+   "text": "seeds. Now, that doesn't include all the"
+  },
+  {
+   "start": 233.28,
+   "duration": 3.68,
+   "text": "cosmetic stuff in the book, like the"
+  },
+  {
+   "start": 235.44,
+   "duration": 3.44,
+   "text": "recipes for topical vitamin C and"
+  },
+  {
+   "start": 236.96,
+   "duration": 3.92,
+   "text": "nicotinomide kind of youth serums for"
+  },
+  {
+   "start": 238.88,
+   "duration": 4.56,
+   "text": "your face. Uh, but that's all up to you."
+  },
+  {
+   "start": 240.88,
+   "duration": 5.12,
+   "text": "Okay. Something I did not cover in the"
+  },
+  {
+   "start": 243.44,
+   "duration": 5.52,
+   "text": "book was touring, but to make up for it,"
+  },
+  {
+   "start": 246.0,
+   "duration": 5.6,
+   "text": "I did a whole webinar on the new"
+  },
+  {
+   "start": 248.96,
+   "duration": 4.64,
+   "text": "evidence to help you decide if touring"
+  },
+  {
+   "start": 251.6,
+   "duration": 4.08,
+   "text": "is right for you. And if you're"
+  },
+  {
+   "start": 253.6,
+   "duration": 4.0,
+   "text": "overweight, my book, How Not to Diet,"
+  },
+  {
+   "start": 255.68,
+   "duration": 3.92,
+   "text": "includes 20 other things you can do to"
+  },
+  {
+   "start": 257.6,
+   "duration": 4.08,
+   "text": "accelerate the loss of body fat. For"
+  },
+  {
+   "start": 259.6,
+   "duration": 5.12,
+   "text": "those of you above your ideal weight,"
+  },
+  {
+   "start": 261.68,
+   "duration": 5.28,
+   "text": "every 5 lbs lost should lower your LDL"
+  },
+  {
+   "start": 264.72,
+   "duration": 5.04,
+   "text": "about two points. But even without the"
+  },
+  {
+   "start": 266.96,
+   "duration": 5.68,
+   "text": "weight loss boosters, that's still a lot"
+  },
+  {
+   "start": 269.76,
+   "duration": 5.92,
+   "text": "of stuff. Who's got time to worry about"
+  },
+  {
+   "start": 272.64,
+   "duration": 5.68,
+   "text": "all that? Enter my portfolio plus"
+  },
+  {
+   "start": 275.68,
+   "duration": 5.2,
+   "text": "powder. First up, divide all these"
+  },
+  {
+   "start": 278.32,
+   "duration": 4.16,
+   "text": "components into one of three categories."
+  },
+  {
+   "start": 280.88,
+   "duration": 5.2,
+   "text": "tasty,"
+  },
+  {
+   "start": 282.48,
+   "duration": 7.52,
+   "text": "nasty, and bland. Let's start with the"
+  },
+  {
+   "start": 286.08,
+   "duration": 5.92,
+   "text": "bland. It all began with ground flax"
+  },
+  {
+   "start": 290.0,
+   "duration": 4.8,
+   "text": "seed, light nutty powder that sprinkle"
+  },
+  {
+   "start": 292.0,
+   "duration": 5.36,
+   "text": "upon pretty much anything. So, I keep a"
+  },
+  {
+   "start": 294.8,
+   "duration": 5.6,
+   "text": "jar on my kitchen counter with a"
+  },
+  {
+   "start": 297.36,
+   "duration": 5.68,
+   "text": "tablespoon scoop to remind me to check"
+  },
+  {
+   "start": 300.4,
+   "duration": 4.88,
+   "text": "off my daily dozen box. Then, with how"
+  },
+  {
+   "start": 303.04,
+   "duration": 3.76,
+   "text": "not to age, I started mixing flax and"
+  },
+  {
+   "start": 305.28,
+   "duration": 5.28,
+   "text": "wheat germ half and half. depends on"
+  },
+  {
+   "start": 306.8,
+   "duration": 6.56,
+   "text": "using a 2 tbspoon scoop to get a"
+  },
+  {
+   "start": 310.56,
+   "duration": 6.16,
+   "text": "tablespoon of each. And from that, I"
+  },
+  {
+   "start": 313.36,
+   "duration": 5.68,
+   "text": "realized that I did not mind sprinkling"
+  },
+  {
+   "start": 316.72,
+   "duration": 4.8,
+   "text": "two tablespoons of a neutral tasting"
+  },
+  {
+   "start": 319.04,
+   "duration": 5.6,
+   "text": "powder on a meal, any meal. All right."
+  },
+  {
+   "start": 321.52,
+   "duration": 5.76,
+   "text": "Okay. Now, if that's the case and I eat"
+  },
+  {
+   "start": 324.64,
+   "duration": 6.96,
+   "text": "three meals a day, then I have room for"
+  },
+  {
+   "start": 327.28,
+   "duration": 7.12,
+   "text": "six tablespoons of bland powders a day."
+  },
+  {
+   "start": 331.6,
+   "duration": 5.6,
+   "text": "So, if I'm going to make a month's worth"
+  },
+  {
+   "start": 334.4,
+   "duration": 6.16,
+   "text": "of powder at a time, that's six"
+  },
+  {
+   "start": 337.2,
+   "duration": 5.44,
+   "text": "tablespoons a day times 30 days at 180"
+  },
+  {
+   "start": 340.56,
+   "duration": 5.2,
+   "text": "tablespoons. How am I going to fill up"
+  },
+  {
+   "start": 342.64,
+   "duration": 5.36,
+   "text": "that 180 tablespoons? Okay, let's go"
+  },
+  {
+   "start": 345.76,
+   "duration": 4.64,
+   "text": "back to the list. The cholesterol"
+  },
+  {
+   "start": 348.0,
+   "duration": 4.08,
+   "text": "lowering daily dozen includes not one"
+  },
+  {
+   "start": 350.4,
+   "duration": 4.16,
+   "text": "tablespoon of flax, but three"
+  },
+  {
+   "start": 352.08,
+   "duration": 5.92,
+   "text": "tablespoons of flax a day. So, three a"
+  },
+  {
+   "start": 354.56,
+   "duration": 6.72,
+   "text": "day times 30 days is 90 tablespoons. So"
+  },
+  {
+   "start": 358.0,
+   "duration": 5.36,
+   "text": "half of the month's worth of powder, 90"
+  },
+  {
+   "start": 361.28,
+   "duration": 4.56,
+   "text": "out of the 180 tablespoons, is going to"
+  },
+  {
+   "start": 363.36,
+   "duration": 9.28,
+   "text": "be ground flax seed, which comes out to"
+  },
+  {
+   "start": 365.84,
+   "duration": 10.64,
+   "text": "be about 5 1/2 to 5 and 3/4 cups."
+  },
+  {
+   "start": 372.64,
+   "duration": 5.68,
+   "text": "Okay. Now, the reason I'm using pregrown"
+  },
+  {
+   "start": 376.48,
+   "duration": 4.08,
+   "text": "brown flax seed, why brown? Well, check"
+  },
+  {
+   "start": 378.32,
+   "duration": 5.84,
+   "text": "out my video on brown versus golden"
+  },
+  {
+   "start": 380.56,
+   "duration": 6.24,
+   "text": "flax. Um, now why pregground? You know,"
+  },
+  {
+   "start": 384.16,
+   "duration": 6.8,
+   "text": "I used to just buy bulk hole flax seeds,"
+  },
+  {
+   "start": 386.8,
+   "duration": 6.48,
+   "text": "grind a big batch in my Vitamix until I"
+  },
+  {
+   "start": 390.96,
+   "duration": 5.12,
+   "text": "read that that might contaminate my flax"
+  },
+  {
+   "start": 393.28,
+   "duration": 5.68,
+   "text": "with billions of plastic particles."
+  },
+  {
+   "start": 396.08,
+   "duration": 4.8,
+   "text": "Vitamix does make a stainless steel"
+  },
+  {
+   "start": 398.96,
+   "duration": 4.48,
+   "text": "container, but it's like 100 bucks. Is"
+  },
+  {
+   "start": 400.88,
+   "duration": 5.44,
+   "text": "it worth it? I don't know. There's been"
+  },
+  {
+   "start": 403.44,
+   "duration": 4.8,
+   "text": "15,000 papers published on microplastic"
+  },
+  {
+   "start": 406.32,
+   "duration": 4.0,
+   "text": "since my last video series on the"
+  },
+  {
+   "start": 408.24,
+   "duration": 4.4,
+   "text": "subject. I have a lot of catching up to"
+  },
+  {
+   "start": 410.32,
+   "duration": 5.2,
+   "text": "do. Stay tuned. In the meanwhile, I have"
+  },
+  {
+   "start": 412.64,
+   "duration": 4.4,
+   "text": "just been using preggroundown flax. Um,"
+  },
+  {
+   "start": 415.52,
+   "duration": 3.6,
+   "text": "unless otherwise specified, I'm"
+  },
+  {
+   "start": 417.04,
+   "duration": 4.24,
+   "text": "literally just using the cheapest"
+  },
+  {
+   "start": 419.12,
+   "duration": 4.64,
+   "text": "sources I've been able to find online."
+  },
+  {
+   "start": 421.28,
+   "duration": 5.12,
+   "text": "Neither I nor Nutrition Facts have ever"
+  },
+  {
+   "start": 423.76,
+   "duration": 4.48,
+   "text": "accepted any money to promote any"
+  },
+  {
+   "start": 426.4,
+   "duration": 4.8,
+   "text": "product from any for-profit company."
+  },
+  {
+   "start": 428.24,
+   "duration": 5.28,
+   "text": "Never have and never will. Okay, 90"
+  },
+  {
+   "start": 431.2,
+   "duration": 5.28,
+   "text": "tablespoons down versus a little on the"
+  },
+  {
+   "start": 433.52,
+   "duration": 5.2,
+   "text": "counter. 90 to go to make up my 180"
+  },
+  {
+   "start": 436.48,
+   "duration": 3.68,
+   "text": "tablespoons of bland powder that I'm"
+  },
+  {
+   "start": 438.72,
+   "duration": 3.84,
+   "text": "willing to sprinkle on my meals every"
+  },
+  {
+   "start": 440.16,
+   "duration": 5.12,
+   "text": "month. What else has a neutral taste?"
+  },
+  {
+   "start": 442.56,
+   "duration": 4.4,
+   "text": "Psyllium. Psyllium is pretty tasteless."
+  },
+  {
+   "start": 445.28,
+   "duration": 4.4,
+   "text": "So, let's add that to the mix. One"
+  },
+  {
+   "start": 446.96,
+   "duration": 6.96,
+   "text": "tablespoon a day is 30 tablespoons of"
+  },
+  {
+   "start": 449.68,
+   "duration": 7.44,
+   "text": "psyllium husk powder, which is 1 and 3/4"
+  },
+  {
+   "start": 453.92,
+   "duration": 5.68,
+   "text": "to 2 cups."
+  },
+  {
+   "start": 457.12,
+   "duration": 4.32,
+   "text": "Tada. Okay. Since you'll be getting"
+  },
+  {
+   "start": 459.6,
+   "duration": 4.24,
+   "text": "about a teaspoon of psyllium at each"
+  },
+  {
+   "start": 461.44,
+   "duration": 5.28,
+   "text": "meal, make sure that you also drink a"
+  },
+  {
+   "start": 463.84,
+   "duration": 6.24,
+   "text": "cup of water at least each time. Okay."
+  },
+  {
+   "start": 466.72,
+   "duration": 5.92,
+   "text": "And we are up to 120 tablespoons. 60"
+  },
+  {
+   "start": 470.08,
+   "duration": 5.52,
+   "text": "tablespoons to go. And how not to age. I"
+  },
+  {
+   "start": 472.64,
+   "duration": 4.48,
+   "text": "noted that just a single daily teaspoon"
+  },
+  {
+   "start": 475.6,
+   "duration": 4.32,
+   "text": "of"
+  },
+  {
+   "start": 477.12,
+   "duration": 4.88,
+   "text": "ground black sesame seeds can drop"
+  },
+  {
+   "start": 479.92,
+   "duration": 4.16,
+   "text": "systolic blood pressures by eight points"
+  },
+  {
+   "start": 482.0,
+   "duration": 6.88,
+   "text": "over placebo, which if sustained could"
+  },
+  {
+   "start": 484.08,
+   "duration": 10.08,
+   "text": "reduce our risk of stroke alone by 26%."
+  },
+  {
+   "start": 488.88,
+   "duration": 11.12,
+   "text": "So 30 teaspoon equals 10 tablespoons"
+  },
+  {
+   "start": 494.16,
+   "duration": 9.52,
+   "text": "or between a half and 2/3 of a cup."
+  },
+  {
+   "start": 500.0,
+   "duration": 7.68,
+   "text": "So we'll throw that in"
+  },
+  {
+   "start": 503.68,
+   "duration": 6.4,
+   "text": "a little bit more. Okay. Now, um ideally"
+  },
+  {
+   "start": 507.68,
+   "duration": 4.56,
+   "text": "we'd be using raw"
+  },
+  {
+   "start": 510.08,
+   "duration": 4.0,
+   "text": "um black sesame seed powder. Most on the"
+  },
+  {
+   "start": 512.24,
+   "duration": 4.96,
+   "text": "market is toasted, which is much more"
+  },
+  {
+   "start": 514.08,
+   "duration": 5.04,
+   "text": "delicious. But we want to try eating our"
+  },
+  {
+   "start": 517.2,
+   "duration": 3.52,
+   "text": "nuts and seeds raw because we want to"
+  },
+  {
+   "start": 519.12,
+   "duration": 3.92,
+   "text": "reduce our exposure to advanced"
+  },
+  {
+   "start": 520.72,
+   "duration": 4.56,
+   "text": "glycation and products. All right, 50"
+  },
+  {
+   "start": 523.04,
+   "duration": 6.08,
+   "text": "tablespoons to go. What else can we add?"
+  },
+  {
+   "start": 525.28,
+   "duration": 6.88,
+   "text": "So, if you do not like articho carts or"
+  },
+  {
+   "start": 529.12,
+   "duration": 5.2,
+   "text": "you can't find them frozen in your uh"
+  },
+  {
+   "start": 532.16,
+   "duration": 4.16,
+   "text": "freezer freezer section, if you can't"
+  },
+  {
+   "start": 534.32,
+   "duration": 4.48,
+   "text": "find any with no salt in the freezer"
+  },
+  {
+   "start": 536.32,
+   "duration": 4.72,
+   "text": "section, you could add 5 teaspoons of an"
+  },
+  {
+   "start": 538.8,
+   "duration": 4.16,
+   "text": "artich choke extract powder to get 500"
+  },
+  {
+   "start": 541.04,
+   "duration": 4.16,
+   "text": "milligrams a day, but I just eat the"
+  },
+  {
+   "start": 542.96,
+   "duration": 5.12,
+   "text": "whole food. Unfortunately, there's no"
+  },
+  {
+   "start": 545.2,
+   "duration": 4.4,
+   "text": "whole food equivalent to the bergamont"
+  },
+  {
+   "start": 548.08,
+   "duration": 4.16,
+   "text": "extract. But if you don't like taking"
+  },
+  {
+   "start": 549.6,
+   "duration": 5.28,
+   "text": "pills every day, you could open up 15"
+  },
+  {
+   "start": 552.24,
+   "duration": 6.64,
+   "text": "grams of capsules once a month into the"
+  },
+  {
+   "start": 554.88,
+   "duration": 6.16,
+   "text": "powder. It's pretty bitter though. I was"
+  },
+  {
+   "start": 558.88,
+   "duration": 4.72,
+   "text": "hoping that a half gram spread over that"
+  },
+  {
+   "start": 561.04,
+   "duration": 4.56,
+   "text": "six tablespoons a day would kind of"
+  },
+  {
+   "start": 563.6,
+   "duration": 4.96,
+   "text": "dilute it enough. I tried that though."
+  },
+  {
+   "start": 565.6,
+   "duration": 6.48,
+   "text": "Still too bitter for me, but maybe your"
+  },
+  {
+   "start": 568.56,
+   "duration": 6.48,
+   "text": "taste buds are different. The"
+  },
+  {
+   "start": 572.08,
+   "duration": 5.76,
+   "text": "sumac though isn't too bad. A half"
+  },
+  {
+   "start": 575.04,
+   "duration": 6.0,
+   "text": "teaspoon a day works out to five"
+  },
+  {
+   "start": 577.84,
+   "duration": 7.44,
+   "text": "tablespoons a month."
+  },
+  {
+   "start": 581.04,
+   "duration": 7.52,
+   "text": "Um, it has a kind of sour fruity flavor"
+  },
+  {
+   "start": 585.28,
+   "duration": 5.68,
+   "text": "that I don't mind. Uh, but if you don't"
+  },
+  {
+   "start": 588.56,
+   "duration": 6.72,
+   "text": "like it, then instead of adding to the"
+  },
+  {
+   "start": 590.96,
+   "duration": 7.52,
+   "text": "powder, you could just um, uh, use it"
+  },
+  {
+   "start": 595.28,
+   "duration": 5.84,
+   "text": "however you use your barberries. Has a"
+  },
+  {
+   "start": 598.48,
+   "duration": 5.44,
+   "text": "similar kind of tart taste. If you"
+  },
+  {
+   "start": 601.12,
+   "duration": 5.52,
+   "text": "decide to do touring, four tablespoons"
+  },
+  {
+   "start": 603.92,
+   "duration": 4.48,
+   "text": "of the pure powder will get you about"
+  },
+  {
+   "start": 606.64,
+   "duration": 5.76,
+   "text": "1500 milligrams a day, which you could"
+  },
+  {
+   "start": 608.4,
+   "duration": 6.24,
+   "text": "add to the monthly batch. I've been able"
+  },
+  {
+   "start": 612.4,
+   "duration": 5.36,
+   "text": "to find two"
+  },
+  {
+   "start": 614.64,
+   "duration": 6.56,
+   "text": "bulk sources of phytosterile"
+  },
+  {
+   "start": 617.76,
+   "duration": 7.68,
+   "text": "um powder. Um you need to add four"
+  },
+  {
+   "start": 621.2,
+   "duration": 5.92,
+   "text": "tablespoons to get two grams a day. But"
+  },
+  {
+   "start": 625.44,
+   "duration": 3.44,
+   "text": "as I mentioned in the video, I am"
+  },
+  {
+   "start": 627.12,
+   "duration": 4.16,
+   "text": "skeptical that the pure powder works."
+  },
+  {
+   "start": 628.88,
+   "duration": 5.04,
+   "text": "So, I take just take the actual"
+  },
+  {
+   "start": 631.28,
+   "duration": 6.56,
+   "text": "sterified supplement. Um, three times"
+  },
+  {
+   "start": 633.92,
+   "duration": 5.76,
+   "text": "the g a day to get my two grams, but"
+  },
+  {
+   "start": 637.84,
+   "duration": 4.56,
+   "text": "it's expensive, like a dollar a day,"
+  },
+  {
+   "start": 639.68,
+   "duration": 5.44,
+   "text": "though cheaper if you buy it on eBay"
+  },
+  {
+   "start": 642.4,
+   "duration": 5.68,
+   "text": "near their expiration dates. Pro tip."
+  },
+  {
+   "start": 645.12,
+   "duration": 5.68,
+   "text": "What else can we add? Well, for iodine,"
+  },
+  {
+   "start": 648.08,
+   "duration": 5.28,
+   "text": "I used to make uh veggie sushi a lot or"
+  },
+  {
+   "start": 650.8,
+   "duration": 5.04,
+   "text": "sushi salad or in the winter and miso"
+  },
+  {
+   "start": 653.36,
+   "duration": 5.36,
+   "text": "soup with a little ramen seaweed or I'd"
+  },
+  {
+   "start": 655.84,
+   "duration": 5.52,
+   "text": "sprinkle a half teaspoon of dose um onto"
+  },
+  {
+   "start": 658.72,
+   "duration": 4.64,
+   "text": "my food every day even though is pretty"
+  },
+  {
+   "start": 661.36,
+   "duration": 5.6,
+   "text": "mild. You know, it just doesn't work"
+  },
+  {
+   "start": 663.36,
+   "duration": 8.64,
+   "text": "with all dishes. Um, so normally I would"
+  },
+  {
+   "start": 666.96,
+   "duration": 9.92,
+   "text": "tell people to stay away from kelp"
+  },
+  {
+   "start": 672.0,
+   "duration": 6.96,
+   "text": "because we risk iodine overload if we"
+  },
+  {
+   "start": 676.88,
+   "duration": 4.0,
+   "text": "get any more than just a tiny amount."
+  },
+  {
+   "start": 678.96,
+   "duration": 3.68,
+   "text": "Um, I probably don't eat seaweed"
+  },
+  {
+   "start": 680.88,
+   "duration": 4.72,
+   "text": "regularly enough, so that's why I add it"
+  },
+  {
+   "start": 682.64,
+   "duration": 6.16,
+   "text": "to my mix. And speaking of which, if you"
+  },
+  {
+   "start": 685.6,
+   "duration": 5.84,
+   "text": "take vitamin B12 three times a day, you"
+  },
+  {
+   "start": 688.8,
+   "duration": 4.16,
+   "text": "only need two microgram doses. Whereas"
+  },
+  {
+   "start": 691.44,
+   "duration": 4.0,
+   "text": "if you take it once a day, you need 50."
+  },
+  {
+   "start": 692.96,
+   "duration": 4.24,
+   "text": "You take it once a week, 2,000. Does"
+  },
+  {
+   "start": 695.44,
+   "duration": 5.76,
+   "text": "that make any sense? Check out my video"
+  },
+  {
+   "start": 697.2,
+   "duration": 6.56,
+   "text": "for the math. But by crushing up one 250"
+  },
+  {
+   "start": 701.2,
+   "duration": 5.04,
+   "text": "microgram tablet of cyanocobalamin,"
+  },
+  {
+   "start": 703.76,
+   "duration": 3.76,
+   "text": "which is the preferred form of B12, and"
+  },
+  {
+   "start": 706.24,
+   "duration": 3.12,
+   "text": "adding it to the mix, you could"
+  },
+  {
+   "start": 707.52,
+   "duration": 4.88,
+   "text": "theoretically get your 2 to three"
+  },
+  {
+   "start": 709.36,
+   "duration": 5.2,
+   "text": "micrograms per meal. But that's assuming"
+  },
+  {
+   "start": 712.4,
+   "duration": 5.84,
+   "text": "it's perfectly distributed. So, if you"
+  },
+  {
+   "start": 714.56,
+   "duration": 8.08,
+   "text": "are going to try it, I might use a 500"
+  },
+  {
+   "start": 718.24,
+   "duration": 6.96,
+   "text": "um microgram pill. Um, now one might"
+  },
+  {
+   "start": 722.64,
+   "duration": 4.08,
+   "text": "argue it's more physiological to get"
+  },
+  {
+   "start": 725.2,
+   "duration": 3.2,
+   "text": "tiny amounts throughout the day, but I"
+  },
+  {
+   "start": 726.72,
+   "duration": 4.4,
+   "text": "looked into it and I didn't see any"
+  },
+  {
+   "start": 728.4,
+   "duration": 4.96,
+   "text": "downsides of taking daily or weekly"
+  },
+  {
+   "start": 731.12,
+   "duration": 4.88,
+   "text": "doses. So, the only really adv real"
+  },
+  {
+   "start": 733.36,
+   "duration": 5.12,
+   "text": "advantage of kind of micro doing B12 in"
+  },
+  {
+   "start": 736.0,
+   "duration": 4.0,
+   "text": "this kitchen sink type mix is just not"
+  },
+  {
+   "start": 738.48,
+   "duration": 4.08,
+   "text": "having to remember to take your B12"
+  },
+  {
+   "start": 740.0,
+   "duration": 4.32,
+   "text": "every week. Okay, one less thing to"
+  },
+  {
+   "start": 742.56,
+   "duration": 3.6,
+   "text": "worry about. And it comes out to be like"
+  },
+  {
+   "start": 744.32,
+   "duration": 4.16,
+   "text": "10 cents a month, but again, it has to"
+  },
+  {
+   "start": 746.16,
+   "duration": 4.16,
+   "text": "be completely evenly distributed to"
+  },
+  {
+   "start": 748.48,
+   "duration": 5.04,
+   "text": "work. Okay. So, I think that's all the"
+  },
+  {
+   "start": 750.32,
+   "duration": 6.4,
+   "text": "bland stuff. So, the final 44 or so"
+  },
+  {
+   "start": 753.52,
+   "duration": 5.52,
+   "text": "tablespoons is all"
+  },
+  {
+   "start": 756.72,
+   "duration": 5.76,
+   "text": "spermadine in the form of wheat germs."
+  },
+  {
+   "start": 759.04,
+   "duration": 5.04,
+   "text": "So, that's 2 and 3/4 cups. And so, uh"
+  },
+  {
+   "start": 762.48,
+   "duration": 4.16,
+   "text": "that should get you close to about 4"
+  },
+  {
+   "start": 764.08,
+   "duration": 5.44,
+   "text": "milligrams of spermadine a day. Okay."
+  },
+  {
+   "start": 766.64,
+   "duration": 5.12,
+   "text": "So, to recap, for a month's worth of the"
+  },
+  {
+   "start": 769.52,
+   "duration": 5.76,
+   "text": "basic recipe, assuming you're adding two"
+  },
+  {
+   "start": 771.76,
+   "duration": 6.16,
+   "text": "tablespoons to each meal for three meals"
+  },
+  {
+   "start": 775.28,
+   "duration": 6.32,
+   "text": "a day, right? That's 90 tablespoons of"
+  },
+  {
+   "start": 777.92,
+   "duration": 6.88,
+   "text": "ground brown flax seeds, 45 tablespoons"
+  },
+  {
+   "start": 781.6,
+   "duration": 6.0,
+   "text": "of raw wheat germ, 30 tablespoons of"
+  },
+  {
+   "start": 784.8,
+   "duration": 5.2,
+   "text": "finely ground psyllium husk powder, 10"
+  },
+  {
+   "start": 787.6,
+   "duration": 5.2,
+   "text": "tablespoons a day of raw powdered black"
+  },
+  {
+   "start": 790.0,
+   "duration": 4.88,
+   "text": "sesame seeds, and 5 tablespoons of"
+  },
+  {
+   "start": 792.8,
+   "duration": 4.16,
+   "text": "sumac. Now, if you're making a different"
+  },
+  {
+   "start": 794.88,
+   "duration": 6.56,
+   "text": "size batch, right, just follow a ratio"
+  },
+  {
+   "start": 796.96,
+   "duration": 7.44,
+   "text": "of 18 to 9 to 6 to 2:1 for those five"
+  },
+  {
+   "start": 801.44,
+   "duration": 4.48,
+   "text": "ingredients in that order. In place of"
+  },
+  {
+   "start": 804.4,
+   "duration": 3.92,
+   "text": "some of the wheat germ, you could add"
+  },
+  {
+   "start": 805.92,
+   "duration": 5.28,
+   "text": "four tablespoons of torine powder, four"
+  },
+  {
+   "start": 808.32,
+   "duration": 4.96,
+   "text": "tablespoons of plant sterile powder,"
+  },
+  {
+   "start": 811.2,
+   "duration": 4.64,
+   "text": "five teaspoons of artichoke extract"
+  },
+  {
+   "start": 813.28,
+   "duration": 4.56,
+   "text": "powder, 15 gram bergamont extract, 2"
+  },
+  {
+   "start": 815.84,
+   "duration": 6.24,
+   "text": "tesps of kelp powder, assuming it has"
+  },
+  {
+   "start": 817.84,
+   "duration": 9.2,
+   "text": "about 700 micrograms of iodine per gram,"
+  },
+  {
+   "start": 822.08,
+   "duration": 8.08,
+   "text": "and 500 micrograms of B12. Then"
+  },
+  {
+   "start": 827.04,
+   "duration": 5.52,
+   "text": "we'll put that all in an opaque"
+  },
+  {
+   "start": 830.16,
+   "duration": 4.8,
+   "text": "airtight container"
+  },
+  {
+   "start": 832.56,
+   "duration": 6.72,
+   "text": "and"
+  },
+  {
+   "start": 834.96,
+   "duration": 7.36,
+   "text": "we are set for the month. So that is the"
+  },
+  {
+   "start": 839.28,
+   "duration": 6.16,
+   "text": "plain powder. Now we turn to the louder"
+  },
+  {
+   "start": 842.32,
+   "duration": 6.32,
+   "text": "powder or as it's called the disgust"
+  },
+  {
+   "start": 845.44,
+   "duration": 7.6,
+   "text": "dust. Amllet for example."
+  },
+  {
+   "start": 848.64,
+   "duration": 5.84,
+   "text": "Ah barf. This stuff is gross. So what do"
+  },
+  {
+   "start": 853.04,
+   "duration": 3.68,
+   "text": "you do with it? Well, I mean, if you"
+  },
+  {
+   "start": 854.48,
+   "duration": 3.76,
+   "text": "make smoothies every day and you don't"
+  },
+  {
+   "start": 856.72,
+   "duration": 3.52,
+   "text": "notice or do something, great."
+  },
+  {
+   "start": 858.24,
+   "duration": 6.72,
+   "text": "Otherwise, how are you going to get your"
+  },
+  {
+   "start": 860.24,
+   "duration": 8.72,
+   "text": "third of a teaspoon of amla every day?"
+  },
+  {
+   "start": 864.96,
+   "duration": 7.76,
+   "text": "Japanese edible film. They are squares"
+  },
+  {
+   "start": 868.96,
+   "duration": 6.4,
+   "text": "or discs of just pure potato starch."
+  },
+  {
+   "start": 872.72,
+   "duration": 4.88,
+   "text": "They're a way to swallow unappetizing"
+  },
+  {
+   "start": 875.36,
+   "duration": 4.64,
+   "text": "powders without tasting them. Take my"
+  },
+  {
+   "start": 877.6,
+   "duration": 4.0,
+   "text": "square. Take my third of a teaspoon of"
+  },
+  {
+   "start": 880.0,
+   "duration": 3.68,
+   "text": "amla."
+  },
+  {
+   "start": 881.6,
+   "duration": 4.16,
+   "text": "Then what you do with dry fingers, you"
+  },
+  {
+   "start": 883.68,
+   "duration": 4.08,
+   "text": "wrap it up like a wonton. Take the"
+  },
+  {
+   "start": 885.76,
+   "duration": 4.32,
+   "text": "corners, right? Then take a glass of"
+  },
+  {
+   "start": 887.76,
+   "duration": 5.84,
+   "text": "water, you dip it in the water, and then"
+  },
+  {
+   "start": 890.08,
+   "duration": 5.76,
+   "text": "it kind of selfseals up. Then you put in"
+  },
+  {
+   "start": 893.6,
+   "duration": 5.12,
+   "text": "your mouth. Tada. And you don't taste a"
+  },
+  {
+   "start": 895.84,
+   "duration": 5.36,
+   "text": "thing. Okay. Now,"
+  },
+  {
+   "start": 898.72,
+   "duration": 4.32,
+   "text": "if you want to try this at home, start"
+  },
+  {
+   "start": 901.2,
+   "duration": 4.24,
+   "text": "small. Work your way up. I don't want"
+  },
+  {
+   "start": 903.04,
+   "duration": 8.72,
+   "text": "anyone to choke on it. I'm up to about a"
+  },
+  {
+   "start": 905.44,
+   "duration": 8.96,
+   "text": "teaspoon. So I use it to take my bat"
+  },
+  {
+   "start": 911.76,
+   "duration": 5.36,
+   "text": "powder every day. Black cumin, amla,"
+  },
+  {
+   "start": 914.4,
+   "duration": 4.72,
+   "text": "turmeric. My bat powder. So 1/4 teaspoon"
+  },
+  {
+   "start": 917.12,
+   "duration": 4.0,
+   "text": "a day of the black cumin, a/3 of a"
+  },
+  {
+   "start": 919.12,
+   "duration": 4.24,
+   "text": "teaspoon a day of the amla, and then a/4"
+  },
+  {
+   "start": 921.12,
+   "duration": 6.8,
+   "text": "teaspoon a day of the turmeric or"
+  },
+  {
+   "start": 923.36,
+   "duration": 8.96,
+   "text": "basically just a teaspoon a day of a 3"
+  },
+  {
+   "start": 927.92,
+   "duration": 6.0,
+   "text": "to 4:3 ratio of black cumin, amla, and"
+  },
+  {
+   "start": 932.32,
+   "duration": 3.76,
+   "text": "turmeric. And you put in your edible"
+  },
+  {
+   "start": 933.92,
+   "duration": 5.04,
+   "text": "film and you're set to go. Now, there's"
+  },
+  {
+   "start": 936.08,
+   "duration": 4.72,
+   "text": "other ways to swallow unpleasant"
+  },
+  {
+   "start": 938.96,
+   "duration": 3.76,
+   "text": "powders. You could use pre-filled"
+  },
+  {
+   "start": 940.8,
+   "duration": 3.76,
+   "text": "capsules. You could fill capsules"
+  },
+  {
+   "start": 942.72,
+   "duration": 3.28,
+   "text": "yourself with a little capsule maker or"
+  },
+  {
+   "start": 944.56,
+   "duration": 4.0,
+   "text": "just make a shot. You right. You could"
+  },
+  {
+   "start": 946.0,
+   "duration": 5.12,
+   "text": "take that teaspoon, put it in a little"
+  },
+  {
+   "start": 948.56,
+   "duration": 5.36,
+   "text": "thing with some water, stir it up, and"
+  },
+  {
+   "start": 951.12,
+   "duration": 5.84,
+   "text": "just drink it down. I call the curry"
+  },
+  {
+   "start": 953.92,
+   "duration": 6.16,
+   "text": "slurry method. Whatever floats your"
+  },
+  {
+   "start": 956.96,
+   "duration": 5.84,
+   "text": "boat. Okay, here's where we ended up."
+  },
+  {
+   "start": 960.08,
+   "duration": 6.16,
+   "text": "The bland components find their way into"
+  },
+  {
+   "start": 962.8,
+   "duration": 5.6,
+   "text": "my sprinkle on meals powder. The nasty"
+  },
+  {
+   "start": 966.24,
+   "duration": 4.08,
+   "text": "bits go into the edible film. And then"
+  },
+  {
+   "start": 968.4,
+   "duration": 4.4,
+   "text": "for the stuff I like, the tasty"
+  },
+  {
+   "start": 970.32,
+   "duration": 4.24,
+   "text": "components that goes into my regular"
+  },
+  {
+   "start": 972.8,
+   "duration": 4.4,
+   "text": "meal rotation. So for example, for"
+  },
+  {
+   "start": 974.56,
+   "duration": 6.0,
+   "text": "breakfast, I might have a warm grain"
+  },
+  {
+   "start": 977.2,
+   "duration": 6.48,
+   "text": "like my creme chocolate pomegranate roll"
+  },
+  {
+   "start": 980.56,
+   "duration": 6.48,
+   "text": "ball or just some oats for the defrosted"
+  },
+  {
+   "start": 983.68,
+   "duration": 6.96,
+   "text": "frozen berries. Lemon balm is in the"
+  },
+  {
+   "start": 987.04,
+   "duration": 6.56,
+   "text": "mint family. So, I mix it in a 1:3 ratio"
+  },
+  {
+   "start": 990.64,
+   "duration": 5.52,
+   "text": "with freeze-dried strawberry powder, and"
+  },
+  {
+   "start": 993.6,
+   "duration": 4.96,
+   "text": "you I just put a heaping tablespoon of"
+  },
+  {
+   "start": 996.16,
+   "duration": 4.56,
+   "text": "that um into whatever I'm having that"
+  },
+  {
+   "start": 998.56,
+   "duration": 5.12,
+   "text": "morning. I make it chocolatey with cocoa"
+  },
+  {
+   "start": 1000.72,
+   "duration": 5.28,
+   "text": "powder, uh my nut, seeds, barberries."
+  },
+  {
+   "start": 1003.68,
+   "duration": 5.92,
+   "text": "Got my barberries, some chocolate"
+  },
+  {
+   "start": 1006.0,
+   "duration": 5.12,
+   "text": "balsamic vinegar, and of course, two two"
+  },
+  {
+   "start": 1009.6,
+   "duration": 4.4,
+   "text": "tablespoons of the portfolio plus"
+  },
+  {
+   "start": 1011.12,
+   "duration": 5.44,
+   "text": "powder. So, boom. And that's like 17"
+  },
+  {
+   "start": 1014.0,
+   "duration": 5.52,
+   "text": "things checked off and I've hardly even"
+  },
+  {
+   "start": 1016.56,
+   "duration": 5.2,
+   "text": "woken up yet. For lunch, I've been doing"
+  },
+  {
+   "start": 1019.52,
+   "duration": 5.68,
+   "text": "a lot of kind of Italian recently. So,"
+  },
+  {
+   "start": 1021.76,
+   "duration": 5.76,
+   "text": "whole grain pasta dishes like kak,"
+  },
+  {
+   "start": 1025.2,
+   "duration": 4.56,
+   "text": "which is mac and cheese, but with hummus"
+  },
+  {
+   "start": 1027.52,
+   "duration": 4.48,
+   "text": "instead of cheese. So, the garlic,"
+  },
+  {
+   "start": 1029.76,
+   "duration": 4.8,
+   "text": "savory, artichokes, and mushrooms pair"
+  },
+  {
+   "start": 1032.0,
+   "duration": 4.24,
+   "text": "perfectly well. But let's say you hate"
+  },
+  {
+   "start": 1034.56,
+   "duration": 3.76,
+   "text": "the taste of garlic and instead you cook"
+  },
+  {
+   "start": 1036.24,
+   "duration": 3.6,
+   "text": "a lot of Indian. Okay, fine. Then you're"
+  },
+  {
+   "start": 1038.32,
+   "duration": 3.36,
+   "text": "making bag [clears throat]"
+  },
+  {
+   "start": 1039.84,
+   "duration": 3.36,
+   "text": "powder, right?"
+  },
+  {
+   "start": 1041.68,
+   "duration": 3.36,
+   "text": "uh make a lot of Middle Eastern bowls."
+  },
+  {
+   "start": 1043.2,
+   "duration": 3.52,
+   "text": "They just use the sumac directly in the"
+  },
+  {
+   "start": 1045.04,
+   "duration": 2.96,
+   "text": "meals. You don't need to put it in the"
+  },
+  {
+   "start": 1046.72,
+   "duration": 2.64,
+   "text": "powder, right? Same thing with like"
+  },
+  {
+   "start": 1048.0,
+   "duration": 2.56,
+   "text": "remember the artich choke extract. You"
+  },
+  {
+   "start": 1049.36,
+   "duration": 3.28,
+   "text": "can use that instead of actually using"
+  },
+  {
+   "start": 1050.56,
+   "duration": 4.16,
+   "text": "artich chokes. Then the afternoon, I'll"
+  },
+  {
+   "start": 1052.64,
+   "duration": 3.76,
+   "text": "have some green tea. The apples make a"
+  },
+  {
+   "start": 1054.72,
+   "duration": 4.08,
+   "text": "great dessert. The sweet potatoes can be"
+  },
+  {
+   "start": 1056.4,
+   "duration": 4.72,
+   "text": "a hearty snack or air fried as fries on"
+  },
+  {
+   "start": 1058.8,
+   "duration": 4.32,
+   "text": "the side. Not something I do every day,"
+  },
+  {
+   "start": 1061.12,
+   "duration": 4.48,
+   "text": "but it's just I want to include them on"
+  },
+  {
+   "start": 1063.12,
+   "duration": 4.64,
+   "text": "the list as a reminder to try them out."
+  },
+  {
+   "start": 1065.6,
+   "duration": 4.4,
+   "text": "You can also get purple sweet potato"
+  },
+  {
+   "start": 1067.76,
+   "duration": 3.92,
+   "text": "powder. They put in smoothies or"
+  },
+  {
+   "start": 1070.0,
+   "duration": 5.28,
+   "text": "something. get these bright purple"
+  },
+  {
+   "start": 1071.68,
+   "duration": 5.28,
+   "text": "smoothies that kids will love. I do my"
+  },
+  {
+   "start": 1075.28,
+   "duration": 3.28,
+   "text": "bat powder in the morning along with a"
+  },
+  {
+   "start": 1076.96,
+   "duration": 4.96,
+   "text": "capsule of the plant sterile esters,"
+  },
+  {
+   "start": 1078.56,
+   "duration": 4.96,
+   "text": "bergamont extract, DHA, and vitamin D."
+  },
+  {
+   "start": 1081.92,
+   "duration": 3.92,
+   "text": "Then I take an additional capsule of"
+  },
+  {
+   "start": 1083.52,
+   "duration": 4.4,
+   "text": "plant steriles at lunch and dinner along"
+  },
+  {
+   "start": 1085.84,
+   "duration": 4.24,
+   "text": "with a two tablespoon sprinkles of bland"
+  },
+  {
+   "start": 1087.92,
+   "duration": 4.56,
+   "text": "powder. I don't have room in my edible"
+  },
+  {
+   "start": 1090.08,
+   "duration": 4.56,
+   "text": "film for the papali. I didn't want to do"
+  },
+  {
+   "start": 1092.48,
+   "duration": 4.56,
+   "text": "two films a day. That would change"
+  },
+  {
+   "start": 1094.64,
+   "duration": 4.56,
+   "text": "though if the purported benefits do"
+  },
+  {
+   "start": 1097.04,
+   "duration": 4.16,
+   "text": "become more than just theoretical."
+  },
+  {
+   "start": 1099.2,
+   "duration": 5.12,
+   "text": "Likewise, if my 10-year risk of heart"
+  },
+  {
+   "start": 1101.2,
+   "duration": 5.92,
+   "text": "disease ever crept up to 5%, I would"
+  },
+  {
+   "start": 1104.32,
+   "duration": 4.48,
+   "text": "start a statin in a heartbeat. And I'm"
+  },
+  {
+   "start": 1107.12,
+   "duration": 4.08,
+   "text": "still waiting on better data for the"
+  },
+  {
+   "start": 1108.8,
+   "duration": 4.08,
+   "text": "torine. I think it's totally reasonable"
+  },
+  {
+   "start": 1111.2,
+   "duration": 3.68,
+   "text": "not to wait. It all depends on your risk"
+  },
+  {
+   "start": 1112.88,
+   "duration": 4.56,
+   "text": "tolerance, both in in both directions,"
+  },
+  {
+   "start": 1114.88,
+   "duration": 7.52,
+   "text": "both safety and potentially missing out"
+  },
+  {
+   "start": 1117.44,
+   "duration": 6.64,
+   "text": "on any benefits. Okay. If all you do is"
+  },
+  {
+   "start": 1122.4,
+   "duration": 4.64,
+   "text": "go out and eat the apple once in a"
+  },
+  {
+   "start": 1124.08,
+   "duration": 4.24,
+   "text": "while, great. Your body, your choice,"
+  },
+  {
+   "start": 1127.04,
+   "duration": 2.88,
+   "text": "right? You know, I try to keep things"
+  },
+  {
+   "start": 1128.32,
+   "duration": 3.6,
+   "text": "simple. You know, I hate substance. God"
+  },
+  {
+   "start": 1129.92,
+   "duration": 4.56,
+   "text": "knows what's in them half the time. But"
+  },
+  {
+   "start": 1131.92,
+   "duration": 5.12,
+   "text": "given the evidence that we should try to"
+  },
+  {
+   "start": 1134.48,
+   "duration": 5.36,
+   "text": "lower our LDL as much as possible, I"
+  },
+  {
+   "start": 1137.04,
+   "duration": 6.32,
+   "text": "wanted to give everyone lay out every"
+  },
+  {
+   "start": 1139.84,
+   "duration": 6.88,
+   "text": "tool I could find. So, you can mix and"
+  },
+  {
+   "start": 1143.36,
+   "duration": 7.12,
+   "text": "match um them together to have as much"
+  },
+  {
+   "start": 1146.72,
+   "duration": 5.76,
+   "text": "control over your destiny as you want."
+  },
+  {
+   "start": 1150.48,
+   "duration": 4.32,
+   "text": "To track your progress, you can start by"
+  },
+  {
+   "start": 1152.48,
+   "duration": 4.32,
+   "text": "getting a free LDL cholesterol test by"
+  },
+  {
+   "start": 1154.8,
+   "duration": 3.76,
+   "text": "going to familyheart.org."
+  },
+  {
+   "start": 1156.8,
+   "duration": 3.6,
+   "text": "thanks to the nonprofit family heart"
+  },
+  {
+   "start": 1158.56,
+   "duration": 3.6,
+   "text": "foundation. They just send it to you in"
+  },
+  {
+   "start": 1160.4,
+   "duration": 3.28,
+   "text": "the mail. Then you can have your doctor"
+  },
+  {
+   "start": 1162.16,
+   "duration": 3.76,
+   "text": "order tests for you every month to see"
+  },
+  {
+   "start": 1163.68,
+   "duration": 5.04,
+   "text": "how you're doing. Or if there's a local"
+  },
+  {
+   "start": 1165.92,
+   "duration": 5.12,
+   "text": "Quest or Lab Core location near you, you"
+  },
+  {
+   "start": 1168.72,
+   "duration": 4.4,
+   "text": "can just order your own test. Or at the"
+  },
+  {
+   "start": 1171.04,
+   "duration": 4.48,
+   "text": "same time, you can get a little"
+  },
+  {
+   "start": 1173.12,
+   "duration": 4.0,
+   "text": "cholesterol testing machine that uses"
+  },
+  {
+   "start": 1175.52,
+   "duration": 3.52,
+   "text": "little drops of blood and gives you a"
+  },
+  {
+   "start": 1177.12,
+   "duration": 3.68,
+   "text": "digital readout in a few minutes. You"
+  },
+  {
+   "start": 1179.04,
+   "duration": 3.52,
+   "text": "could check it every week, try out"
+  },
+  {
+   "start": 1180.8,
+   "duration": 5.12,
+   "text": "different foods and supplements, and see"
+  },
+  {
+   "start": 1182.56,
+   "duration": 5.2,
+   "text": "what works for you. I hope this video"
+  },
+  {
+   "start": 1185.92,
+   "duration": 5.84,
+   "text": "helped in the very least gave you some"
+  },
+  {
+   "start": 1187.76,
+   "duration": 6.97,
+   "text": "ideas from the bottom of my heart to"
+  },
+  {
+   "start": 1191.76,
+   "duration": 4.8,
+   "text": "your future even healthier heart."
+  },
+  {
+   "start": 1194.73,
+   "duration": 5.55,
+   "text": "[music] This is Dr. Michael McGregor"
+  },
+  {
+   "start": 1196.56,
+   "duration": 3.72,
+   "text": "with nutritionfacts.org."
+  },
+  {
+   "start": 1200.32,
+   "duration": 4.0,
+   "text": "Visit nutritionfacts.org/audio [music]"
+  },
+  {
+   "start": 1202.48,
+   "duration": 3.39,
+   "text": "to see all the podcast episodes with"
+  },
+  {
+   "start": 1204.32,
+   "duration": 4.32,
+   "text": "descriptions that include links to their"
+  },
+  {
+   "start": 1205.87,
+   "duration": 4.58,
+   "text": "[music] associated videos. Sources cited"
+  },
+  {
+   "start": 1208.64,
+   "duration": 3.68,
+   "text": "and other details are available on each"
+  },
+  {
+   "start": 1210.45,
+   "duration": 4.35,
+   "text": "[music] video's page. Information about"
+  },
+  {
+   "start": 1212.32,
+   "duration": 4.32,
+   "text": "my books, How Not to Die, How Not to"
+  },
+  {
+   "start": 1214.8,
+   "duration": 3.52,
+   "text": "Diet, and [music] How Not to Age is at"
+  },
+  {
+   "start": 1216.64,
+   "duration": 4.08,
+   "text": "nutritionfacts.org/books."
+  },
+  {
+   "start": 1218.32,
+   "duration": 6.16,
+   "text": "And all proceeds I receive from sales of"
+  },
+  {
+   "start": 1220.72,
+   "duration": 6.8,
+   "text": "all my [music] books goes directly to"
+  },
+  {
+   "start": 1224.48,
+   "duration": 5.36,
+   "text": "charity. Now, I've got a new book in the"
+  },
+  {
+   "start": 1227.52,
+   "duration": 4.08,
+   "text": "publication pipeline, [music] How Not to"
+  },
+  {
+   "start": 1229.84,
+   "duration": 5.68,
+   "text": "Hurt. It's going to be available"
+  },
+  {
+   "start": 1231.6,
+   "duration": 5.6,
+   "text": "December 15th, 2026. And don't forget to"
+  },
+  {
+   "start": 1235.52,
+   "duration": 3.1,
+   "text": "sign up to our free newsletter,"
+  },
+  {
+   "start": 1237.2,
+   "duration": 2.4,
+   "text": "nutritionfacts.org/subscribe /subscribe"
+  },
+  {
+   "start": 1238.62,
+   "duration": 3.54,
+   "text": "[music]"
+  },
+  {
+   "start": 1239.6,
+   "duration": 5.44,
+   "text": "to stay updated on the latest byite-size"
+  },
+  {
+   "start": 1242.16,
+   "duration": 5.44,
+   "text": "videos and articles. Nutritionfacts.org"
+  },
+  {
+   "start": 1245.04,
+   "duration": 4.72,
+   "text": "is a science-based nonprofit. Everything"
+  },
+  {
+   "start": 1247.6,
+   "duration": 3.84,
+   "text": "on the website is free. There are no"
+  },
+  {
+   "start": 1249.76,
+   "duration": 3.92,
+   "text": "ads, no corporate [music] sponsorships,"
+  },
+  {
+   "start": 1251.44,
+   "duration": 3.92,
+   "text": "no kickbacks, strictly non-commercial,"
+  },
+  {
+   "start": 1253.68,
+   "duration": 4.0,
+   "text": "not selling anything. Just put it up as"
+  },
+  {
+   "start": 1255.36,
+   "duration": 4.4,
+   "text": "a public service, as a labor of love, as"
+  },
+  {
+   "start": 1257.68,
+   "duration": 3.68,
+   "text": "a tribute to my [music] grandmother"
+  },
+  {
+   "start": 1259.76,
+   "duration": 4.4,
+   "text": "whose own life was saved with"
+  },
+  {
+   "start": 1261.36,
+   "duration": 5.88,
+   "text": "evidence-based nutrition. Thanks for"
+  },
+  {
+   "start": 1264.16,
+   "duration": 3.08,
+   "text": "[music] listening."
+  }
+ ]
+}

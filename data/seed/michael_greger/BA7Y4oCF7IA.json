@@ -1,0 +1,799 @@
+{
+ "schema_version": 2,
+ "video_id": "BA7Y4oCF7IA",
+ "creator_id": "michael_greger",
+ "url": "https://www.youtube.com/watch?v=BA7Y4oCF7IA",
+ "title": "Treating Peripheral Artery Disease Naturally",
+ "published_at": "2026-11-18T12:59:53+00:00",
+ "duration_sec": 551,
+ "channel": {
+  "name": "NutritionFacts.org",
+  "id": "UCddn8dUxYdgJz3Qr5mjADtA",
+  "handle": "@NutritionFactsOrg",
+  "url": "https://www.youtube.com/channel/UCddn8dUxYdgJz3Qr5mjADtA"
+ },
+ "description": "Check out one of my favorite case reports ever published.\n\nCheck out my forthcoming book How Not to Hurt (https://nutritionfacts.org/book/how-not-to-hurt/), available now for preorders. (All proceeds received from the book are donated directly to charity.)\n\nNew subscribers to our e-newsletter always receive a free gift. Get yours here: https://nutritionfacts.org/subscribe/.\n\nHave a question about this video? Leave it in the comment section at http://nutritionfacts.org/video/treating-peripheral-artery-disease-naturally and someone on the NutritionFacts.org team will try to answer it.\n\nWant to get a list of links to all the scientific sources used in this video? Click on Sources Cited at https://nutritionfacts.org/video/treating-peripheral-artery-disease-naturally. You’ll also find a transcript and acknowledgements for the video, my blog and speaking tour schedule, and an easy way to search (by translated language even) through our videos spanning more than 2,000 health topics. \n\nThanks for watching. I hope you’ll join in the evidence-based nutrition revolution!\n-Michael Greger, MD FACLM\n\nCaptions for this video are available in several languages; you can find yours in the video settings. View important information about our translated resources: https://nutritionfacts.org/translations-info/\n\nhttps://NutritionFacts.org\n• Subscribe: https://nutritionfacts.org/subscribe\n• Donate: https://nutritionfacts.org/donate\n• Podcast : https://nutritionfacts.org/audio\n• Books: https://nutritionfacts.org/books\n• Shop: https://drgreger.org\n• Facebook: https://www.facebook.com/NutritionFacts.org\n• Twitter: https://twitter.com/nutrition_facts\n• Instagram: https://www.instagram.com/nutrition_facts_org",
+ "links": [
+  "https://nutritionfacts.org/book/how-not-to-hurt/",
+  "https://nutritionfacts.org/subscribe/",
+  "http://nutritionfacts.org/video/treating-peripheral-artery-disease-naturally",
+  "https://nutritionfacts.org/video/treating-peripheral-artery-disease-naturally",
+  "https://nutritionfacts.org/translations-info/",
+  "https://NutritionFacts.org",
+  "https://nutritionfacts.org/subscribe",
+  "https://nutritionfacts.org/donate",
+  "https://nutritionfacts.org/audio",
+  "https://nutritionfacts.org/books",
+  "https://drgreger.org",
+  "https://www.facebook.com/NutritionFacts.org",
+  "https://twitter.com/nutrition_facts",
+  "https://www.instagram.com/nutrition_facts_org"
+ ],
+ "study_links": [],
+ "chapters": [
+  {
+   "start_sec": 0,
+   "end_sec": 63,
+   "title": "Understanding PAD"
+  },
+  {
+   "start_sec": 63,
+   "end_sec": 114,
+   "title": "Limitations of surgery"
+  },
+  {
+   "start_sec": 114,
+   "end_sec": 212,
+   "title": "Dietary impact on circulation"
+  },
+  {
+   "start_sec": 212,
+   "end_sec": 261,
+   "title": "Garlic for vascular health"
+  },
+  {
+   "start_sec": 261,
+   "end_sec": 409,
+   "title": "Plant-based diet efficacy"
+  },
+  {
+   "start_sec": 409,
+   "end_sec": 488,
+   "title": "The importance of adherence"
+  },
+  {
+   "start_sec": 488,
+   "end_sec": 551,
+   "title": "Conclusion on intervention"
+  }
+ ],
+ "tags": [
+  "peripheral artery disease​",
+  "peripheral artery disease treatment",
+  "what is peripheral artery disease",
+  "atherosclerosis",
+  "atherosclerosis treatment",
+  "claudication​",
+  "health",
+  "nutrition",
+  "how not to die",
+  "how not to diet",
+  "how not to age",
+  "how not to hurt",
+  "nutrition facts",
+  "nutritionfacts.org",
+  "dr greger",
+  "michael greger",
+  "dr michael greger",
+  "dr gregor"
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi_webp/BA7Y4oCF7IA/maxresdefault.webp",
+ "metadata_fetched_at": "2026-12-06T22:01:23+00:00",
+ "transcript": {
+  "language_code": "en",
+  "is_generated": false,
+  "fetched_at": "2026-12-06T21:50:33+00:00"
+ },
+ "snippets": [
+  {
+   "start": 6.91,
+   "duration": 4.01,
+   "text": "The first documented reversal\nof atherosclerosis in people was not in the"
+  },
+  {
+   "start": 10.92,
+   "duration": 4.94,
+   "text": "coronary arteries going to the heart, but\nin the femoral arteries going to the legs."
+  },
+  {
+   "start": 15.86,
+   "duration": 4.41,
+   "text": "Globally, hundreds of millions suffer\nfrom peripheral artery disease,"
+  },
+  {
+   "start": 20.27,
+   "duration": 3.97,
+   "text": "where atherosclerotic clogs impair\nblood flow to our extremities."
+  },
+  {
+   "start": 24.85,
+   "duration": 3.72,
+   "text": "This causes a cramping pain in the calves\nwhen walking, called claudication."
+  },
+  {
+   "start": 29.04,
+   "duration": 4.09,
+   "text": "That was one of the reasons my grandmother\nwas confined to a wheelchair waiting to die,"
+  },
+  {
+   "start": 33.13,
+   "duration": 5.22,
+   "text": "until her life was saved\nby evidence-based nutrition."
+  },
+  {
+   "start": 38.38,
+   "duration": 1.09,
+   "text": "Thanks to Nathan Pritikin,"
+  },
+  {
+   "start": 39.48,
+   "duration": 3.38,
+   "text": "her near-miraculous recovery from heart\ndisease gave her 31 more years of vim"
+  },
+  {
+   "start": 42.86,
+   "duration": 1.43,
+   "text": "and vigor on her own two feet."
+  },
+  {
+   "start": 44.29,
+   "duration": 4.07,
+   "text": "Her story is what inspired me to\ndedicate my life to this work,"
+  },
+  {
+   "start": 48.36,
+   "duration": 4.01,
+   "text": "to go into medicine, to start\nNutritionFacts.org, to write How Not to Die,"
+  },
+  {
+   "start": 52.37,
+   "duration": 4.32,
+   "text": "and furthermore to donate 100% of the\nproceeds from all my books to charity."
+  },
+  {
+   "start": 56.73,
+   "duration": 5.05,
+   "text": "I just want to do for everyone's\nfamily what Pritikin did for my family."
+  },
+  {
+   "start": 63.61,
+   "duration": 5.75,
+   "text": "Approximately 7% of individuals older\nthan 60 may suffer from claudication."
+  },
+  {
+   "start": 69.4,
+   "duration": 4.14,
+   "text": "There are similar angioplasty and stent\nprocedures for the arteries going to our legs"
+  },
+  {
+   "start": 73.54,
+   "duration": 3.12,
+   "text": "and similar randomized controlled\ntrials showing they offer no benefit"
+  },
+  {
+   "start": 76.66,
+   "duration": 4.54,
+   "text": "compared to supervised exercise\ntherapy and medical management."
+  },
+  {
+   "start": 81.2,
+   "duration": 1.19,
+   "text": "The IRONIC trial,"
+  },
+  {
+   "start": 82.4,
+   "duration": 4.82,
+   "text": "which stands for Invasive Revascularization\nor Not in Intermittent Claudication,"
+  },
+  {
+   "start": 87.31,
+   "duration": 3.82,
+   "text": "for example,\nfound that such invasive procedures,"
+  },
+  {
+   "start": 91.13,
+   "duration": 3.02,
+   "text": "including Roto-Rooter-type techniques,\nopen surgery,"
+  },
+  {
+   "start": 94.15,
+   "duration": 4.1,
+   "text": "and bypass operations,\noffered no long-term benefit."
+  },
+  {
+   "start": 98.25,
+   "duration": 3.32,
+   "text": "Ironic indeed.\nSuch interventions,"
+  },
+  {
+   "start": 101.57,
+   "duration": 3.51,
+   "text": "a 2025 review concluded,\ncan often lead to patient harm,"
+  },
+  {
+   "start": 105.08,
+   "duration": 2.1,
+   "text": "including a treatment trap,"
+  },
+  {
+   "start": 107.18,
+   "duration": 4.4,
+   "text": "in which an initial vascular procedure\nmay lead to multiple additional procedures"
+  },
+  {
+   "start": 111.62,
+   "duration": 1.5,
+   "text": "and even amputation."
+  },
+  {
+   "start": 114.35,
+   "duration": 2.53,
+   "text": "Is there anything\nwe can do with diet?"
+  },
+  {
+   "start": 116.88,
+   "duration": 3.43,
+   "text": "For the management\nof peripheral vascular disease,"
+  },
+  {
+   "start": 120.35,
+   "duration": 3.78,
+   "text": "clinical practice guidelines recommend\na healthy diet rich in legumes,"
+  },
+  {
+   "start": 124.14,
+   "duration": 2.28,
+   "text": "dietary fiber, nuts,\nfruits, and vegetables."
+  },
+  {
+   "start": 126.45,
+   "duration": 4.96,
+   "text": "We've known for 25 years that even a partial\nreplacement of animal protein with soy"
+  },
+  {
+   "start": 131.41,
+   "duration": 4.13,
+   "text": "protein in our diet significantly\nimproves artery function within weeks"
+  },
+  {
+   "start": 135.58,
+   "duration": 1.59,
+   "text": "But what about other beans?"
+  },
+  {
+   "start": 137.51,
+   "duration": 5.67,
+   "text": "Enter daily non-soy legume consumption\nreverses vascular impairment due"
+  },
+  {
+   "start": 143.18,
+   "duration": 1.82,
+   "text": "to peripheral artery disease,"
+  },
+  {
+   "start": 145.0,
+   "duration": 3.94,
+   "text": "a study in which 26 patients were asked\nto consume half a cup of cooked beans,"
+  },
+  {
+   "start": 149.13,
+   "duration": 2.9,
+   "text": "peas, lentils,\nor chickpeas each day for 8 weeks."
+  },
+  {
+   "start": 152.74,
+   "duration": 4.2,
+   "text": "2 months of added beans to their diet didn't\njust slow down the progression of their"
+  },
+  {
+   "start": 156.93,
+   "duration": 4.46,
+   "text": "disease; on average,\nthe circulation in their legs got better."
+  },
+  {
+   "start": 162.77,
+   "duration": 3.22,
+   "text": "Peripheral artery disease is typically\ndiagnosed and monitored using"
+  },
+  {
+   "start": 165.99,
+   "duration": 5.36,
+   "text": "the ankle-brachial index, the ratio of blood\npressure at the ankle compared to the arm."
+  },
+  {
+   "start": 171.35,
+   "duration": 6.21,
+   "text": "If the index falls below 0.9, it indicates a\nclog in the flow of blood to the lower body."
+  },
+  {
+   "start": 177.74,
+   "duration": 3.15,
+   "text": "When study participants added some\nhummus or lentil soup to their diets,"
+  },
+  {
+   "start": 180.89,
+   "duration": 3.55,
+   "text": "they experienced significant improvements\nin both their LDL cholesterol"
+  },
+  {
+   "start": 184.48,
+   "duration": 1.5,
+   "text": "and ankle-brachial index."
+  },
+  {
+   "start": 186.41,
+   "duration": 4.15,
+   "text": "In 4 of the participants, their index\neven jumped into the normal range."
+  },
+  {
+   "start": 190.56,
+   "duration": 4.54,
+   "text": "The researchers concluded that a legume-rich\ndiet can elicit major improvements"
+  },
+  {
+   "start": 195.14,
+   "duration": 4.63,
+   "text": "in arterial function. Now,\nthe study did not have a control group,"
+  },
+  {
+   "start": 199.77,
+   "duration": 3.93,
+   "text": "but peripheral artery disease\npatients tend to get worse,"
+  },
+  {
+   "start": 203.71,
+   "duration": 0.7,
+   "text": "not better."
+  },
+  {
+   "start": 205.72,
+   "duration": 2.43,
+   "text": "Resveratrol supplements,\nfish oil,"
+  },
+  {
+   "start": 208.15,
+   "duration": 3.73,
+   "text": "and flaxseed all failed to improve\nclaudication or walking performance."
+  },
+  {
+   "start": 211.91,
+   "duration": 1.04,
+   "text": "Other than legumes,"
+  },
+  {
+   "start": 212.96,
+   "duration": 4.26,
+   "text": "are there other foods that may be\nparticularly helpful for peripheral vascular disease?"
+  },
+  {
+   "start": 217.21,
+   "duration": 3.86,
+   "text": "A single pinch of plain garlic powder,"
+  },
+  {
+   "start": 221.57,
+   "duration": 3.54,
+   "text": "about 300 mg, can significantly thin\nthe blood 4 to 6 hours after consumption."
+  },
+  {
+   "start": 225.15,
+   "duration": 3.49,
+   "text": "Might this help patients with\nperipheral vascular disease?"
+  },
+  {
+   "start": 228.64,
+   "duration": 1.47,
+   "text": "A randomized, double-blind,"
+  },
+  {
+   "start": 230.11,
+   "duration": 3.65,
+   "text": "placebo-controlled trial out\nof Germany put it to the test."
+  },
+  {
+   "start": 234.3,
+   "duration": 3.83,
+   "text": "Patients with peripheral vascular disease\nwho couldn't walk without pain for more than"
+  },
+  {
+   "start": 238.13,
+   "duration": 5.37,
+   "text": "about a tenth of a mile were randomized\nto coated pills containing 1/8 of a teaspoon"
+  },
+  {
+   "start": 243.5,
+   "duration": 2.69,
+   "text": "of garlic powder or placebo\npills twice a day."
+  },
+  {
+   "start": 246.64,
+   "duration": 2.01,
+   "text": "The garlic benefit\nwas relatively small,"
+  },
+  {
+   "start": 248.69,
+   "duration": 4.76,
+   "text": "an increase in walking distance\nof about 29% compared to 18% on placebo,"
+  },
+  {
+   "start": 253.45,
+   "duration": 2.48,
+   "text": "and took 4 to 6\nweeks to manifest."
+  },
+  {
+   "start": 255.98,
+   "duration": 4.97,
+   "text": "But the amount of garlic powder used\nwould cost less than a penny per day."
+  },
+  {
+   "start": 260.95,
+   "duration": 6.99,
+   "text": "What if the entire diet were\ncentered around healthy plant foods?"
+  },
+  {
+   "start": 267.98,
+   "duration": 1.45,
+   "text": "We've known since the 1950s,"
+  },
+  {
+   "start": 269.44,
+   "duration": 3.43,
+   "text": "from one of the first-ever dietary\ncardiovascular disease reversal studies"
+  },
+  {
+   "start": 272.9,
+   "duration": 0.75,
+   "text": "published,"
+  },
+  {
+   "start": 273.65,
+   "duration": 5.14,
+   "text": "that within days we can effectively turn\ndiseases like peripheral artery circulation"
+  },
+  {
+   "start": 278.84,
+   "duration": 2.13,
+   "text": "on and off like a light switch,"
+  },
+  {
+   "start": 280.97,
+   "duration": 3.95,
+   "text": "simply by switching people between\nan essentially fat-free plant-based diet and"
+  },
+  {
+   "start": 284.92,
+   "duration": 4.15,
+   "text": "the more conventional diet that contributed\nto the problem in the first place."
+  },
+  {
+   "start": 289.12,
+   "duration": 1.81,
+   "text": "The study was published\nin a top-tier journal,"
+  },
+  {
+   "start": 290.93,
+   "duration": 1.55,
+   "text": "funded in part by the American\nHeart Association,"
+  },
+  {
+   "start": 292.52,
+   "duration": 4.58,
+   "text": "yet it's been largely\nmemory-holed from existence."
+  },
+  {
+   "start": 299.0,
+   "duration": 3.56,
+   "text": "The first randomized controlled trial\npitting a plant-based diet versus the"
+  },
+  {
+   "start": 303.06,
+   "duration": 5.25,
+   "text": "American Heart Association's typical low-fat\ndiet was presented in 1975 by Pritikin"
+  },
+  {
+   "start": 308.32,
+   "duration": 4.14,
+   "text": "and colleagues. After 5 months\nof exercise on the American Heart Diet,"
+  },
+  {
+   "start": 312.46,
+   "duration": 3.07,
+   "text": "patients were able\nto walk 3 times farther."
+  },
+  {
+   "start": 315.53,
+   "duration": 5.25,
+   "text": "Great! But the same amount of exercise\non a plant-based diet enabled patients"
+  },
+  {
+   "start": 320.78,
+   "duration": 4.95,
+   "text": "with severe peripheral vascular\ndisease to walk 50 times farther."
+  },
+  {
+   "start": 325.73,
+   "duration": 4.96,
+   "text": "Maximum walking time\nincreased by 5,870%."
+  },
+  {
+   "start": 333.18,
+   "duration": 4.36,
+   "text": "Pritikin researchers showed that\nclaudication pain could be eliminated within"
+  },
+  {
+   "start": 337.53,
+   "duration": 2.56,
+   "text": "26 days in more than\n2/3 of patients."
+  },
+  {
+   "start": 340.1,
+   "duration": 3.63,
+   "text": "They started the study hardly\neven able to walk much at all,"
+  },
+  {
+   "start": 343.77,
+   "duration": 4.48,
+   "text": "but on a healthy enough diet could increase\ntheir walking from essentially zero to more"
+  },
+  {
+   "start": 348.25,
+   "duration": 1.95,
+   "text": "than 2 hours a day\nin less than a month."
+  },
+  {
+   "start": 350.2,
+   "duration": 4.81,
+   "text": "One of my favorite case reports\nwas published by Pritikin in 1982."
+  },
+  {
+   "start": 355.01,
+   "duration": 6.32,
+   "text": "A 46-year-old physical education instructor\ncouldn't walk more than 100 yards without"
+  },
+  {
+   "start": 361.33,
+   "duration": 2.36,
+   "text": "extreme pain. No wonder,"
+  },
+  {
+   "start": 363.69,
+   "duration": 7.33,
+   "text": "since both of his femoral arteries\nin his mid-thigh were 100% clogged up."
+  },
+  {
+   "start": 371.02,
+   "duration": 1.91,
+   "text": "Within 26 days\nof Pritikin's live-in program,"
+  },
+  {
+   "start": 372.93,
+   "duration": 2.75,
+   "text": "his cholesterol dropped\nby more than 100 points,"
+  },
+  {
+   "start": 375.68,
+   "duration": 3.44,
+   "text": "and he was able to walk\nmiles with little pain."
+  },
+  {
+   "start": 379.12,
+   "duration": 5.02,
+   "text": "By the end of the year, he had walked\n600 miles and jogged more than 1,000."
+  },
+  {
+   "start": 384.13,
+   "duration": 4.28,
+   "text": "The next year,\nhe ran the Chicago Marathon."
+  },
+  {
+   "start": 388.41,
+   "duration": 5.81,
+   "text": "Jogging thousands of miles a year,\nhis best time was 5 miles in 41 minutes."
+  },
+  {
+   "start": 394.22,
+   "duration": 5.56,
+   "text": "This average of nearly 8 minutes per mile is\na remarkable achievement for a man who was"
+  },
+  {
+   "start": 399.78,
+   "duration": 5.96,
+   "text": "a candidate for a bilateral femoral artery\nbypass operation with zero pulses below"
+  },
+  {
+   "start": 405.74,
+   "duration": 1.68,
+   "text": "the thigh 4 years earlier."
+  },
+  {
+   "start": 409.3,
+   "duration": 2.77,
+   "text": "The diet only works if you eat it,\nthough."
+  },
+  {
+   "start": 412.07,
+   "duration": 4.23,
+   "text": "A group of Canadian researchers tried\nunsuccessfully to replicate Pritikin's work"
+  },
+  {
+   "start": 416.3,
+   "duration": 4.71,
+   "text": "by randomizing peripheral vascular disease\npatients to advice to eat either a Pritikin"
+  },
+  {
+   "start": 421.0,
+   "duration": 2.0,
+   "text": "diet or an American Heart\nAssociation diet for a year,"
+  },
+  {
+   "start": 423.04,
+   "duration": 3.83,
+   "text": "and they saw little\ndifference in outcomes."
+  },
+  {
+   "start": 426.87,
+   "duration": 1.21,
+   "text": "You can guess why."
+  },
+  {
+   "start": 429.27,
+   "duration": 4.4,
+   "text": "Just because people are told to eat a\nspecific diet doesn't mean they actually do it."
+  },
+  {
+   "start": 433.67,
+   "duration": 2.81,
+   "text": "Dr. David Katz,"
+  },
+  {
+   "start": 436.52,
+   "duration": 3.41,
+   "text": "founding director of the Yale-Griffin\nPrevention Research Center and past"
+  },
+  {
+   "start": 439.94,
+   "duration": 2.82,
+   "text": "president of the American\nCollege of Lifestyle Medicine,"
+  },
+  {
+   "start": 442.8,
+   "duration": 5.05,
+   "text": "wrote an editorial entitled Lifestyle\nMedicine and the Parable of the Tiny"
+  },
+  {
+   "start": 447.85,
+   "duration": 0.82,
+   "text": "Parachute."
+  },
+  {
+   "start": 449.79,
+   "duration": 4.71,
+   "text": "If there was a randomized controlled\nexperiment of parachutes that ended with"
+  },
+  {
+   "start": 454.5,
+   "duration": 3.17,
+   "text": "a jumble of mangled bodies,\nquote-unquote,"
+  },
+  {
+   "start": 457.68,
+   "duration": 1.99,
+   "text": "proving that parachutes\ndon't work,"
+  },
+  {
+   "start": 460.06,
+   "duration": 3.62,
+   "text": "you'd have to question what the\nintervention group actually did."
+  },
+  {
+   "start": 463.68,
+   "duration": 5.72,
+   "text": "Dr. Katz writes, what if our\nparachutes were ridiculously tiny,"
+  },
+  {
+   "start": 469.4,
+   "duration": 3.08,
+   "text": "each the size\nof a postage stamp?"
+  },
+  {
+   "start": 472.52,
+   "duration": 3.74,
+   "text": "Or what if they were opened too late, each\ndeployed within mere inches of the ground?"
+  },
+  {
+   "start": 476.3,
+   "duration": 2.11,
+   "text": "Or maybe they were both\ntoo little and too late."
+  },
+  {
+   "start": 478.45,
+   "duration": 5.53,
+   "text": "In that case, our experiment actually tells\nus nothing about the value of parachutes."
+  },
+  {
+   "start": 484.02,
+   "duration": 4.79,
+   "text": "It simply tells us that too little\nis too little, and too late is too late."
+  },
+  {
+   "start": 488.81,
+   "duration": 2.78,
+   "text": "Diets only work if you do them."
+  },
+  {
+   "start": 491.59,
+   "duration": 4.65,
+   "text": "Even contemporary trials that show\nplant-based diets reverse endothelial"
+  },
+  {
+   "start": 496.28,
+   "duration": 3.34,
+   "text": "dysfunction in patients with peripheral\nartery disease are limited in their"
+  },
+  {
+   "start": 499.67,
+   "duration": 2.79,
+   "text": "generalization due\nto compliance issues."
+  },
+  {
+   "start": 502.45,
+   "duration": 4.36,
+   "text": "About 1 in 5 peripheral artery disease\npatients were unwilling to participate in"
+  },
+  {
+   "start": 506.81,
+   "duration": 3.57,
+   "text": "a trial in which they risked being\nrandomized into a plant-based group."
+  },
+  {
+   "start": 510.42,
+   "duration": 0.81,
+   "text": "And further,"
+  },
+  {
+   "start": 511.23,
+   "duration": 3.53,
+   "text": "about 1 in 5 who did end up\nin the plant-based group dropped out before"
+  },
+  {
+   "start": 514.76,
+   "duration": 2.46,
+   "text": "the 4-month trial was complete."
+  },
+  {
+   "start": 517.26,
+   "duration": 4.06,
+   "text": "So, the significant improvement in their\ndisease may only apply to individuals"
+  },
+  {
+   "start": 521.32,
+   "duration": 2.78,
+   "text": "capable of adhering\nto the intervention."
+  },
+  {
+   "start": 525.58,
+   "duration": 1.87,
+   "text": "If you found this video helpful,"
+  },
+  {
+   "start": 527.49,
+   "duration": 5.03,
+   "text": "please like and subscribe to our YouTube\nchannel and sign up for our free email"
+  },
+  {
+   "start": 532.64,
+   "duration": 2.14,
+   "text": "newsletter\nat nutritionfacts.org."
+  }
+ ]
+}

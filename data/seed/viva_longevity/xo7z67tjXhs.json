@@ -1,0 +1,4203 @@
+{
+ "schema_version": 2,
+ "video_id": "xo7z67tjXhs",
+ "creator_id": "viva_longevity",
+ "url": "https://www.youtube.com/watch?v=xo7z67tjXhs",
+ "title": "The Ozempic Truth No One Wants To Say",
+ "published_at": "2026-06-13T14:00:10+00:00",
+ "duration_sec": 2087,
+ "channel": {
+  "name": "Viva Longevity!",
+  "id": "UCfaLzWu44t7TrOMxf5n2dYw",
+  "handle": "@Viva-Longevity",
+  "url": "https://www.youtube.com/channel/UCfaLzWu44t7TrOMxf5n2dYw"
+ },
+ "description": "The closest thing to the Ozempic revolution is the invention of the smartphone—for better and for worse. It's a miracle drug that is giving people their lives back, but with tragic side effects.  We dive into the good, bad and ugly of these drugs.\n\nViva Longevity is a non-profit channel whose mission is to find the best scientists and help them tell their stories.\n\nPAPERS:\n\nGLP-1 drugs combined with healthy lifestyle habits linked with reduced cardiovascular risk among diabetes patients\nhttps://hsph.harvard.edu/news/glp-1-drugs-combined-with-healthy-lifestyle-habits-linked-with-reduced-cardiovascular-risk-among-diabetes-patients/\n\nTirzepatide for maintenance of bodyweight reduction in people with obesity in the USA (SURMOUNT-MAINTAIN): a multicentre, double-blind, randomised, placebo-controlled trial\nhttps://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)00656-2/fulltext\n\nTwo Years After Stopping GLP-1s, Most Patients Sustain at Least Some Weight Loss\nhttps://www.epicresearch.org/articles/two-years-after-stopping-glp-1s-most-patients-sustain-at-least-some-weight-loss/\n\nMost Patients with Type 2 Diabetes Maintain HbA1c Improvements a Year After Stopping GLP-1 Medications\nhttps://www.epicresearch.org/articles/most-patients-with-type-2-diabetes-maintain-hba1c-improvements-a-year-after-stopping-glp-1-medications/\n\n0:00 The Ozempic revolution\n2:49 Is culture why America is so obese?\n7:59 Consumers fear vaccines love GLP-1 drugs\n10:21 3 great GLP-1 books\n16:32 3 GLP-1 books to be wary of\n26:14 Review of Food Intelligence book\n28:31 GLP-1 side effects\n31:44 Does the weight come back?",
+ "links": [
+  "https://hsph.harvard.edu/news/glp-1-drugs-combined-with-healthy-lifestyle-habits-linked-with-reduced-cardiovascular-risk-among-diabetes-patients/",
+  "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26",
+  "https://www.epicresearch.org/articles/two-years-after-stopping-glp-1s-most-patients-sustain-at-least-some-weight-loss/",
+  "https://www.epicresearch.org/articles/most-patients-with-type-2-diabetes-maintain-hba1c-improvements-a-year-after-stopping-glp-1-medications/"
+ ],
+ "study_links": [
+  "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26"
+ ],
+ "chapters": [
+  {
+   "start_sec": 0,
+   "end_sec": 169,
+   "title": "The Ozempic revolution"
+  },
+  {
+   "start_sec": 169,
+   "end_sec": 479,
+   "title": "Is culture why America is so obese?"
+  },
+  {
+   "start_sec": 479,
+   "end_sec": 621,
+   "title": "Consumers fear vaccines love GLP-1 drugs"
+  },
+  {
+   "start_sec": 621,
+   "end_sec": 992,
+   "title": "3 great GLP-1 books"
+  },
+  {
+   "start_sec": 992,
+   "end_sec": 1574,
+   "title": "3 GLP-1 books to be wary of"
+  },
+  {
+   "start_sec": 1574,
+   "end_sec": 1711,
+   "title": "Review of Food Intelligence book"
+  },
+  {
+   "start_sec": 1711,
+   "end_sec": 1904,
+   "title": "GLP-1 side effects"
+  },
+  {
+   "start_sec": 1904,
+   "end_sec": 2087,
+   "title": "Does the weight come back?"
+  }
+ ],
+ "tags": [
+  "ozempic weight loss",
+  "ozempic",
+  "obesity",
+  "diabetes",
+  "semaglutide",
+  "mounjaro",
+  "wegovy",
+  "ozempic side effects",
+  "oprah winfrey",
+  "GLP-1 drugs",
+  "obesity causes",
+  "weight loss medication",
+  "GLP-1 side effects",
+  "obesity epidemic",
+  "health research"
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/xo7z67tjXhs/maxresdefault.jpg",
+ "metadata_fetched_at": "2026-12-06T22:02:28+00:00",
+ "transcript": {
+  "language_code": "en",
+  "is_generated": false,
+  "fetched_at": "2026-12-06T21:42:04+00:00"
+ },
+ "snippets": [
+  {
+   "start": 0.45,
+   "duration": 3.09,
+   "text": "- [Chris] I watched 30 long-form YouTubes"
+  },
+  {
+   "start": 3.54,
+   "duration": 3.0,
+   "text": "featuring the smartest people I could find"
+  },
+  {
+   "start": 6.54,
+   "duration": 2.64,
+   "text": "talking about GLP-1 drugs."
+  },
+  {
+   "start": 9.18,
+   "duration": 2.67,
+   "text": "They were fascinating, inspiring,"
+  },
+  {
+   "start": 11.85,
+   "duration": 2.64,
+   "text": "and honestly, a little scary."
+  },
+  {
+   "start": 14.49,
+   "duration": 1.14,
+   "text": "- If you want a comparison"
+  },
+  {
+   "start": 15.63,
+   "duration": 1.02,
+   "text": "for what these drugs are gonna do,"
+  },
+  {
+   "start": 16.65,
+   "duration": 2.49,
+   "text": "you've gotta compare it to the\ninvention of the smartphone."
+  },
+  {
+   "start": 19.14,
+   "duration": 3.42,
+   "text": "This will change the world\nfor better and for worse."
+  },
+  {
+   "start": 22.56,
+   "duration": 2.16,
+   "text": "- But across all 30 videos,"
+  },
+  {
+   "start": 24.72,
+   "duration": 3.36,
+   "text": "I only found two people\nwho mentioned what I think"
+  },
+  {
+   "start": 28.08,
+   "duration": 3.12,
+   "text": "is the biggest driver\nof the obesity crisis,"
+  },
+  {
+   "start": 31.2,
+   "duration": 3.69,
+   "text": "and I think that is because\nin the other 28 videos,"
+  },
+  {
+   "start": 34.89,
+   "duration": 3.06,
+   "text": "there was not an\nepidemiologist to be found."
+  },
+  {
+   "start": 37.95,
+   "duration": 3.99,
+   "text": "Epidemiologists are the\nbehind-the-scenes detectives"
+  },
+  {
+   "start": 41.94,
+   "duration": 1.38,
+   "text": "of science."
+  },
+  {
+   "start": 43.32,
+   "duration": 3.21,
+   "text": "So I turned to books, and\nthese three stood out,"
+  },
+  {
+   "start": 46.53,
+   "duration": 4.08,
+   "text": "because they actually tackled\nthe missing driver of obesity."
+  },
+  {
+   "start": 50.61,
+   "duration": 1.23,
+   "text": "In this video,"
+  },
+  {
+   "start": 51.84,
+   "duration": 3.48,
+   "text": "I'll show how powerful\nthat driver really is."
+  },
+  {
+   "start": 55.32,
+   "duration": 3.12,
+   "text": "In epidemiology, there's\na concept that has stood"
+  },
+  {
+   "start": 58.44,
+   "duration": 4.05,
+   "text": "since the 1960s called\nthe web of causation,"
+  },
+  {
+   "start": 62.49,
+   "duration": 2.19,
+   "text": "the idea that every chronic disease"
+  },
+  {
+   "start": 64.68,
+   "duration": 3.81,
+   "text": "is driven by a connected\nweb of many factors."
+  },
+  {
+   "start": 68.49,
+   "duration": 3.42,
+   "text": "And obesity is now being talked\nabout as a chronic disease,"
+  },
+  {
+   "start": 71.91,
+   "duration": 2.34,
+   "text": "just like heart disease and diabetes."
+  },
+  {
+   "start": 74.25,
+   "duration": 2.58,
+   "text": "As Oprah put it so dramatically."
+  },
+  {
+   "start": 76.83,
+   "duration": 1.83,
+   "text": "- The science is now clear."
+  },
+  {
+   "start": 78.66,
+   "duration": 1.44,
+   "text": "Obesity's not a choice."
+  },
+  {
+   "start": 80.1,
+   "duration": 3.39,
+   "text": "It is not caused by a lack of willpower"
+  },
+  {
+   "start": 83.49,
+   "duration": 3.9,
+   "text": "or inherent laziness,\nor you not doing enough."
+  },
+  {
+   "start": 87.39,
+   "duration": 1.5,
+   "text": "It is a disease."
+  },
+  {
+   "start": 88.89,
+   "duration": 1.92,
+   "text": "- The job of an epidemiologist"
+  },
+  {
+   "start": 90.81,
+   "duration": 3.6,
+   "text": "is to hunt down all the strands\nin the web of causation,"
+  },
+  {
+   "start": 94.41,
+   "duration": 1.62,
+   "text": "and to weigh them."
+  },
+  {
+   "start": 96.03,
+   "duration": 1.29,
+   "text": "And when you do that,"
+  },
+  {
+   "start": 97.32,
+   "duration": 3.3,
+   "text": "I think you find that\nculture is a bigger factor"
+  },
+  {
+   "start": 100.62,
+   "duration": 2.82,
+   "text": "than the food companies\nwho design addictive foods."
+  },
+  {
+   "start": 103.44,
+   "duration": 2.91,
+   "text": "For example, Asian\nAmericans are surrounded"
+  },
+  {
+   "start": 106.35,
+   "duration": 2.85,
+   "text": "by the exact same McDonald's\nand Dunkin' Donuts"
+  },
+  {
+   "start": 109.2,
+   "duration": 1.68,
+   "text": "as the rest of the country."
+  },
+  {
+   "start": 110.88,
+   "duration": 2.01,
+   "text": "- [Announcer] America runs on Dunkin'."
+  },
+  {
+   "start": 112.89,
+   "duration": 3.6,
+   "text": "- [Chris] Yet their\nobesity rate is roughly 18%"
+  },
+  {
+   "start": 116.49,
+   "duration": 3.56,
+   "text": "compared to the national average of 42%."
+  },
+  {
+   "start": 120.05,
+   "duration": 1.44,
+   "text": "(hand smacks)"
+  },
+  {
+   "start": 121.48,
+   "duration": 2.87,
+   "text": "Ugh, a bee just got in\nmy shirt and stung me,"
+  },
+  {
+   "start": 124.35,
+   "duration": 2.01,
+   "text": "small price to pay for\nbeing out in the country"
+  },
+  {
+   "start": 126.36,
+   "duration": 1.53,
+   "text": "with all these beautiful flowers."
+  },
+  {
+   "start": 127.89,
+   "duration": 2.07,
+   "text": "Anyway, countries like Japan and France,"
+  },
+  {
+   "start": 129.96,
+   "duration": 1.77,
+   "text": "who have low obesity rates,"
+  },
+  {
+   "start": 131.73,
+   "duration": 2.49,
+   "text": "have strong traditional food cultures."
+  },
+  {
+   "start": 134.22,
+   "duration": 1.95,
+   "text": "More about that later."
+  },
+  {
+   "start": 136.17,
+   "duration": 1.59,
+   "text": "By the way, I'm Chris,"
+  },
+  {
+   "start": 137.76,
+   "duration": 2.88,
+   "text": "and I do have a decent\nbackground in epidemiology,"
+  },
+  {
+   "start": 140.64,
+   "duration": 1.56,
+   "text": "starting early in my career"
+  },
+  {
+   "start": 142.2,
+   "duration": 2.01,
+   "text": "with environmental water testing."
+  },
+  {
+   "start": 144.21,
+   "duration": 1.8,
+   "text": "That teaches you very quickly"
+  },
+  {
+   "start": 146.01,
+   "duration": 2.1,
+   "text": "how to look at population data."
+  },
+  {
+   "start": 148.11,
+   "duration": 0.93,
+   "text": "We've interviewed some"
+  },
+  {
+   "start": 149.04,
+   "duration": 2.7,
+   "text": "of the world's most\nrespected epidemiologists"
+  },
+  {
+   "start": 151.74,
+   "duration": 1.32,
+   "text": "on this channel,"
+  },
+  {
+   "start": 153.06,
+   "duration": 3.87,
+   "text": "including the most cited\nscientist in the world."
+  },
+  {
+   "start": 156.93,
+   "duration": 3.69,
+   "text": "He recently co-authored a paper,\nshowing that for diabetics,"
+  },
+  {
+   "start": 160.62,
+   "duration": 3.24,
+   "text": "GLP-1s, combined with lifestyle changes,"
+  },
+  {
+   "start": 163.86,
+   "duration": 2.52,
+   "text": "are more effective than either the drugs"
+  },
+  {
+   "start": 166.38,
+   "duration": 1.86,
+   "text": "or the lifestyle alone."
+  },
+  {
+   "start": 168.24,
+   "duration": 3.48,
+   "text": "So is culture the thing most responsible"
+  },
+  {
+   "start": 171.72,
+   "duration": 2.94,
+   "text": "for countries like Japan, Spain, Denmark,"
+  },
+  {
+   "start": 174.66,
+   "duration": 4.29,
+   "text": "and France having obesity rates\nthat are a fraction of ours?"
+  },
+  {
+   "start": 178.95,
+   "duration": 2.64,
+   "text": "If so, what is it about American culture"
+  },
+  {
+   "start": 181.59,
+   "duration": 1.77,
+   "text": "that caused so many people"
+  },
+  {
+   "start": 183.36,
+   "duration": 3.69,
+   "text": "to need GLP-1 drugs probably for life?"
+  },
+  {
+   "start": 187.05,
+   "duration": 3.84,
+   "text": "Well, we Americans pride\nourselves in being rebels"
+  },
+  {
+   "start": 190.89,
+   "duration": 2.49,
+   "text": "and not trusting the government."
+  },
+  {
+   "start": 193.38,
+   "duration": 3.03,
+   "text": "- The nine most terrifying words"
+  },
+  {
+   "start": 196.41,
+   "duration": 1.99,
+   "text": "in the English language are,"
+  },
+  {
+   "start": 198.4,
+   "duration": 2.39,
+   "text": "\"I'm from the government,\nand I'm here to help.\""
+  },
+  {
+   "start": 200.79,
+   "duration": 4.44,
+   "text": "- Here's an example of how our\nculture helped obesity soar."
+  },
+  {
+   "start": 205.23,
+   "duration": 3.96,
+   "text": "When Sweden invented the\nfood pyramid in 1974,"
+  },
+  {
+   "start": 209.19,
+   "duration": 4.56,
+   "text": "Denmark quickly followed\nin 1976 with this pyramid."
+  },
+  {
+   "start": 213.75,
+   "duration": 3.81,
+   "text": "16 years later, we followed\nwith a similar pyramid."
+  },
+  {
+   "start": 217.56,
+   "duration": 1.92,
+   "text": "Denmark has celebrated their pyramid"
+  },
+  {
+   "start": 219.48,
+   "duration": 2.46,
+   "text": "with various artist renditions."
+  },
+  {
+   "start": 221.94,
+   "duration": 3.63,
+   "text": "And this year, they celebrated\nthe 50th anniversary"
+  },
+  {
+   "start": 225.57,
+   "duration": 2.34,
+   "text": "of their pyramid by\ncommissioning an artist"
+  },
+  {
+   "start": 227.91,
+   "duration": 2.07,
+   "text": "to make a children's version."
+  },
+  {
+   "start": 229.98,
+   "duration": 3.36,
+   "text": "They printed 55,000 copies\nto put in every school"
+  },
+  {
+   "start": 233.34,
+   "duration": 1.86,
+   "text": "and give out in supermarkets"
+  },
+  {
+   "start": 235.2,
+   "duration": 1.95,
+   "text": "for Danes to put in their kitchen."
+  },
+  {
+   "start": 237.15,
+   "duration": 1.98,
+   "text": "While other countries embrace simple,"
+  },
+  {
+   "start": 239.13,
+   "duration": 1.73,
+   "text": "science-based guidelines,"
+  },
+  {
+   "start": 240.86,
+   "duration": 3.7,
+   "text": "(chuckles) we did what we\ndo best, and we rebelled."
+  },
+  {
+   "start": 244.56,
+   "duration": 3.06,
+   "text": "We called the pyramid a corrupt scam."
+  },
+  {
+   "start": 247.62,
+   "duration": 3.84,
+   "text": "How dare we put carbs on the\nbase like other countries do?"
+  },
+  {
+   "start": 251.46,
+   "duration": 0.83,
+   "text": "By the way,"
+  },
+  {
+   "start": 252.29,
+   "duration": 3.7,
+   "text": "Japan even has white rice\nas their biggest food group."
+  },
+  {
+   "start": 255.99,
+   "duration": 3.24,
+   "text": "And that rebellion opened\nthe door to charismatic,"
+  },
+  {
+   "start": 259.23,
+   "duration": 1.89,
+   "text": "good-looking wellness influencers,"
+  },
+  {
+   "start": 261.12,
+   "duration": 3.39,
+   "text": "who got rich doing the\nmost American thing ever,"
+  },
+  {
+   "start": 264.51,
+   "duration": 1.92,
+   "text": "saying the authorities got it wrong,"
+  },
+  {
+   "start": 266.43,
+   "duration": 2.88,
+   "text": "but they have something\namazing to sell us."
+  },
+  {
+   "start": 269.31,
+   "duration": 2.16,
+   "text": "We traded very simple guidelines"
+  },
+  {
+   "start": 271.47,
+   "duration": 2.4,
+   "text": "that are working in every healthy country"
+  },
+  {
+   "start": 273.87,
+   "duration": 2.52,
+   "text": "for a thousand contradictory cures"
+  },
+  {
+   "start": 276.39,
+   "duration": 2.43,
+   "text": "that left us all confused."
+  },
+  {
+   "start": 278.82,
+   "duration": 3.93,
+   "text": "Those simple guidelines\nwere refined over decades"
+  },
+  {
+   "start": 282.75,
+   "duration": 4.08,
+   "text": "by actual nutrition scientists\nand epidemiologists,"
+  },
+  {
+   "start": 286.83,
+   "duration": 3.27,
+   "text": "whereas no prominent internet\ninfluencer has a background"
+  },
+  {
+   "start": 290.1,
+   "duration": 1.89,
+   "text": "in either one."
+  },
+  {
+   "start": 291.99,
+   "duration": 3.66,
+   "text": "I have been asked twice by\nschool districts in America"
+  },
+  {
+   "start": 295.65,
+   "duration": 2.31,
+   "text": "to help design school lunches."
+  },
+  {
+   "start": 297.96,
+   "duration": 1.62,
+   "text": "It feels like God's work,"
+  },
+  {
+   "start": 299.58,
+   "duration": 3.96,
+   "text": "because while GLP-1s are\na miracle for many adults,"
+  },
+  {
+   "start": 303.54,
+   "duration": 3.15,
+   "text": "they are not yet approved\nfor children under 12."
+  },
+  {
+   "start": 306.69,
+   "duration": 4.41,
+   "text": "Yet nutrition scientists,\nlike Dr. Federica Amati,"
+  },
+  {
+   "start": 311.1,
+   "duration": 2.31,
+   "text": "point out that a child's microbiome,"
+  },
+  {
+   "start": 313.41,
+   "duration": 3.33,
+   "text": "which heavily influences their\nlong-term taste preferences"
+  },
+  {
+   "start": 316.74,
+   "duration": 2.58,
+   "text": "and cravings, is largely set"
+  },
+  {
+   "start": 319.32,
+   "duration": 3.12,
+   "text": "during the golden window\nearly in their lives."
+  },
+  {
+   "start": 322.44,
+   "duration": 3.93,
+   "text": "That is a big reason why countries\nwith strong food cultures"
+  },
+  {
+   "start": 326.37,
+   "duration": 4.14,
+   "text": "and healthy school lunch\nprograms are so successful."
+  },
+  {
+   "start": 330.51,
+   "duration": 3.09,
+   "text": "They are protecting\nchildren's metabolic wiring"
+  },
+  {
+   "start": 333.6,
+   "duration": 2.28,
+   "text": "before ultra-processed food addiction"
+  },
+  {
+   "start": 335.88,
+   "duration": 2.19,
+   "text": "becomes almost impossible"
+  },
+  {
+   "start": 338.07,
+   "duration": 2.58,
+   "text": "for most people to break later in life."
+  },
+  {
+   "start": 340.65,
+   "duration": 1.56,
+   "text": "Here's how it happens in rats,"
+  },
+  {
+   "start": 342.21,
+   "duration": 2.67,
+   "text": "and I don't think it's different in kids."
+  },
+  {
+   "start": 344.88,
+   "duration": 2.7,
+   "text": "- He got a load of rats, and\nhe raised them in a cage."
+  },
+  {
+   "start": 347.58,
+   "duration": 1.95,
+   "text": "And all they had to eat was\nthe kind of healthy food"
+  },
+  {
+   "start": 349.53,
+   "duration": 1.38,
+   "text": "that rats ate over thousands of years,"
+  },
+  {
+   "start": 350.91,
+   "duration": 1.56,
+   "text": "what they evolved to have."
+  },
+  {
+   "start": 352.47,
+   "duration": 2.37,
+   "text": "And it turned out when\nthey only had that food,"
+  },
+  {
+   "start": 354.84,
+   "duration": 1.71,
+   "text": "the rats would eat when they were hungry,"
+  },
+  {
+   "start": 356.55,
+   "duration": 1.11,
+   "text": "and then they would stop."
+  },
+  {
+   "start": 357.66,
+   "duration": 2.22,
+   "text": "They never became overweight or obese."
+  },
+  {
+   "start": 359.88,
+   "duration": 3.51,
+   "text": "Then Professor Kenney introduced\nthem to the American diet."
+  },
+  {
+   "start": 363.39,
+   "duration": 2.22,
+   "text": "Crucially, he got loads of cheesecake."
+  },
+  {
+   "start": 365.61,
+   "duration": 3.0,
+   "text": "And he put it in the cage\nalongside the healthy food,"
+  },
+  {
+   "start": 368.61,
+   "duration": 2.82,
+   "text": "and the rats went wild for it."
+  },
+  {
+   "start": 371.43,
+   "duration": 1.92,
+   "text": "They would dive into the cheesecake"
+  },
+  {
+   "start": 373.35,
+   "duration": 1.77,
+   "text": "and literally eat their way out."
+  },
+  {
+   "start": 375.12,
+   "duration": 2.4,
+   "text": "Within a few days, they were\ndifferent animals, right?"
+  },
+  {
+   "start": 377.52,
+   "duration": 2.67,
+   "text": "And they all became very overweight."
+  },
+  {
+   "start": 380.19,
+   "duration": 2.19,
+   "text": "Then Professor Kenny\ntweaked the experiment again"
+  },
+  {
+   "start": 382.38,
+   "duration": 0.83,
+   "text": "in a way that, to me,"
+  },
+  {
+   "start": 383.21,
+   "duration": 2.62,
+   "text": "as a former KFC addict,\nfeels a little bit cruel."
+  },
+  {
+   "start": 385.83,
+   "duration": 1.41,
+   "text": "He took away all the American food"
+  },
+  {
+   "start": 387.24,
+   "duration": 1.92,
+   "text": "and left them with the healthy food again."
+  },
+  {
+   "start": 389.16,
+   "duration": 2.1,
+   "text": "Once they'd had the American diet,"
+  },
+  {
+   "start": 391.26,
+   "duration": 2.19,
+   "text": "they refused to eat the\nhealthy food at all."
+  },
+  {
+   "start": 393.45,
+   "duration": 1.26,
+   "text": "It was only when they were starving"
+  },
+  {
+   "start": 394.71,
+   "duration": 1.41,
+   "text": "that they went back to it."
+  },
+  {
+   "start": 396.12,
+   "duration": 3.54,
+   "text": "Now, I would argue, we all\nlive in Cheesecake Park now."
+  },
+  {
+   "start": 399.66,
+   "duration": 1.14,
+   "text": "- My impression is,"
+  },
+  {
+   "start": 400.8,
+   "duration": 2.37,
+   "text": "when most Americans see dietary guidelines"
+  },
+  {
+   "start": 403.17,
+   "duration": 1.53,
+   "text": "from countries like Spain,"
+  },
+  {
+   "start": 404.7,
+   "duration": 3.51,
+   "text": "they think, \"Boring, that's deprivation.\""
+  },
+  {
+   "start": 408.21,
+   "duration": 2.76,
+   "text": "But the genius of those guidelines is,"
+  },
+  {
+   "start": 410.97,
+   "duration": 2.88,
+   "text": "there is no food on there\nwe can't stop eating."
+  },
+  {
+   "start": 413.85,
+   "duration": 2.97,
+   "text": "And yet, countries like Spain are famous"
+  },
+  {
+   "start": 416.82,
+   "duration": 3.39,
+   "text": "for their delicious food\nmade from those guidelines."
+  },
+  {
+   "start": 420.21,
+   "duration": 3.57,
+   "text": "It's delicious despite not\nhaving addictive ingredients"
+  },
+  {
+   "start": 423.78,
+   "duration": 2.4,
+   "text": "in there that we cannot identify."
+  },
+  {
+   "start": 426.18,
+   "duration": 3.06,
+   "text": "Alas, school programs are\nhard to implement in the US,"
+  },
+  {
+   "start": 429.24,
+   "duration": 2.07,
+   "text": "because parents push back."
+  },
+  {
+   "start": 431.31,
+   "duration": 1.54,
+   "text": "The comment I often hear is,"
+  },
+  {
+   "start": 432.85,
+   "duration": 2.93,
+   "text": "\"I struggle with my\nweight, and so do my kids,"
+  },
+  {
+   "start": 435.78,
+   "duration": 2.52,
+   "text": "and the government is gonna\nput carbs on their plate,"
+  },
+  {
+   "start": 438.3,
+   "duration": 1.74,
+   "text": "and I can't allow it.\""
+  },
+  {
+   "start": 440.04,
+   "duration": 2.88,
+   "text": "More about kids and food later."
+  },
+  {
+   "start": 442.92,
+   "duration": 1.56,
+   "text": "Culture plays a dominant role"
+  },
+  {
+   "start": 444.48,
+   "duration": 3.0,
+   "text": "in other areas of American health too."
+  },
+  {
+   "start": 447.48,
+   "duration": 2.67,
+   "text": "For example, the HPV vaccine,"
+  },
+  {
+   "start": 450.15,
+   "duration": 1.95,
+   "text": "which prevents cervical cancer,"
+  },
+  {
+   "start": 452.1,
+   "duration": 3.93,
+   "text": "is usually given to girls\nat 12 or 13 years old."
+  },
+  {
+   "start": 456.03,
+   "duration": 1.65,
+   "text": "In countries like Australia,"
+  },
+  {
+   "start": 457.68,
+   "duration": 3.21,
+   "text": "those vaccines have\nbeen given for 19 years,"
+  },
+  {
+   "start": 460.89,
+   "duration": 3.39,
+   "text": "and only 2% of parents opt out."
+  },
+  {
+   "start": 464.28,
+   "duration": 1.23,
+   "text": "But here in the US,"
+  },
+  {
+   "start": 465.51,
+   "duration": 3.69,
+   "text": "the hard-no rate from\nparents for the HPV vaccine"
+  },
+  {
+   "start": 469.2,
+   "duration": 2.43,
+   "text": "is roughly 24%."
+  },
+  {
+   "start": 471.63,
+   "duration": 3.09,
+   "text": "So it isn't something that\nwe can incorporate in schools"
+  },
+  {
+   "start": 474.72,
+   "duration": 2.85,
+   "text": "despite the tragedy of cervical cancer,"
+  },
+  {
+   "start": 477.57,
+   "duration": 2.25,
+   "text": "which these vaccines prevent."
+  },
+  {
+   "start": 479.82,
+   "duration": 3.06,
+   "text": "I have to confess, I\nhave a case of whiplash"
+  },
+  {
+   "start": 482.88,
+   "duration": 2.7,
+   "text": "after making an episode about vaccines,"
+  },
+  {
+   "start": 485.58,
+   "duration": 2.25,
+   "text": "and now, GLP-1 drugs."
+  },
+  {
+   "start": 487.83,
+   "duration": 1.26,
+   "text": "With vaccines,"
+  },
+  {
+   "start": 489.09,
+   "duration": 2.55,
+   "text": "doctors and scientists\nare pretty much aligned,"
+  },
+  {
+   "start": 491.64,
+   "duration": 3.27,
+   "text": "and very positive about\nthem, with a few outliers,"
+  },
+  {
+   "start": 494.91,
+   "duration": 2.91,
+   "text": "but the public is very polarized."
+  },
+  {
+   "start": 497.82,
+   "duration": 3.9,
+   "text": "The public in America worries\nabout big pharma being evil,"
+  },
+  {
+   "start": 501.72,
+   "duration": 2.04,
+   "text": "for doctors being on the take,"
+  },
+  {
+   "start": 503.76,
+   "duration": 2.46,
+   "text": "and for very scary side effects."
+  },
+  {
+   "start": 506.22,
+   "duration": 3.3,
+   "text": "But with GLP-1 drugs, it's the opposite."
+  },
+  {
+   "start": 509.52,
+   "duration": 2.94,
+   "text": "Doctors and scientists are\na little bit polarized,"
+  },
+  {
+   "start": 512.46,
+   "duration": 1.53,
+   "text": "depending on their specialty,"
+  },
+  {
+   "start": 513.99,
+   "duration": 2.73,
+   "text": "but consumers are in\nlove with these drugs."
+  },
+  {
+   "start": 516.72,
+   "duration": 2.58,
+   "text": "- I think Ozempic is the funniest thing,"
+  },
+  {
+   "start": 519.3,
+   "duration": 1.76,
+   "text": "'cause like three years\nago, there was a vaccine,"
+  },
+  {
+   "start": 521.06,
+   "duration": 2.1,
+   "text": "and everyone's like, \"I ain't\nputting that in my body,\""
+  },
+  {
+   "start": 523.15,
+   "duration": 0.83,
+   "text": "(audience laughing)"
+  },
+  {
+   "start": 523.99,
+   "duration": 1.2,
+   "text": "and then they're like,\n\"It'll make you thin.\""
+  },
+  {
+   "start": 525.18,
+   "duration": 2.68,
+   "text": "They're like (imitates\nadministering syringes)."
+  },
+  {
+   "start": 527.86,
+   "duration": 1.34,
+   "text": "(audience laughing)\n(comedian screams)"
+  },
+  {
+   "start": 529.2,
+   "duration": 2.85,
+   "text": "- Obesity medicine\ndoctors love these drugs,"
+  },
+  {
+   "start": 532.05,
+   "duration": 2.4,
+   "text": "because they can give most obese patients"
+  },
+  {
+   "start": 534.45,
+   "duration": 1.92,
+   "text": "what they've always dreamed of,"
+  },
+  {
+   "start": 536.37,
+   "duration": 2.31,
+   "text": "miraculous, sustainable weight loss,"
+  },
+  {
+   "start": 538.68,
+   "duration": 2.22,
+   "text": "and huge improvements to their health."
+  },
+  {
+   "start": 540.9,
+   "duration": 2.1,
+   "text": "- And now, we have these highly effective,"
+  },
+  {
+   "start": 543.0,
+   "duration": 3.24,
+   "text": "safe medications that can treat obesity."
+  },
+  {
+   "start": 546.24,
+   "duration": 4.21,
+   "text": "We can transform the health of\nour nation and of the world."
+  },
+  {
+   "start": 550.45,
+   "duration": 1.79,
+   "text": "(audience applauding)"
+  },
+  {
+   "start": 552.24,
+   "duration": 2.49,
+   "text": "- Emergency room doctors\nsaying, \"That's wonderful,\""
+  },
+  {
+   "start": 554.73,
+   "duration": 2.73,
+   "text": "but we are seeing patients\nin the emergency room"
+  },
+  {
+   "start": 557.46,
+   "duration": 2.13,
+   "text": "with very serious side effects."
+  },
+  {
+   "start": 559.59,
+   "duration": 2.94,
+   "text": "- The fourth adverse effect\nof the GLP-1 receptor agonist"
+  },
+  {
+   "start": 562.53,
+   "duration": 2.61,
+   "text": "that I see walking through the\nemergency department doors,"
+  },
+  {
+   "start": 565.14,
+   "duration": 2.37,
+   "text": "and that is muscle wasting,"
+  },
+  {
+   "start": 567.51,
+   "duration": 2.55,
+   "text": "and not for the reasons\nthat you might think."
+  },
+  {
+   "start": 570.06,
+   "duration": 1.99,
+   "text": "- Eating disorder specialists are saying,"
+  },
+  {
+   "start": 572.05,
+   "duration": 2.18,
+   "text": "\"These drugs can be really scary.\""
+  },
+  {
+   "start": 574.23,
+   "duration": 3.54,
+   "text": "- But from an eating disorder\nclinician standpoint,"
+  },
+  {
+   "start": 577.77,
+   "duration": 4.02,
+   "text": "bringing in a GLP-1 into the\ncontext of eating disorders,"
+  },
+  {
+   "start": 581.79,
+   "duration": 4.05,
+   "text": "yes, we do see that it can\ncreate quite a bit of harm."
+  },
+  {
+   "start": 585.84,
+   "duration": 3.06,
+   "text": "- The most powerful\nfeature of these drugs is,"
+  },
+  {
+   "start": 588.9,
+   "duration": 3.81,
+   "text": "they come with the best\nspam filter ever invented."
+  },
+  {
+   "start": 592.71,
+   "duration": 1.65,
+   "text": "We call it food noise now,"
+  },
+  {
+   "start": 594.36,
+   "duration": 4.5,
+   "text": "the relentless craving for\naddictive food we see everywhere."
+  },
+  {
+   "start": 598.86,
+   "duration": 2.7,
+   "text": "And I have an addictive personality."
+  },
+  {
+   "start": 601.56,
+   "duration": 3.66,
+   "text": "My mom was alcoholic, and\nshe could never beat it."
+  },
+  {
+   "start": 605.22,
+   "duration": 3.06,
+   "text": "Everyone around me knows\nI am like an alcoholic"
+  },
+  {
+   "start": 608.28,
+   "duration": 2.91,
+   "text": "when it comes to food,\nbut I'm also very lucky,"
+  },
+  {
+   "start": 611.19,
+   "duration": 2.91,
+   "text": "because if I simply never\ntouch addictive food,"
+  },
+  {
+   "start": 614.1,
+   "duration": 2.79,
+   "text": "I lose the cravings in about three months."
+  },
+  {
+   "start": 616.89,
+   "duration": 1.41,
+   "text": "Not everyone is like that,"
+  },
+  {
+   "start": 618.3,
+   "duration": 3.81,
+   "text": "and that is where the miracle\nof these drugs comes in."
+  },
+  {
+   "start": 622.11,
+   "duration": 3.75,
+   "text": "I mentioned that I thought\nthree books were amazing,"
+  },
+  {
+   "start": 625.86,
+   "duration": 2.67,
+   "text": "but there were three\nblockbuster bestsellers"
+  },
+  {
+   "start": 628.53,
+   "duration": 4.14,
+   "text": "from respected authors I also\nread that made me nervous."
+  },
+  {
+   "start": 632.67,
+   "duration": 2.31,
+   "text": "Here are the big lessons\nfrom each of them,"
+  },
+  {
+   "start": 634.98,
+   "duration": 3.09,
+   "text": "plus a seventh book I\nhaven't mentioned yet."
+  },
+  {
+   "start": 638.07,
+   "duration": 2.1,
+   "text": "Johann Hari is a journalist"
+  },
+  {
+   "start": 640.17,
+   "duration": 2.67,
+   "text": "and an incredibly gifted writer."
+  },
+  {
+   "start": 642.84,
+   "duration": 3.89,
+   "text": "His TED Talk on addiction\nhas 13 million views,"
+  },
+  {
+   "start": 646.73,
+   "duration": 0.83,
+   "text": "(audience cheering)"
+  },
+  {
+   "start": 647.57,
+   "duration": 1.4,
+   "text": "and he got a standing ovation."
+  },
+  {
+   "start": 648.96,
+   "duration": 1.63,
+   "text": "- The core of that message,"
+  },
+  {
+   "start": 650.59,
+   "duration": 2.33,
+   "text": "\"You're not alone, we love you,\""
+  },
+  {
+   "start": 652.92,
+   "duration": 2.4,
+   "text": "has to be at every level of how we respond"
+  },
+  {
+   "start": 655.32,
+   "duration": 3.09,
+   "text": "to addicts socially,\npolitically, and individually."
+  },
+  {
+   "start": 658.41,
+   "duration": 1.65,
+   "text": "- He is on GLP-1 drugs,"
+  },
+  {
+   "start": 660.06,
+   "duration": 3.63,
+   "text": "because he's battled all his\nlife with addictive food."
+  },
+  {
+   "start": 663.69,
+   "duration": 3.36,
+   "text": "He covers all the things,\nlike emotional eating,"
+  },
+  {
+   "start": 667.05,
+   "duration": 2.76,
+   "text": "the small loss of joy that\nsome people experience"
+  },
+  {
+   "start": 669.81,
+   "duration": 1.38,
+   "text": "on drugs like this,"
+  },
+  {
+   "start": 671.19,
+   "duration": 1.59,
+   "text": "and the big question of,"
+  },
+  {
+   "start": 672.78,
+   "duration": 3.36,
+   "text": "how did we come to medicate\nourselves out of a situation"
+  },
+  {
+   "start": 676.14,
+   "duration": 1.41,
+   "text": "that we created?"
+  },
+  {
+   "start": 677.55,
+   "duration": 2.01,
+   "text": "The book is riveting."
+  },
+  {
+   "start": 679.56,
+   "duration": 3.57,
+   "text": "My bias is to be wary of\njournalists talking about food,"
+  },
+  {
+   "start": 683.13,
+   "duration": 2.28,
+   "text": "but he did do his research."
+  },
+  {
+   "start": 685.41,
+   "duration": 2.25,
+   "text": "He spent a month in Japan researching"
+  },
+  {
+   "start": 687.66,
+   "duration": 3.51,
+   "text": "how it's possible that\nthey could be so slender"
+  },
+  {
+   "start": 691.17,
+   "duration": 2.49,
+   "text": "despite food companies doing their best,"
+  },
+  {
+   "start": 693.66,
+   "duration": 3.75,
+   "text": "as they do in every country,\nto sell addictive food."
+  },
+  {
+   "start": 697.41,
+   "duration": 1.47,
+   "text": "The next great book is written"
+  },
+  {
+   "start": 698.88,
+   "duration": 2.76,
+   "text": "by an actual nutrition scientist"
+  },
+  {
+   "start": 701.64,
+   "duration": 2.76,
+   "text": "with strong training in epidemiology,"
+  },
+  {
+   "start": 704.4,
+   "duration": 4.62,
+   "text": "who also sees patients on\nGLP-1 drugs in a clinic."
+  },
+  {
+   "start": 709.02,
+   "duration": 1.32,
+   "text": "The focus of the book"
+  },
+  {
+   "start": 710.34,
+   "duration": 4.08,
+   "text": "is restoring the natural\nbiological satiety signals"
+  },
+  {
+   "start": 714.42,
+   "duration": 2.34,
+   "text": "that the modern world has broken."
+  },
+  {
+   "start": 716.76,
+   "duration": 3.9,
+   "text": "She argues that appetite\nis not a test of willpower,"
+  },
+  {
+   "start": 720.66,
+   "duration": 2.94,
+   "text": "but a biological system\nshaped by the brain,"
+  },
+  {
+   "start": 723.6,
+   "duration": 3.66,
+   "text": "the gut hormones, and\nour lived environment."
+  },
+  {
+   "start": 727.26,
+   "duration": 4.02,
+   "text": "That reminds me of the\nstudy of 100,000 Adventists,"
+  },
+  {
+   "start": 731.28,
+   "duration": 3.0,
+   "text": "showing how their weight\nnaturally settled in time"
+  },
+  {
+   "start": 734.28,
+   "duration": 1.8,
+   "text": "on different set points,"
+  },
+  {
+   "start": 736.08,
+   "duration": 3.09,
+   "text": "depending on whatever\ntheir habitual diets were."
+  },
+  {
+   "start": 739.17,
+   "duration": 2.94,
+   "text": "Tim Spector, an actual epidemiologist,"
+  },
+  {
+   "start": 742.11,
+   "duration": 1.65,
+   "text": "wrote the introduction."
+  },
+  {
+   "start": 743.76,
+   "duration": 3.36,
+   "text": "Dr. Amati points out the\npower of eating slowly,"
+  },
+  {
+   "start": 747.12,
+   "duration": 3.33,
+   "text": "as people in every strong food culture do."
+  },
+  {
+   "start": 750.45,
+   "duration": 2.4,
+   "text": "She has a focus on childhood nutrition"
+  },
+  {
+   "start": 752.85,
+   "duration": 1.35,
+   "text": "and the golden window"
+  },
+  {
+   "start": 754.2,
+   "duration": 2.7,
+   "text": "that profoundly influences our microbiome"
+  },
+  {
+   "start": 756.9,
+   "duration": 1.95,
+   "text": "and our food cravings."
+  },
+  {
+   "start": 758.85,
+   "duration": 0.87,
+   "text": "The downside is,"
+  },
+  {
+   "start": 759.72,
+   "duration": 3.87,
+   "text": "the book isn't available\nuntil June 25th, 2026,"
+  },
+  {
+   "start": 763.59,
+   "duration": 2.85,
+   "text": "and then only in the UK initially,"
+  },
+  {
+   "start": 766.44,
+   "duration": 3.96,
+   "text": "I read an advance copy.\nThis is my constant battle."
+  },
+  {
+   "start": 770.4,
+   "duration": 1.8,
+   "text": "The best books are often written"
+  },
+  {
+   "start": 772.2,
+   "duration": 2.1,
+   "text": "by people in strong food cultures,"
+  },
+  {
+   "start": 774.3,
+   "duration": 1.53,
+   "text": "(laughs) and often not in English."
+  },
+  {
+   "start": 775.83,
+   "duration": 2.4,
+   "text": "So I have to read them\nwith Google Translate."
+  },
+  {
+   "start": 778.23,
+   "duration": 2.82,
+   "text": "At least Federica's book is in English."
+  },
+  {
+   "start": 781.05,
+   "duration": 2.49,
+   "text": "The third book I loved is \"Picky:"
+  },
+  {
+   "start": 783.54,
+   "duration": 3.06,
+   "text": "How American Children\nbecame the Pickiest Eaters"
+  },
+  {
+   "start": 786.6,
+   "duration": 1.08,
+   "text": "in History.\""
+  },
+  {
+   "start": 787.68,
+   "duration": 4.11,
+   "text": "It's by a food historian,\nDr. Helen Zoe Veit."
+  },
+  {
+   "start": 791.79,
+   "duration": 3.12,
+   "text": "People who follow me\nknow how I love old books"
+  },
+  {
+   "start": 794.91,
+   "duration": 2.4,
+   "text": "like this one, 2,000 pages,"
+  },
+  {
+   "start": 797.31,
+   "duration": 3.33,
+   "text": "and yet, it sold big in the early 1900s."
+  },
+  {
+   "start": 800.64,
+   "duration": 3.0,
+   "text": "Look at the fantastic illustrations."
+  },
+  {
+   "start": 803.64,
+   "duration": 2.67,
+   "text": "These books reveal an\nAmerican food culture"
+  },
+  {
+   "start": 806.31,
+   "duration": 3.45,
+   "text": "that kept our kids slender\nthat we have long forgotten."
+  },
+  {
+   "start": 809.76,
+   "duration": 1.29,
+   "text": "- Do you say kids back then were eating"
+  },
+  {
+   "start": 811.05,
+   "duration": 1.2,
+   "text": "like little omnivores,"
+  },
+  {
+   "start": 812.25,
+   "duration": 1.23,
+   "text": "meaning they ate everything,"
+  },
+  {
+   "start": 813.48,
+   "duration": 3.66,
+   "text": "rabbit and codfish cakes,\ndeer liver, vinegary pickles?"
+  },
+  {
+   "start": 817.14,
+   "duration": 3.03,
+   "text": "- Childhood pickiness didn't\neven exist as a concept."
+  },
+  {
+   "start": 820.17,
+   "duration": 3.36,
+   "text": "- Dr. Veit's book doesn't\naddress GLP-1 drugs,"
+  },
+  {
+   "start": 823.53,
+   "duration": 3.36,
+   "text": "but it does address\nwhat GLP-1 drugs don't,"
+  },
+  {
+   "start": 826.89,
+   "duration": 2.67,
+   "text": "what to do about childhood obesity."
+  },
+  {
+   "start": 829.56,
+   "duration": 1.75,
+   "text": "The answer just can't be,"
+  },
+  {
+   "start": 831.31,
+   "duration": 3.2,
+   "text": "\"We'll let childhood\nobesity continue to explode,"
+  },
+  {
+   "start": 834.51,
+   "duration": 2.22,
+   "text": "and we'll medicate those kids later,"
+  },
+  {
+   "start": 836.73,
+   "duration": 3.42,
+   "text": "after they've been traumatized\nby blaming and shaming.\""
+  },
+  {
+   "start": 840.15,
+   "duration": 2.04,
+   "text": "I was just at our daughter Annie's house,"
+  },
+  {
+   "start": 842.19,
+   "duration": 3.03,
+   "text": "and one of the first videos\nwe published on this channel"
+  },
+  {
+   "start": 845.22,
+   "duration": 4.08,
+   "text": "was Annie talking about how\nto get kids to love veggies,"
+  },
+  {
+   "start": 849.3,
+   "duration": 1.2,
+   "text": "and it worked."
+  },
+  {
+   "start": 850.5,
+   "duration": 1.11,
+   "text": "Wherever we travel,"
+  },
+  {
+   "start": 851.61,
+   "duration": 3.9,
+   "text": "her kids eat and love real\nfood that gets served to them."
+  },
+  {
+   "start": 855.51,
+   "duration": 3.3,
+   "text": "How does Dr. Veit and\nAnnie get their children"
+  },
+  {
+   "start": 858.81,
+   "duration": 0.84,
+   "text": "to be like that?"
+  },
+  {
+   "start": 859.65,
+   "duration": 5.0,
+   "text": "- Okay, if a kid doesn't want\nwhat's on offer at the table,"
+  },
+  {
+   "start": 864.72,
+   "duration": 2.25,
+   "text": "should you offer them something else?"
+  },
+  {
+   "start": 866.97,
+   "duration": 3.36,
+   "text": "- I am more radical than\nmost people today on this."
+  },
+  {
+   "start": 870.33,
+   "duration": 1.57,
+   "text": "You know, there are many\npediatricians who say,"
+  },
+  {
+   "start": 871.9,
+   "duration": 2.36,
+   "text": "\"No, but you can offer them fruit.\""
+  },
+  {
+   "start": 874.26,
+   "duration": 3.0,
+   "text": "I stuck with the historical method,"
+  },
+  {
+   "start": 877.26,
+   "duration": 2.49,
+   "text": "300,000 years of human history, (laughs)"
+  },
+  {
+   "start": 879.75,
+   "duration": 2.25,
+   "text": "and I didn't offer them any alternatives,"
+  },
+  {
+   "start": 882.0,
+   "duration": 3.45,
+   "text": "but again, my children never\nonce actually went hungry."
+  },
+  {
+   "start": 885.45,
+   "duration": 2.34,
+   "text": "I would always offer them\nthe same food warmed up"
+  },
+  {
+   "start": 887.79,
+   "duration": 1.47,
+   "text": "if they got hungry later."
+  },
+  {
+   "start": 889.26,
+   "duration": 2.07,
+   "text": "It always worked with my kids."
+  },
+  {
+   "start": 891.33,
+   "duration": 3.96,
+   "text": "- Lots of options, but\nprocessed food, not an option."
+  },
+  {
+   "start": 895.29,
+   "duration": 2.4,
+   "text": "Your kids are probably going to whine,"
+  },
+  {
+   "start": 897.69,
+   "duration": 1.71,
+   "text": "they're probably gonna complain."
+  },
+  {
+   "start": 899.4,
+   "duration": 3.75,
+   "text": "Change is hard for all of\nus, but stay the course."
+  },
+  {
+   "start": 903.15,
+   "duration": 1.83,
+   "text": "They will get used to it, I promise."
+  },
+  {
+   "start": 904.98,
+   "duration": 2.43,
+   "text": "We actually bring in kids into our home,"
+  },
+  {
+   "start": 907.41,
+   "duration": 1.47,
+   "text": "whose families are in crisis,"
+  },
+  {
+   "start": 908.88,
+   "duration": 2.43,
+   "text": "and they stay with us for\na few days to a few months"
+  },
+  {
+   "start": 911.31,
+   "duration": 0.87,
+   "text": "at a time."
+  },
+  {
+   "start": 912.18,
+   "duration": 3.9,
+   "text": "And many of these kids are used\nto drinking their PediaSure"
+  },
+  {
+   "start": 916.08,
+   "duration": 2.31,
+   "text": "and Gatorade and Flamin' Hot Cheetos"
+  },
+  {
+   "start": 918.39,
+   "duration": 1.47,
+   "text": "when they come to our house,"
+  },
+  {
+   "start": 919.86,
+   "duration": 2.55,
+   "text": "and they get on board surprisingly quickly"
+  },
+  {
+   "start": 922.41,
+   "duration": 3.21,
+   "text": "and start to develop taste\nfor fruits and vegetables."
+  },
+  {
+   "start": 925.62,
+   "duration": 2.13,
+   "text": "- Michael Pollan is very famous"
+  },
+  {
+   "start": 927.75,
+   "duration": 2.49,
+   "text": "for talking about the\nimportance of food culture."
+  },
+  {
+   "start": 930.24,
+   "duration": 1.98,
+   "text": "- Science is one way\nof understanding food,"
+  },
+  {
+   "start": 932.22,
+   "duration": 1.23,
+   "text": "and culture is another."
+  },
+  {
+   "start": 933.45,
+   "duration": 2.13,
+   "text": "And there is a lot of wisdom there"
+  },
+  {
+   "start": 935.58,
+   "duration": 1.53,
+   "text": "we're not taking advantage of."
+  },
+  {
+   "start": 937.11,
+   "duration": 1.26,
+   "text": "- And here's what he says"
+  },
+  {
+   "start": 938.37,
+   "duration": 2.61,
+   "text": "about what American\ndinner culture has become."
+  },
+  {
+   "start": 940.98,
+   "duration": 1.44,
+   "text": "- It's marketed this way,"
+  },
+  {
+   "start": 942.42,
+   "duration": 2.97,
+   "text": "you know that the young boy\ngoes for the frozen pizza,"
+  },
+  {
+   "start": 945.39,
+   "duration": 2.43,
+   "text": "and the teenage girl has a salad,"
+  },
+  {
+   "start": 947.82,
+   "duration": 2.07,
+   "text": "and they wanna divide and conquer us."
+  },
+  {
+   "start": 949.89,
+   "duration": 1.86,
+   "text": "And they hired these anthropologists"
+  },
+  {
+   "start": 951.75,
+   "duration": 2.16,
+   "text": "to study the family meal."
+  },
+  {
+   "start": 953.91,
+   "duration": 1.45,
+   "text": "And if you ask people, they'll still say,"
+  },
+  {
+   "start": 955.36,
+   "duration": 1.67,
+   "text": "\"Oh, yeah, we have a family meal.\""
+  },
+  {
+   "start": 957.03,
+   "duration": 2.97,
+   "text": "But they would actually have\nthese volunteer families,"
+  },
+  {
+   "start": 960.0,
+   "duration": 2.64,
+   "text": "and they put cameras above\ntheir dining room table."
+  },
+  {
+   "start": 962.64,
+   "duration": 1.38,
+   "text": "The way it worked was,"
+  },
+  {
+   "start": 964.02,
+   "duration": 4.05,
+   "text": "the mother had a salad\nand sat there for an hour,"
+  },
+  {
+   "start": 968.07,
+   "duration": 2.85,
+   "text": "and different other members\nof the family came and went,"
+  },
+  {
+   "start": 970.92,
+   "duration": 2.31,
+   "text": "and would microwave their own meal,"
+  },
+  {
+   "start": 973.23,
+   "duration": 2.28,
+   "text": "and sit down with the\nmom for a little bit,"
+  },
+  {
+   "start": 975.51,
+   "duration": 1.11,
+   "text": "and then wander off."
+  },
+  {
+   "start": 976.62,
+   "duration": 5.0,
+   "text": "I see the industry as deliberately\nundermining family meal."
+  },
+  {
+   "start": 981.63,
+   "duration": 1.35,
+   "text": "And I see family meals"
+  },
+  {
+   "start": 982.98,
+   "duration": 3.12,
+   "text": "as one of the most important\ninstitutions of our culture."
+  },
+  {
+   "start": 986.1,
+   "duration": 3.48,
+   "text": "To lose this to the food\nindustry's greed is just a tragedy."
+  },
+  {
+   "start": 989.58,
+   "duration": 2.97,
+   "text": "It's obviously a disaster\nfrom a health point of view."
+  },
+  {
+   "start": 992.55,
+   "duration": 3.72,
+   "text": "- Now to the books that\nmade me pause a little bit."
+  },
+  {
+   "start": 996.27,
+   "duration": 3.78,
+   "text": "The first is from the legendary\nformer FDA commissioner,"
+  },
+  {
+   "start": 1000.05,
+   "duration": 2.76,
+   "text": "who brought down the tobacco companies."
+  },
+  {
+   "start": 1002.81,
+   "duration": 2.52,
+   "text": "His book about that,\n\"A Question of Intent,\""
+  },
+  {
+   "start": 1005.33,
+   "duration": 2.37,
+   "text": "was utterly fascinating."
+  },
+  {
+   "start": 1007.7,
+   "duration": 3.09,
+   "text": "He is a former dean of two\ndifferent medical schools,"
+  },
+  {
+   "start": 1010.79,
+   "duration": 4.14,
+   "text": "and wrote a book called \"The\nEnd of Overeating\" in 2019."
+  },
+  {
+   "start": 1014.93,
+   "duration": 4.26,
+   "text": "His new book on GLP-1 drugs\nis an acclaimed bestseller."
+  },
+  {
+   "start": 1019.19,
+   "duration": 2.37,
+   "text": "To his credit, he was honest,"
+  },
+  {
+   "start": 1021.56,
+   "duration": 2.19,
+   "text": "and said he took a very high-pressure job"
+  },
+  {
+   "start": 1023.75,
+   "duration": 1.92,
+   "text": "after writing \"The End of Overeating,\""
+  },
+  {
+   "start": 1025.67,
+   "duration": 3.18,
+   "text": "and overate, and gained 40 pounds."
+  },
+  {
+   "start": 1028.85,
+   "duration": 3.48,
+   "text": "He's had a very long\nhistory of trying every diet"
+  },
+  {
+   "start": 1032.33,
+   "duration": 3.12,
+   "text": "and going up and down,\nwhich is very common."
+  },
+  {
+   "start": 1035.45,
+   "duration": 2.13,
+   "text": "So now, he's on GLP-1 drugs,"
+  },
+  {
+   "start": 1037.58,
+   "duration": 3.69,
+   "text": "and has trimmed way down,\nand is keeping it off."
+  },
+  {
+   "start": 1041.27,
+   "duration": 3.09,
+   "text": "- You are so thin, and I'm\nworried now you're too thin."
+  },
+  {
+   "start": 1045.48,
+   "duration": 2.96,
+   "text": "- You know, it's an interesting reaction."
+  },
+  {
+   "start": 1048.44,
+   "duration": 3.06,
+   "text": "Weight is such a fraught subject."
+  },
+  {
+   "start": 1051.5,
+   "duration": 1.32,
+   "text": "- One thing I didn't like is,"
+  },
+  {
+   "start": 1052.82,
+   "duration": 3.3,
+   "text": "he didn't mention the cultural\nthings that Dr. Amati did,"
+  },
+  {
+   "start": 1056.12,
+   "duration": 4.05,
+   "text": "like eating slowly, eating\nsocially, walking after a meal,"
+  },
+  {
+   "start": 1060.17,
+   "duration": 3.03,
+   "text": "the things that Asian Americans often do."
+  },
+  {
+   "start": 1063.2,
+   "duration": 1.59,
+   "text": "For the first two-thirds of the book,"
+  },
+  {
+   "start": 1064.79,
+   "duration": 1.38,
+   "text": "he used the words protein,"
+  },
+  {
+   "start": 1066.17,
+   "duration": 2.43,
+   "text": "carbs, and fat without defining them,"
+  },
+  {
+   "start": 1068.6,
+   "duration": 2.85,
+   "text": "which I think makes those words useless."
+  },
+  {
+   "start": 1071.45,
+   "duration": 2.79,
+   "text": "And when he did mention\nspecific foods near the end"
+  },
+  {
+   "start": 1074.24,
+   "duration": 0.83,
+   "text": "of the book,"
+  },
+  {
+   "start": 1075.07,
+   "duration": 1.84,
+   "text": "it was from conversations he had"
+  },
+  {
+   "start": 1076.91,
+   "duration": 2.37,
+   "text": "with a lot of mostly doctors,"
+  },
+  {
+   "start": 1079.28,
+   "duration": 3.33,
+   "text": "who have very conflicting\nideas about what to eat."
+  },
+  {
+   "start": 1082.61,
+   "duration": 3.48,
+   "text": "I just can't understand the\ntwo conflicting ideas we have"
+  },
+  {
+   "start": 1086.09,
+   "duration": 1.77,
+   "text": "about doctors and diet."
+  },
+  {
+   "start": 1087.86,
+   "duration": 1.26,
+   "text": "On the one hand,"
+  },
+  {
+   "start": 1089.12,
+   "duration": 3.15,
+   "text": "it's that doctors don't have\nmuch background in nutrition,"
+  },
+  {
+   "start": 1092.27,
+   "duration": 1.48,
+   "text": "and on the other hand, it's,"
+  },
+  {
+   "start": 1093.75,
+   "duration": 3.26,
+   "text": "\"I'm a doctor, and so I'll\ntell you about nutrition.\""
+  },
+  {
+   "start": 1097.01,
+   "duration": 3.21,
+   "text": "For every doctor who has\nstrong beliefs in what to eat"
+  },
+  {
+   "start": 1100.22,
+   "duration": 1.53,
+   "text": "and writes a bestseller,"
+  },
+  {
+   "start": 1101.75,
+   "duration": 2.61,
+   "text": "there is another who writes\na bestseller advocating"
+  },
+  {
+   "start": 1104.36,
+   "duration": 1.83,
+   "text": "the exact opposite."
+  },
+  {
+   "start": 1106.19,
+   "duration": 2.61,
+   "text": "Don't get me wrong, doctors are my heroes,"
+  },
+  {
+   "start": 1108.8,
+   "duration": 2.84,
+   "text": "but epidemiologists do\nnot understand surgery,"
+  },
+  {
+   "start": 1111.64,
+   "duration": 3.58,
+   "text": "(laughs) and doctors do not\nunderstand epidemiology."
+  },
+  {
+   "start": 1115.22,
+   "duration": 3.72,
+   "text": "To the many thousands of\ndoctors who do give solid advice"
+  },
+  {
+   "start": 1118.94,
+   "duration": 3.51,
+   "text": "on what to eat, I apologize\nfor (laughs) my rant."
+  },
+  {
+   "start": 1122.45,
+   "duration": 3.6,
+   "text": "The thing is, some of your\nfellow doctors go viral"
+  },
+  {
+   "start": 1126.05,
+   "duration": 1.86,
+   "text": "by being contrarian,"
+  },
+  {
+   "start": 1127.91,
+   "duration": 1.18,
+   "text": "and saying things like,"
+  },
+  {
+   "start": 1129.09,
+   "duration": 3.11,
+   "text": "\"Doctors lie, and medical schools lie.\""
+  },
+  {
+   "start": 1132.2,
+   "duration": 2.85,
+   "text": "And in our culture, we eat that up."
+  },
+  {
+   "start": 1135.05,
+   "duration": 2.88,
+   "text": "And since the data for the\nbig picture in nutrition"
+  },
+  {
+   "start": 1137.93,
+   "duration": 3.21,
+   "text": "is so consistent, it\nmakes epidemiologists,"
+  },
+  {
+   "start": 1141.14,
+   "duration": 2.94,
+   "text": "who know how to follow\ndata, consistent too."
+  },
+  {
+   "start": 1144.08,
+   "duration": 2.22,
+   "text": "We have simple dietary guidelines"
+  },
+  {
+   "start": 1146.3,
+   "duration": 3.3,
+   "text": "for every healthy country\nrefined over decades"
+  },
+  {
+   "start": 1149.6,
+   "duration": 3.75,
+   "text": "by thousands of epidemiologists\nand nutrition scientists,"
+  },
+  {
+   "start": 1153.35,
+   "duration": 3.39,
+   "text": "and Dr. Kessler didn't\nreference any of them."
+  },
+  {
+   "start": 1156.74,
+   "duration": 3.0,
+   "text": "The second book that gave\nme pause was \"Enough,\""
+  },
+  {
+   "start": 1159.74,
+   "duration": 3.15,
+   "text": "written by Oprah and Ania Jastreboff,"
+  },
+  {
+   "start": 1162.89,
+   "duration": 2.49,
+   "text": "a respected doctor and scientist,"
+  },
+  {
+   "start": 1165.38,
+   "duration": 2.76,
+   "text": "who runs the Yale Obesity Center."
+  },
+  {
+   "start": 1168.14,
+   "duration": 1.8,
+   "text": "It's a blockbuster book."
+  },
+  {
+   "start": 1169.94,
+   "duration": 3.45,
+   "text": "Ania and Oprah continually\ngo viral on the internet"
+  },
+  {
+   "start": 1173.39,
+   "duration": 2.88,
+   "text": "by telling very emotional success stories."
+  },
+  {
+   "start": 1176.27,
+   "duration": 2.25,
+   "text": "- And I loved when you shared your story,"
+  },
+  {
+   "start": 1178.52,
+   "duration": 1.77,
+   "text": "because for the very reason,"
+  },
+  {
+   "start": 1180.29,
+   "duration": 3.18,
+   "text": "you are the most amazing athlete."
+  },
+  {
+   "start": 1183.47,
+   "duration": 1.23,
+   "text": "And yet-\n- Of all time."
+  },
+  {
+   "start": 1184.7,
+   "duration": 1.36,
+   "text": "- Of all time. (laughs)\n(audience cheers and applauds)"
+  },
+  {
+   "start": 1186.06,
+   "duration": 2.09,
+   "text": "- [Oprah] Of all times."
+  },
+  {
+   "start": 1188.15,
+   "duration": 1.86,
+   "text": "- [Serena] But I couldn't\nbeat that weight."
+  },
+  {
+   "start": 1190.01,
+   "duration": 1.78,
+   "text": "- Yes. Exactly.\n- Couldn't beat the weight."
+  },
+  {
+   "start": 1191.79,
+   "duration": 0.83,
+   "text": "A one opponent-"
+  },
+  {
+   "start": 1192.62,
+   "duration": 1.71,
+   "text": "- Exactly.\n- I could not defeat."
+  },
+  {
+   "start": 1194.33,
+   "duration": 1.65,
+   "text": "- The book is filled with chapters"
+  },
+  {
+   "start": 1195.98,
+   "duration": 2.08,
+   "text": "titled \"Enough Shame and Blame,\""
+  },
+  {
+   "start": 1198.06,
+   "duration": 2.07,
+   "text": "\"No More New Year's Resolutions,\""
+  },
+  {
+   "start": 1200.13,
+   "duration": 2.96,
+   "text": "\"Freedom,\" and \"You Are Enough.\""
+  },
+  {
+   "start": 1203.09,
+   "duration": 3.21,
+   "text": "You can imagine how\nliberating that is for people"
+  },
+  {
+   "start": 1206.3,
+   "duration": 3.54,
+   "text": "who've spent their lives trying\nand failing to lose weight."
+  },
+  {
+   "start": 1209.84,
+   "duration": 1.8,
+   "text": "It is inspiring."
+  },
+  {
+   "start": 1211.64,
+   "duration": 1.95,
+   "text": "But I think we should keep in mind"
+  },
+  {
+   "start": 1213.59,
+   "duration": 2.73,
+   "text": "how profitable GLP-1 drugs are,"
+  },
+  {
+   "start": 1216.32,
+   "duration": 2.22,
+   "text": "and the huge financial entanglements"
+  },
+  {
+   "start": 1218.54,
+   "duration": 2.88,
+   "text": "between Ania and the\npharmaceutical industry."
+  },
+  {
+   "start": 1221.42,
+   "duration": 2.16,
+   "text": "When a doctor recommends\ngoing to Walgreens"
+  },
+  {
+   "start": 1223.58,
+   "duration": 3.01,
+   "text": "and getting a flu vaccine,\nthe response is often,"
+  },
+  {
+   "start": 1226.59,
+   "duration": 2.96,
+   "text": "\"Oh, that doctor is in\nthe pocket of big pharma.\""
+  },
+  {
+   "start": 1229.55,
+   "duration": 3.48,
+   "text": "It's like dentists\nsuggesting that you floss."
+  },
+  {
+   "start": 1233.03,
+   "duration": 1.95,
+   "text": "They're not in the pocket of big floss,"
+  },
+  {
+   "start": 1234.98,
+   "duration": 2.13,
+   "text": "and they would make more\nmoney filling cavities"
+  },
+  {
+   "start": 1237.11,
+   "duration": 0.99,
+   "text": "if you didn't."
+  },
+  {
+   "start": 1238.1,
+   "duration": 3.63,
+   "text": "But there is big money in GLP-1 drugs."
+  },
+  {
+   "start": 1241.73,
+   "duration": 2.31,
+   "text": "For example, Spencer Nadolsky,"
+  },
+  {
+   "start": 1244.04,
+   "duration": 4.08,
+   "text": "a respected obesity medicine\ndoctor, helped grow Sequence,"
+  },
+  {
+   "start": 1248.12,
+   "duration": 2.55,
+   "text": "a purely telehealth company specializing"
+  },
+  {
+   "start": 1250.67,
+   "duration": 3.06,
+   "text": "in the use of GLP-1 drugs for weight loss."
+  },
+  {
+   "start": 1253.73,
+   "duration": 3.84,
+   "text": "They sold it to Weight\nWatchers for $100 million."
+  },
+  {
+   "start": 1257.57,
+   "duration": 3.54,
+   "text": "And now, he started a\nnew telehealth company."
+  },
+  {
+   "start": 1261.11,
+   "duration": 0.83,
+   "text": "In other words,"
+  },
+  {
+   "start": 1261.94,
+   "duration": 3.94,
+   "text": "some of our best and most\ninfluential people are focused"
+  },
+  {
+   "start": 1265.88,
+   "duration": 3.3,
+   "text": "on building a highly lucrative\ndigital infrastructure"
+  },
+  {
+   "start": 1269.18,
+   "duration": 2.07,
+   "text": "to deliver pharmaceutical interventions"
+  },
+  {
+   "start": 1271.25,
+   "duration": 3.0,
+   "text": "to adults and teens who can't afford it."
+  },
+  {
+   "start": 1274.25,
+   "duration": 2.85,
+   "text": "But countries with low\nobesity rates are focused"
+  },
+  {
+   "start": 1277.1,
+   "duration": 2.22,
+   "text": "on a combination of school lunch programs"
+  },
+  {
+   "start": 1279.32,
+   "duration": 3.21,
+   "text": "and nutrition education,\nplus community environments,"
+  },
+  {
+   "start": 1282.53,
+   "duration": 3.3,
+   "text": "like pedestrian walkways,\nthat benefit everyone."
+  },
+  {
+   "start": 1285.83,
+   "duration": 2.7,
+   "text": "Am I wrong to feel concerned about that?"
+  },
+  {
+   "start": 1288.53,
+   "duration": 2.25,
+   "text": "And isn't that driven by culture?"
+  },
+  {
+   "start": 1290.78,
+   "duration": 1.89,
+   "text": "And my Spidey senses tingle"
+  },
+  {
+   "start": 1292.67,
+   "duration": 3.27,
+   "text": "when I see Ania promoting\nthese drugs on Oprah's show,"
+  },
+  {
+   "start": 1295.94,
+   "duration": 3.21,
+   "text": "because my take is, she\nminimizes the side effects,"
+  },
+  {
+   "start": 1299.15,
+   "duration": 1.17,
+   "text": "even in her book."
+  },
+  {
+   "start": 1300.32,
+   "duration": 2.52,
+   "text": "- Dr. Ania, so can you\nset the record straight"
+  },
+  {
+   "start": 1302.84,
+   "duration": 0.83,
+   "text": "on side effects?"
+  },
+  {
+   "start": 1303.67,
+   "duration": 1.3,
+   "text": "- Side effects do occur, right,"
+  },
+  {
+   "start": 1304.97,
+   "duration": 1.68,
+   "text": "with any medicine for any disease."
+  },
+  {
+   "start": 1306.65,
+   "duration": 1.71,
+   "text": "Is there any medicine for any disease"
+  },
+  {
+   "start": 1308.36,
+   "duration": 1.56,
+   "text": "that doesn't have side effects?"
+  },
+  {
+   "start": 1309.92,
+   "duration": 2.61,
+   "text": "- That was her full\nanswer on side effects."
+  },
+  {
+   "start": 1312.53,
+   "duration": 1.77,
+   "text": "More on side effects later."
+  },
+  {
+   "start": 1314.3,
+   "duration": 2.34,
+   "text": "My Spidey senses also tingle"
+  },
+  {
+   "start": 1316.64,
+   "duration": 1.66,
+   "text": "when I hear her say this so often."
+  },
+  {
+   "start": 1318.3,
+   "duration": 1.67,
+   "text": "- Yeah.\n- It's not their fault."
+  },
+  {
+   "start": 1319.97,
+   "duration": 1.35,
+   "text": "If you decrease-\n- It's biology."
+  },
+  {
+   "start": 1321.32,
+   "duration": 0.83,
+   "text": "- It's biology."
+  },
+  {
+   "start": 1322.15,
+   "duration": 0.83,
+   "text": "If you decrease"
+  },
+  {
+   "start": 1322.99,
+   "duration": 2.32,
+   "text": "your blood pressure medicine-\n- Blood pressure medication."
+  },
+  {
+   "start": 1325.31,
+   "duration": 0.93,
+   "text": "- What's gonna happen?"
+  },
+  {
+   "start": 1326.24,
+   "duration": 0.96,
+   "text": "- Your blood pressure is-\n- Your blood pressure"
+  },
+  {
+   "start": 1327.2,
+   "duration": 0.83,
+   "text": "is gonna go up.\n- Going back up."
+  },
+  {
+   "start": 1328.03,
+   "duration": 2.08,
+   "text": "- Same thing with your\nblood sugars for diabetes."
+  },
+  {
+   "start": 1330.11,
+   "duration": 2.22,
+   "text": "It's no different with obesity."
+  },
+  {
+   "start": 1332.33,
+   "duration": 1.83,
+   "text": "- I know these are miracle drugs"
+  },
+  {
+   "start": 1334.16,
+   "duration": 2.34,
+   "text": "that give so many people their lives back."
+  },
+  {
+   "start": 1336.5,
+   "duration": 3.57,
+   "text": "If there had been a drug like\nthis for my mom's alcoholism,"
+  },
+  {
+   "start": 1340.07,
+   "duration": 2.19,
+   "text": "I would've celebrated that every day"
+  },
+  {
+   "start": 1342.26,
+   "duration": 1.44,
+   "text": "for the rest of my life."
+  },
+  {
+   "start": 1343.7,
+   "duration": 1.08,
+   "text": "And to be fair,"
+  },
+  {
+   "start": 1344.78,
+   "duration": 3.15,
+   "text": "Ania makes it clear that it's\nour obesogenic environment"
+  },
+  {
+   "start": 1347.93,
+   "duration": 1.86,
+   "text": "that defeated our biology."
+  },
+  {
+   "start": 1349.79,
+   "duration": 1.95,
+   "text": "But would we ever talk about diabetes"
+  },
+  {
+   "start": 1351.74,
+   "duration": 1.83,
+   "text": "or heart disease in this way?"
+  },
+  {
+   "start": 1353.57,
+   "duration": 3.82,
+   "text": "And what is a parent to tell\ntheir 8-year-old obese child,"
+  },
+  {
+   "start": 1357.39,
+   "duration": 3.38,
+   "text": "\"Just be patient, honey,\nLunchables broke your biology,"
+  },
+  {
+   "start": 1360.77,
+   "duration": 1.44,
+   "text": "but maybe, in four years,"
+  },
+  {
+   "start": 1362.21,
+   "duration": 3.57,
+   "text": "Mommy and Daddy can afford\nsome drugs that will fix it\"?"
+  },
+  {
+   "start": 1365.78,
+   "duration": 1.83,
+   "text": "I wanted to ask a family physician"
+  },
+  {
+   "start": 1367.61,
+   "duration": 2.67,
+   "text": "how he talks about these\ndrugs with his patients."
+  },
+  {
+   "start": 1370.28,
+   "duration": 2.85,
+   "text": "So I chose one who's\nbeen an inspiration to me"
+  },
+  {
+   "start": 1373.13,
+   "duration": 1.59,
+   "text": "for many years."
+  },
+  {
+   "start": 1374.72,
+   "duration": 2.01,
+   "text": "I know some of Dr. Bean's patients,"
+  },
+  {
+   "start": 1376.73,
+   "duration": 1.92,
+   "text": "and I really know his family,"
+  },
+  {
+   "start": 1378.65,
+   "duration": 3.51,
+   "text": "because he is my son-in-law\nand Annie's husband."
+  },
+  {
+   "start": 1382.16,
+   "duration": 5.0,
+   "text": "He was once 310 pounds, he\nis now 168 pounds at age 45,"
+  },
+  {
+   "start": 1388.22,
+   "duration": 2.85,
+   "text": "and has kept the weight off for 24 years."
+  },
+  {
+   "start": 1391.07,
+   "duration": 1.23,
+   "text": "- [Chris] What do you tell your patients?"
+  },
+  {
+   "start": 1392.3,
+   "duration": 2.28,
+   "text": "You must have a lot of\noverweight patients."
+  },
+  {
+   "start": 1394.58,
+   "duration": 0.83,
+   "text": "- I do."
+  },
+  {
+   "start": 1395.41,
+   "duration": 2.32,
+   "text": "I think like most physicians in America,"
+  },
+  {
+   "start": 1397.73,
+   "duration": 1.77,
+   "text": "we struggle with the\nconsequences of weight"
+  },
+  {
+   "start": 1399.5,
+   "duration": 1.02,
+   "text": "on a regular basis."
+  },
+  {
+   "start": 1400.52,
+   "duration": 1.95,
+   "text": "- [Chris] Do you prescribe GLP-1 drugs?"
+  },
+  {
+   "start": 1403.34,
+   "duration": 1.23,
+   "text": "- I do."
+  },
+  {
+   "start": 1404.57,
+   "duration": 3.15,
+   "text": "They seem to help pretty much everything,"
+  },
+  {
+   "start": 1407.72,
+   "duration": 3.42,
+   "text": "because most chronic health\nconditions are improved"
+  },
+  {
+   "start": 1411.14,
+   "duration": 2.64,
+   "text": "by having a healthier weight."
+  },
+  {
+   "start": 1413.78,
+   "duration": 1.95,
+   "text": "- [Chris] Do you tell your\npatients they're likely"
+  },
+  {
+   "start": 1415.73,
+   "duration": 1.14,
+   "text": "on them for life?"
+  },
+  {
+   "start": 1416.87,
+   "duration": 1.59,
+   "text": "- Oh, I hope not. (laughs)"
+  },
+  {
+   "start": 1418.46,
+   "duration": 1.83,
+   "text": "I really encourage patients not to."
+  },
+  {
+   "start": 1420.29,
+   "duration": 1.87,
+   "text": "- [Chris] So some doctors say,"
+  },
+  {
+   "start": 1422.16,
+   "duration": 2.09,
+   "text": "\"It's a chronic disease, it's biology."
+  },
+  {
+   "start": 1424.25,
+   "duration": 0.99,
+   "text": "It's not your fault.\""
+  },
+  {
+   "start": 1425.24,
+   "duration": 1.14,
+   "text": "How do you respond to that?"
+  },
+  {
+   "start": 1426.38,
+   "duration": 2.7,
+   "text": "- If we try and say that,\n\"It's outside of my control,\""
+  },
+  {
+   "start": 1429.08,
+   "duration": 2.85,
+   "text": "then it leaves us with no\npower to make any change."
+  },
+  {
+   "start": 1431.93,
+   "duration": 1.89,
+   "text": "I don't like that dynamic."
+  },
+  {
+   "start": 1434.9,
+   "duration": 3.0,
+   "text": "I think that most chronic disease,"
+  },
+  {
+   "start": 1437.9,
+   "duration": 2.25,
+   "text": "we have more control over\nthan we like to admit."
+  },
+  {
+   "start": 1440.15,
+   "duration": 2.28,
+   "text": "I try to help people recognize"
+  },
+  {
+   "start": 1442.43,
+   "duration": 2.64,
+   "text": "that weight is not about a number,"
+  },
+  {
+   "start": 1445.07,
+   "duration": 2.52,
+   "text": "it's about a relationship\nthat we have with food."
+  },
+  {
+   "start": 1447.59,
+   "duration": 2.46,
+   "text": "Our culture is really unhealthy"
+  },
+  {
+   "start": 1450.05,
+   "duration": 1.65,
+   "text": "in the things that it\nteaches from childhood"
+  },
+  {
+   "start": 1451.7,
+   "duration": 3.84,
+   "text": "about food and its relationship\nin all aspects of our life."
+  },
+  {
+   "start": 1455.54,
+   "duration": 3.18,
+   "text": "I was raised thinking\nthat food is a reward."
+  },
+  {
+   "start": 1458.72,
+   "duration": 3.51,
+   "text": "I got food when I did\nwell in school or at home."
+  },
+  {
+   "start": 1462.23,
+   "duration": 1.44,
+   "text": "Food was associated with ways"
+  },
+  {
+   "start": 1463.67,
+   "duration": 2.04,
+   "text": "to cope with negative emotions."
+  },
+  {
+   "start": 1465.71,
+   "duration": 2.13,
+   "text": "And we're surrounded by foods"
+  },
+  {
+   "start": 1467.84,
+   "duration": 2.25,
+   "text": "that are terribly unhealthy for us."
+  },
+  {
+   "start": 1470.09,
+   "duration": 2.97,
+   "text": "So it's not common for most Americans"
+  },
+  {
+   "start": 1473.06,
+   "duration": 2.79,
+   "text": "to have a healthy\nrelationship with food at all."
+  },
+  {
+   "start": 1475.85,
+   "duration": 1.26,
+   "text": "- [Chris] So what's this thing you say"
+  },
+  {
+   "start": 1477.11,
+   "duration": 1.71,
+   "text": "about God's green earth?"
+  },
+  {
+   "start": 1478.82,
+   "duration": 1.64,
+   "text": "- Yeah, yeah."
+  },
+  {
+   "start": 1480.46,
+   "duration": 3.07,
+   "text": "I tell my patients that the\nkey to eating a healthy diet"
+  },
+  {
+   "start": 1483.53,
+   "duration": 2.85,
+   "text": "is to strive to eat the\nmajority of their foods"
+  },
+  {
+   "start": 1486.38,
+   "duration": 4.38,
+   "text": "as ones that come from God's\ngreen earth, ideally, 98, 99%."
+  },
+  {
+   "start": 1490.76,
+   "duration": 1.83,
+   "text": "- Book number six is called \"Weightless\""
+  },
+  {
+   "start": 1492.59,
+   "duration": 2.49,
+   "text": "from Rocio Salas-Whalen."
+  },
+  {
+   "start": 1495.08,
+   "duration": 3.12,
+   "text": "It's a lot like Ania and\nOprah's, it's a bestseller."
+  },
+  {
+   "start": 1498.2,
+   "duration": 2.82,
+   "text": "And Dr. Salas-Whalen\nhas years of experience"
+  },
+  {
+   "start": 1501.02,
+   "duration": 1.77,
+   "text": "with patients on these medicines."
+  },
+  {
+   "start": 1502.79,
+   "duration": 3.51,
+   "text": "It gets great ratings,\nand she's very respected,"
+  },
+  {
+   "start": 1506.3,
+   "duration": 0.83,
+   "text": "but it ends"
+  },
+  {
+   "start": 1507.13,
+   "duration": 3.22,
+   "text": "with yet another doctor\ninventing yet another diet."
+  },
+  {
+   "start": 1510.35,
+   "duration": 3.0,
+   "text": "The book recommends 50%\nof your food should come"
+  },
+  {
+   "start": 1513.35,
+   "duration": 3.24,
+   "text": "from liquid calories in\nthe form of protein shakes,"
+  },
+  {
+   "start": 1516.59,
+   "duration": 2.22,
+   "text": "which are usually ultra-processed."
+  },
+  {
+   "start": 1518.81,
+   "duration": 2.91,
+   "text": "It's a hard argument to make\nthat the obesity epidemic"
+  },
+  {
+   "start": 1521.72,
+   "duration": 2.22,
+   "text": "was caused by ultra-processed food,"
+  },
+  {
+   "start": 1523.94,
+   "duration": 1.95,
+   "text": "and then turn around and recommend"
+  },
+  {
+   "start": 1525.89,
+   "duration": 3.75,
+   "text": "that 50% of your food\nshould be ultra-processed."
+  },
+  {
+   "start": 1529.64,
+   "duration": 2.04,
+   "text": "Dr. Amati points out in her book"
+  },
+  {
+   "start": 1531.68,
+   "duration": 3.12,
+   "text": "that shakes and highly\nprocessed commercial smoothies"
+  },
+  {
+   "start": 1534.8,
+   "duration": 2.79,
+   "text": "are mostly absorbed in\nthe small intestine,"
+  },
+  {
+   "start": 1537.59,
+   "duration": 2.1,
+   "text": "leaving very little for your gut."
+  },
+  {
+   "start": 1539.69,
+   "duration": 3.75,
+   "text": "This has profound implications\nfor appetite regulation."
+  },
+  {
+   "start": 1543.44,
+   "duration": 2.07,
+   "text": "Most people can only get away"
+  },
+  {
+   "start": 1545.51,
+   "duration": 1.95,
+   "text": "with eating ultra-processed food"
+  },
+  {
+   "start": 1547.46,
+   "duration": 2.85,
+   "text": "while they're on\nappetite-suppressing medications,"
+  },
+  {
+   "start": 1550.31,
+   "duration": 1.98,
+   "text": "and some companies advertise that"
+  },
+  {
+   "start": 1552.29,
+   "duration": 1.8,
+   "text": "as a benefit of these drugs."
+  },
+  {
+   "start": 1554.09,
+   "duration": 1.98,
+   "text": "They say, \"Burgers are back, baby."
+  },
+  {
+   "start": 1556.07,
+   "duration": 3.87,
+   "text": "Eat what you love, and\nstop going to the gym."
+  },
+  {
+   "start": 1559.94,
+   "duration": 2.49,
+   "text": "It makes you sweaty. Ew.\""
+  },
+  {
+   "start": 1562.43,
+   "duration": 1.05,
+   "text": "I think the worst thing"
+  },
+  {
+   "start": 1563.48,
+   "duration": 2.31,
+   "text": "about ultra-processed protein shakes is,"
+  },
+  {
+   "start": 1565.79,
+   "duration": 2.67,
+   "text": "parents model their\nbehavior for their children."
+  },
+  {
+   "start": 1568.46,
+   "duration": 1.62,
+   "text": "Look at the ingredient list"
+  },
+  {
+   "start": 1570.08,
+   "duration": 4.08,
+   "text": "on Orgain protein shakes for kids, yikes."
+  },
+  {
+   "start": 1574.16,
+   "duration": 3.18,
+   "text": "The book I haven't mentioned\nis \"Food Intelligence\""
+  },
+  {
+   "start": 1577.34,
+   "duration": 2.46,
+   "text": "by Julia Belluz and Kevin Hall."
+  },
+  {
+   "start": 1579.8,
+   "duration": 2.88,
+   "text": "Kevin is famous for his work at NIH"
+  },
+  {
+   "start": 1582.68,
+   "duration": 3.15,
+   "text": "for somehow getting volunteers to live"
+  },
+  {
+   "start": 1585.83,
+   "duration": 2.82,
+   "text": "in an exceptionally\nwell-controlled environment,"
+  },
+  {
+   "start": 1588.65,
+   "duration": 1.77,
+   "text": "where everything gets measured,"
+  },
+  {
+   "start": 1590.42,
+   "duration": 1.95,
+   "text": "and to eat one diet for two weeks,"
+  },
+  {
+   "start": 1592.37,
+   "duration": 2.55,
+   "text": "and a different one for two weeks more."
+  },
+  {
+   "start": 1594.92,
+   "duration": 1.59,
+   "text": "His team included cooks,"
+  },
+  {
+   "start": 1596.51,
+   "duration": 3.6,
+   "text": "which somehow prepared\nboth ultra-processed meals"
+  },
+  {
+   "start": 1600.11,
+   "duration": 3.69,
+   "text": "and unprocessed meals,\nwhich agreed pretty closely"
+  },
+  {
+   "start": 1603.8,
+   "duration": 3.48,
+   "text": "in terms of fat and fiber\ncontent and pleasantness."
+  },
+  {
+   "start": 1607.28,
+   "duration": 1.59,
+   "text": "Not easy to do."
+  },
+  {
+   "start": 1608.87,
+   "duration": 1.65,
+   "text": "The volunteers were allowed to eat"
+  },
+  {
+   "start": 1610.52,
+   "duration": 2.13,
+   "text": "as much food as they wanted."
+  },
+  {
+   "start": 1612.65,
+   "duration": 1.95,
+   "text": "The unprocessed food turned out"
+  },
+  {
+   "start": 1614.6,
+   "duration": 2.52,
+   "text": "to be more satiating per calorie,"
+  },
+  {
+   "start": 1617.12,
+   "duration": 4.41,
+   "text": "so the volunteers ended up\neating 500 calories per day less"
+  },
+  {
+   "start": 1621.53,
+   "duration": 2.67,
+   "text": "while feeling just as satisfied."
+  },
+  {
+   "start": 1624.2,
+   "duration": 2.01,
+   "text": "That is shocking, (laughs)"
+  },
+  {
+   "start": 1626.21,
+   "duration": 1.68,
+   "text": "but of course, in the real world,"
+  },
+  {
+   "start": 1627.89,
+   "duration": 2.4,
+   "text": "you're bombarded more by food noise,"
+  },
+  {
+   "start": 1630.29,
+   "duration": 2.16,
+   "text": "which we used to call temptations."
+  },
+  {
+   "start": 1632.45,
+   "duration": 3.45,
+   "text": "And that brings up the main\nconclusion of the book."
+  },
+  {
+   "start": 1635.9,
+   "duration": 2.25,
+   "text": "The authors believe the number one thing"
+  },
+  {
+   "start": 1638.15,
+   "duration": 3.51,
+   "text": "that influences our weight is environment."
+  },
+  {
+   "start": 1641.66,
+   "duration": 1.59,
+   "text": "I've been using the word culture,"
+  },
+  {
+   "start": 1643.25,
+   "duration": 1.86,
+   "text": "but the way they use the word environment"
+  },
+  {
+   "start": 1645.11,
+   "duration": 1.86,
+   "text": "has a similar meaning."
+  },
+  {
+   "start": 1646.97,
+   "duration": 3.36,
+   "text": "This clip from the book is about\nhow the lead author, Julia,"
+  },
+  {
+   "start": 1650.33,
+   "duration": 2.88,
+   "text": "lost 70 pounds, and kept it off."
+  },
+  {
+   "start": 1653.21,
+   "duration": 1.14,
+   "text": "- [Announcer] Researchers are learning"
+  },
+  {
+   "start": 1654.35,
+   "duration": 3.66,
+   "text": "that those who carry\nobesity-associated gene variants seem"
+  },
+  {
+   "start": 1658.01,
+   "duration": 2.61,
+   "text": "to be even more sensitive\nto their environments,"
+  },
+  {
+   "start": 1660.62,
+   "duration": 3.63,
+   "text": "including healthy ones,\nanother shift Julia lived."
+  },
+  {
+   "start": 1664.25,
+   "duration": 3.6,
+   "text": "As a teenager, she would've\ngiven anything to not be fat,"
+  },
+  {
+   "start": 1667.85,
+   "duration": 2.79,
+   "text": "and then suddenly, by her 30s, she wasn't."
+  },
+  {
+   "start": 1670.64,
+   "duration": 2.31,
+   "text": "Her weight loss didn't\nfollow a deliberate diet"
+  },
+  {
+   "start": 1672.95,
+   "duration": 1.38,
+   "text": "or exercise plan,"
+  },
+  {
+   "start": 1674.33,
+   "duration": 3.27,
+   "text": "it happened gradually with\nchanges to her environment."
+  },
+  {
+   "start": 1677.6,
+   "duration": 2.64,
+   "text": "She married a thin,\nmarathon-running European,"
+  },
+  {
+   "start": 1680.24,
+   "duration": 2.34,
+   "text": "who shopped mostly in farmers' markets."
+  },
+  {
+   "start": 1682.58,
+   "duration": 2.79,
+   "text": "Together, they moved to some\nof the most walkable cities"
+  },
+  {
+   "start": 1685.37,
+   "duration": 2.13,
+   "text": "in Europe, Vienna, and Paris."
+  },
+  {
+   "start": 1687.5,
+   "duration": 2.07,
+   "text": "They cooked more, moved more,"
+  },
+  {
+   "start": 1689.57,
+   "duration": 2.82,
+   "text": "and mostly avoided ultra-processed foods."
+  },
+  {
+   "start": 1692.39,
+   "duration": 2.97,
+   "text": "Julia's weight dropped off\nwithout conscious effort,"
+  },
+  {
+   "start": 1695.36,
+   "duration": 2.34,
+   "text": "just as she got fat earlier in her life"
+  },
+  {
+   "start": 1697.7,
+   "duration": 1.68,
+   "text": "without conscious effort."
+  },
+  {
+   "start": 1699.38,
+   "duration": 2.49,
+   "text": "- That ties to what we're\nseeing around the world,"
+  },
+  {
+   "start": 1701.87,
+   "duration": 1.8,
+   "text": "including in the US."
+  },
+  {
+   "start": 1703.67,
+   "duration": 2.34,
+   "text": "Maybe we should all move to Colorado."
+  },
+  {
+   "start": 1706.01,
+   "duration": 1.32,
+   "text": "I think it's a great book,"
+  },
+  {
+   "start": 1707.33,
+   "duration": 3.75,
+   "text": "but it is more technical than\nbooks like Ania's and Oprah's."
+  },
+  {
+   "start": 1711.08,
+   "duration": 1.68,
+   "text": "The first time I looked at side effects,"
+  },
+  {
+   "start": 1712.76,
+   "duration": 1.86,
+   "text": "the numbers freaked me out."
+  },
+  {
+   "start": 1714.62,
+   "duration": 3.09,
+   "text": "With vaccines, Americans\nare so afraid and angry"
+  },
+  {
+   "start": 1717.71,
+   "duration": 1.38,
+   "text": "about side effects,"
+  },
+  {
+   "start": 1719.09,
+   "duration": 1.77,
+   "text": "but with vaccines, we're typically talking"
+  },
+  {
+   "start": 1720.86,
+   "duration": 3.03,
+   "text": "about side effects in the\nrange of two per million."
+  },
+  {
+   "start": 1723.89,
+   "duration": 3.21,
+   "text": "With GLP-1 drugs, we're talking\nabout gallbladder disease"
+  },
+  {
+   "start": 1727.1,
+   "duration": 2.22,
+   "text": "in the range of 2 per 100."
+  },
+  {
+   "start": 1729.32,
+   "duration": 2.82,
+   "text": "The rarest side effect,\npermanent blindness,"
+  },
+  {
+   "start": 1732.14,
+   "duration": 2.18,
+   "text": "we're talking 2 in 10,000,"
+  },
+  {
+   "start": 1734.32,
+   "duration": 3.07,
+   "text": "100 times higher than the\nside effects in vaccines."
+  },
+  {
+   "start": 1737.39,
+   "duration": 3.3,
+   "text": "And there are so many different\ntypes of side effects."
+  },
+  {
+   "start": 1740.69,
+   "duration": 1.98,
+   "text": "- Dehydration, occasionally leading"
+  },
+  {
+   "start": 1742.67,
+   "duration": 2.55,
+   "text": "into acute kidney injury,"
+  },
+  {
+   "start": 1745.22,
+   "duration": 5.0,
+   "text": "gastroparesis, ketoacidosis,\nmuscle wasting, depressed mood."
+  },
+  {
+   "start": 1750.89,
+   "duration": 1.08,
+   "text": "In most cases,"
+  },
+  {
+   "start": 1751.97,
+   "duration": 2.97,
+   "text": "the vision loss is permanent,\nit's not coming back."
+  },
+  {
+   "start": 1754.94,
+   "duration": 1.98,
+   "text": "- That the serious adverse event"
+  },
+  {
+   "start": 1756.92,
+   "duration": 2.28,
+   "text": "on this medicine is pancreatitis."
+  },
+  {
+   "start": 1759.2,
+   "duration": 2.58,
+   "text": "You would more likely be\nin the intensive care unit."
+  },
+  {
+   "start": 1761.78,
+   "duration": 2.19,
+   "text": "- Yeah.\n- It carries 10% mortality."
+  },
+  {
+   "start": 1763.97,
+   "duration": 3.36,
+   "text": "- This is gonna sound crazy\nafter seeing those clips,"
+  },
+  {
+   "start": 1767.33,
+   "duration": 1.86,
+   "text": "but I have calmed down."
+  },
+  {
+   "start": 1769.19,
+   "duration": 3.0,
+   "text": "Watching another 30ish\n(laughs) long-term YouTubes"
+  },
+  {
+   "start": 1772.19,
+   "duration": 3.63,
+   "text": "from good doctors helped me\nunderstand what we're seeing."
+  },
+  {
+   "start": 1775.82,
+   "duration": 2.31,
+   "text": "For one thing, a large\npercentage of people"
+  },
+  {
+   "start": 1778.13,
+   "duration": 2.91,
+   "text": "on the drugs already\nexperienced gallbladder disease"
+  },
+  {
+   "start": 1781.04,
+   "duration": 1.47,
+   "text": "at the rate of 1 in a 100,"
+  },
+  {
+   "start": 1782.51,
+   "duration": 2.13,
+   "text": "and the type of blindness\nthat Joseph Allen"
+  },
+  {
+   "start": 1784.64,
+   "duration": 2.82,
+   "text": "was talking about at the\nrate of 1 per 10,000."
+  },
+  {
+   "start": 1787.46,
+   "duration": 1.23,
+   "text": "But the big thing is,"
+  },
+  {
+   "start": 1788.69,
+   "duration": 2.73,
+   "text": "most of that risk is coming\nfrom patient behavior,"
+  },
+  {
+   "start": 1791.42,
+   "duration": 1.53,
+   "text": "or not seeking oversight"
+  },
+  {
+   "start": 1792.95,
+   "duration": 2.61,
+   "text": "from a qualified doctor, for example."
+  },
+  {
+   "start": 1795.56,
+   "duration": 2.85,
+   "text": "- From a clinical perspective,\nthe patients that I've seen,"
+  },
+  {
+   "start": 1798.41,
+   "duration": 3.84,
+   "text": "who seem to be struggling\nsignificantly with muscle wasting"
+  },
+  {
+   "start": 1802.25,
+   "duration": 2.49,
+   "text": "while on these medications,\nalmost none of them"
+  },
+  {
+   "start": 1804.74,
+   "duration": 2.34,
+   "text": "are on a regular strength\ntraining program."
+  },
+  {
+   "start": 1807.08,
+   "duration": 1.8,
+   "text": "- Yeah, no matter how you lose the weight,"
+  },
+  {
+   "start": 1808.88,
+   "duration": 2.4,
+   "text": "it's better to take the\nstairs than the elevators"
+  },
+  {
+   "start": 1811.28,
+   "duration": 1.65,
+   "text": "and do some pushups."
+  },
+  {
+   "start": 1812.93,
+   "duration": 2.4,
+   "text": "Hey, stairs can be a lot of fun."
+  },
+  {
+   "start": 1815.33,
+   "duration": 2.94,
+   "text": "And these drugs are powerful\nappetite suppressants."
+  },
+  {
+   "start": 1818.27,
+   "duration": 2.91,
+   "text": "So it can be easy to\nforget to drink and eat,"
+  },
+  {
+   "start": 1821.18,
+   "duration": 3.0,
+   "text": "leading to dehydration and ketoacidosis."
+  },
+  {
+   "start": 1824.18,
+   "duration": 1.23,
+   "text": "- And typically, what you'll have to do"
+  },
+  {
+   "start": 1825.41,
+   "duration": 3.06,
+   "text": "is slowly reintroduce food and fluids."
+  },
+  {
+   "start": 1828.47,
+   "duration": 1.74,
+   "text": "- Here's an eye doctor explaining one"
+  },
+  {
+   "start": 1830.21,
+   "duration": 1.65,
+   "text": "of the forms of blindness."
+  },
+  {
+   "start": 1831.86,
+   "duration": 3.0,
+   "text": "- When your pressure drops\ntoo low, usually, overnight,"
+  },
+  {
+   "start": 1834.86,
+   "duration": 2.97,
+   "text": "your blood pressure's\nlower, even when horizontal,"
+  },
+  {
+   "start": 1837.83,
+   "duration": 2.82,
+   "text": "then you can get poor blood\nflow to the optic nerve."
+  },
+  {
+   "start": 1840.65,
+   "duration": 3.12,
+   "text": "You wake up, and usually,\nhalf of one eye is gone."
+  },
+  {
+   "start": 1843.77,
+   "duration": 4.56,
+   "text": "If they are obese, and they\nhave high blood pressure,"
+  },
+  {
+   "start": 1848.33,
+   "duration": 1.5,
+   "text": "and then they start losing their weight,"
+  },
+  {
+   "start": 1849.83,
+   "duration": 0.93,
+   "text": "their pressure comes down,"
+  },
+  {
+   "start": 1850.76,
+   "duration": 2.79,
+   "text": "but they're still on the same medications,"
+  },
+  {
+   "start": 1853.55,
+   "duration": 1.32,
+   "text": "then what is that gonna do?"
+  },
+  {
+   "start": 1854.87,
+   "duration": 2.31,
+   "text": "It's like giving you a horse tranquilizer,"
+  },
+  {
+   "start": 1857.18,
+   "duration": 1.74,
+   "text": "but you're not the size\nof a horse anymore."
+  },
+  {
+   "start": 1858.92,
+   "duration": 2.16,
+   "text": "And if you're on 50\nmilligrams or whatever,"
+  },
+  {
+   "start": 1861.08,
+   "duration": 2.88,
+   "text": "and now, you only need\n10 based on your weight,"
+  },
+  {
+   "start": 1863.96,
+   "duration": 2.25,
+   "text": "but you're still taking 50\nmilligrams, what's that gonna do?"
+  },
+  {
+   "start": 1866.21,
+   "duration": 2.13,
+   "text": "- Here's an obesity\nmedicine doctor explaining"
+  },
+  {
+   "start": 1868.34,
+   "duration": 1.74,
+   "text": "how to avoid pancreatitis."
+  },
+  {
+   "start": 1870.08,
+   "duration": 1.95,
+   "text": "- So I try to let everyone be aware"
+  },
+  {
+   "start": 1872.03,
+   "duration": 3.45,
+   "text": "that if there is a protracted\nnausea, epigastric pain,"
+  },
+  {
+   "start": 1875.48,
+   "duration": 2.19,
+   "text": "pain shooting to their\nback from their stomach,"
+  },
+  {
+   "start": 1877.67,
+   "duration": 2.61,
+   "text": "that that could be just a side effect,"
+  },
+  {
+   "start": 1880.28,
+   "duration": 2.64,
+   "text": "but it's serious enough to\nsay, \"We need a blood test,"
+  },
+  {
+   "start": 1882.92,
+   "duration": 2.88,
+   "text": "we need to check an amylase,\nwe need to check a lipase.\""
+  },
+  {
+   "start": 1885.8,
+   "duration": 2.88,
+   "text": "And if these are edging out\nof the normal zone at all,"
+  },
+  {
+   "start": 1888.68,
+   "duration": 1.43,
+   "text": "I'd stop the medicines."
+  },
+  {
+   "start": 1890.11,
+   "duration": 0.97,
+   "text": "- Yeah.\n- And a blood test"
+  },
+  {
+   "start": 1891.08,
+   "duration": 2.79,
+   "text": "can thwart antibodies advancing to a point"
+  },
+  {
+   "start": 1893.87,
+   "duration": 2.16,
+   "text": "where they would need to even\nbe in the ER with IV fluids,"
+  },
+  {
+   "start": 1896.03,
+   "duration": 1.74,
+   "text": "much less a hospitalization."
+  },
+  {
+   "start": 1897.77,
+   "duration": 1.56,
+   "text": "I've not had a single patient"
+  },
+  {
+   "start": 1899.33,
+   "duration": 1.83,
+   "text": "that had to be admitted with pancreatitis,"
+  },
+  {
+   "start": 1901.16,
+   "duration": 2.37,
+   "text": "but I've had to stop the\nmedicine a dozen times"
+  },
+  {
+   "start": 1903.53,
+   "duration": 1.35,
+   "text": "over thousands of patients.\n- Okay."
+  },
+  {
+   "start": 1904.88,
+   "duration": 1.14,
+   "text": "- So the last thing is,"
+  },
+  {
+   "start": 1906.02,
+   "duration": 2.43,
+   "text": "Dr. Bean said he hopes\nhis patients won't stay"
+  },
+  {
+   "start": 1908.45,
+   "duration": 1.53,
+   "text": "on these drugs forever."
+  },
+  {
+   "start": 1909.98,
+   "duration": 1.47,
+   "text": "Is it that realistic?"
+  },
+  {
+   "start": 1911.45,
+   "duration": 2.46,
+   "text": "A very recent study made headlines,"
+  },
+  {
+   "start": 1913.91,
+   "duration": 3.06,
+   "text": "seeming to show that Ania\nand Oprah were right."
+  },
+  {
+   "start": 1916.97,
+   "duration": 3.33,
+   "text": "You stop taking the drugs,\nand the weight comes back."
+  },
+  {
+   "start": 1920.3,
+   "duration": 1.8,
+   "text": "My Spidey sense is tangled again,"
+  },
+  {
+   "start": 1922.1,
+   "duration": 3.57,
+   "text": "because it was a small\nstudy funded by Eli Lilly."
+  },
+  {
+   "start": 1925.67,
+   "duration": 2.4,
+   "text": "All industries, from food to chemicals,"
+  },
+  {
+   "start": 1928.07,
+   "duration": 1.59,
+   "text": "know how to design studies"
+  },
+  {
+   "start": 1929.66,
+   "duration": 2.25,
+   "text": "that lead you to buy more of their stuff."
+  },
+  {
+   "start": 1931.91,
+   "duration": 2.19,
+   "text": "In this case, they extended\na weight loss trial,"
+  },
+  {
+   "start": 1934.1,
+   "duration": 2.37,
+   "text": "which was randomized and double-blinded,"
+  },
+  {
+   "start": 1936.47,
+   "duration": 2.1,
+   "text": "which sounds all gold standardy,"
+  },
+  {
+   "start": 1938.57,
+   "duration": 3.24,
+   "text": "and they put a third of the\nparticipants on a placebo."
+  },
+  {
+   "start": 1941.81,
+   "duration": 1.41,
+   "text": "That's a whole different thing"
+  },
+  {
+   "start": 1943.22,
+   "duration": 2.68,
+   "text": "than having Dr. Bean sit\ndown with you and say,"
+  },
+  {
+   "start": 1945.9,
+   "duration": 1.97,
+   "text": "\"Okay, Chris, deep breath."
+  },
+  {
+   "start": 1947.87,
+   "duration": 2.97,
+   "text": "You're coming off your\nmeds now. Are you ready?\""
+  },
+  {
+   "start": 1950.84,
+   "duration": 1.77,
+   "text": "The processed food is out of the house,"
+  },
+  {
+   "start": 1952.61,
+   "duration": 1.93,
+   "text": "so it doesn't call your name, right?"
+  },
+  {
+   "start": 1954.54,
+   "duration": 4.58,
+   "text": "\"Oh, Christopher, we are your\nOreo cookies whispering to you"
+  },
+  {
+   "start": 1959.12,
+   "duration": 1.71,
+   "text": "from your cupboard at night."
+  },
+  {
+   "start": 1960.83,
+   "duration": 1.98,
+   "text": "You know you want us."
+  },
+  {
+   "start": 1962.81,
+   "duration": 2.7,
+   "text": "You've had a rough day, sweetheart."
+  },
+  {
+   "start": 1965.51,
+   "duration": 1.59,
+   "text": "And just one sleeve of these,"
+  },
+  {
+   "start": 1967.1,
+   "duration": 2.97,
+   "text": "and you'll feel so much better.\""
+  },
+  {
+   "start": 1970.07,
+   "duration": 5.0,
+   "text": "♪ Hella cravings for some fries ♪"
+  },
+  {
+   "start": 1975.79,
+   "duration": 5.0,
+   "text": "♪ Hella pizza late at night ♪"
+  },
+  {
+   "start": 1981.59,
+   "duration": 4.85,
+   "text": "♪ I keep saying just one more slice ♪"
+  },
+  {
+   "start": 1986.45,
+   "duration": 2.19,
+   "text": "- Fortunately, we now live in a world"
+  },
+  {
+   "start": 1988.64,
+   "duration": 2.56,
+   "text": "with truly big data\ngathered from real patients"
+  },
+  {
+   "start": 1991.2,
+   "duration": 1.91,
+   "text": "in the real world."
+  },
+  {
+   "start": 1993.11,
+   "duration": 2.64,
+   "text": "It's gathered from\ndetailed medical records"
+  },
+  {
+   "start": 1995.75,
+   "duration": 5.0,
+   "text": "of hundreds of millions of\npatients, including probably you."
+  },
+  {
+   "start": 2001.15,
+   "duration": 3.96,
+   "text": "One company that studies\nthat data is Epic Research."
+  },
+  {
+   "start": 2005.11,
+   "duration": 3.27,
+   "text": "They gathered data for 140,000 patients,"
+  },
+  {
+   "start": 2008.38,
+   "duration": 1.65,
+   "text": "who had been on semaglutide"
+  },
+  {
+   "start": 2010.03,
+   "duration": 2.31,
+   "text": "for at least three months before stopping."
+  },
+  {
+   "start": 2012.34,
+   "duration": 2.34,
+   "text": "And here's what their\nmedical records show."
+  },
+  {
+   "start": 2014.68,
+   "duration": 1.38,
+   "text": "Over two years,"
+  },
+  {
+   "start": 2016.06,
+   "duration": 3.81,
+   "text": "23% of patients gained all\nor more of their weight back,"
+  },
+  {
+   "start": 2019.87,
+   "duration": 4.89,
+   "text": "20% gained some of the weight\nback, 15% held the line,"
+  },
+  {
+   "start": 2024.76,
+   "duration": 3.27,
+   "text": "but 16% kept losing significant weight,"
+  },
+  {
+   "start": 2028.03,
+   "duration": 3.78,
+   "text": "and 26% more than doubled\ntheir original loss."
+  },
+  {
+   "start": 2031.81,
+   "duration": 1.56,
+   "text": "Think of the possibilities."
+  },
+  {
+   "start": 2033.37,
+   "duration": 1.38,
+   "text": "These drugs plateau"
+  },
+  {
+   "start": 2034.75,
+   "duration": 2.91,
+   "text": "at about 20% of your\ntotal body weight lost"
+  },
+  {
+   "start": 2037.66,
+   "duration": 2.04,
+   "text": "for the best responders."
+  },
+  {
+   "start": 2039.7,
+   "duration": 1.62,
+   "text": "But Dr. Bean, for example,"
+  },
+  {
+   "start": 2041.32,
+   "duration": 4.77,
+   "text": "lost 45% by changing his\nrelationship to food."
+  },
+  {
+   "start": 2046.09,
+   "duration": 2.22,
+   "text": "How is that even possible?"
+  },
+  {
+   "start": 2048.31,
+   "duration": 3.54,
+   "text": "Well, we have three great books\nto tell us how it's possible"
+  },
+  {
+   "start": 2051.85,
+   "duration": 2.16,
+   "text": "for a significant percentage of people."
+  },
+  {
+   "start": 2054.01,
+   "duration": 3.36,
+   "text": "Without making it a willpower\ncontest, we can't win."
+  },
+  {
+   "start": 2057.37,
+   "duration": 0.83,
+   "text": "And for people"
+  },
+  {
+   "start": 2058.2,
+   "duration": 4.42,
+   "text": "for whom food is like alcohol\nwas to my wonderful mother,"
+  },
+  {
+   "start": 2062.62,
+   "duration": 2.22,
+   "text": "these really are amazing drugs,"
+  },
+  {
+   "start": 2064.84,
+   "duration": 2.46,
+   "text": "at least for people whose\nbodies respond to them,"
+  },
+  {
+   "start": 2067.3,
+   "duration": 2.49,
+   "text": "which I think is about 80% of people,"
+  },
+  {
+   "start": 2069.79,
+   "duration": 2.37,
+   "text": "and the drugs are improving quickly."
+  },
+  {
+   "start": 2072.16,
+   "duration": 2.01,
+   "text": "I think Paul Simon got it right"
+  },
+  {
+   "start": 2074.17,
+   "duration": 2.52,
+   "text": "when he wrote the song\n\"Boy in the Bubble.\""
+  },
+  {
+   "start": 2076.69,
+   "duration": 3.27,
+   "text": "♪ These are days of miracle and wonder ♪"
+  },
+  {
+   "start": 2079.96,
+   "duration": 2.25,
+   "text": "And Johann Hari got it right when he said."
+  },
+  {
+   "start": 2082.21,
+   "duration": 3.23,
+   "text": "- This will change the world\nfor better and for worse."
+  },
+  {
+   "start": 2085.44,
+   "duration": 0.9,
+   "text": "(dramatic music)"
+  }
+ ]
+}

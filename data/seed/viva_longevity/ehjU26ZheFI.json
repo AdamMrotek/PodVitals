@@ -1,0 +1,6215 @@
+{
+ "schema_version": 2,
+ "video_id": "ehjU26ZheFI",
+ "creator_id": "viva_longevity",
+ "url": "https://www.youtube.com/watch?v=ehjU26ZheFI",
+ "title": "What UC Davis Just Learned About Seed Oils",
+ "published_at": "2026-08-18T14:01:00+00:00",
+ "duration_sec": 2731,
+ "channel": {
+  "name": "Viva Longevity!",
+  "id": "UCfaLzWu44t7TrOMxf5n2dYw",
+  "handle": "@Viva-Longevity",
+  "url": "https://www.youtube.com/channel/UCfaLzWu44t7TrOMxf5n2dYw"
+ },
+ "description": "Dr. Selina Wang is the world's expert on edible oils. Her new paper went viral because she called out major brands who claimed their products were based on avocado oil when they were really based on cheaper seed oils. \n\nSelina knows everything about smoke points, rancidity, fat profiles, and toxicity.\n\nViva Longevity's mission is to find the best scientists and and help them tell their stories. We have no sponsors.\n\nPAPERS:\n\nAuthenticity of Avocado and Olive Oils Used As Ingredients In Commercially Processed Foods by Selina Wang\nhttps://www.sciencedirect.com/science/article/pii/S2772502226007274\n\nStudy Finds 82 Percent of Avocado Oil Rancid or Mixed With Other Oils\nhttps://www.ucdavis.edu/food/news/study-finds-82-percent-avocado-oil-rancid-or-mixed-other-oils\n\nEffect of Dietary Linoleic Acid on Markers of Inflammation in Healthy Persons: A Systematic Review of Randomized Controlled Trials\nhttps://www.sciencedirect.com/science/article/abs/pii/S2212267212004649\n\nInfluence vs. Evidence: The Science Supporting Seed Oils\nhttps://publichealth.jhu.edu/2025/the-evidence-behind-seed-oils-health-effects\n\nDietary oxidized n-3 PUFA induce oxidative stress and inflammation: role of intestinal absorption of 4-HHE and reactivity in intestinal cells\nhttps://www.jlr.org/article/S0022-2275(20)43184-0/fulltext\n\nEDIBLE OIL COMPOSITION POSTER:\n\nhttps://drive.google.com/file/d/1GlQ40z1s7pXKP57oKQbQyMFgqEUPcU-u/view?usp=sharing\n\n0:00 Dr. Wang, edible oil scientist\n1:01 Fried in avocado oil?\n2:52 What extra virgin means\n4:47 What expeller pressed means\n5:56 Hexane!\n7:05 What is bleaching?\n8:21 Are seed oils toxic?\n10:57 Reviewing Catherine Shanahan's book, Dark Calories\n14:47 The history of seed oils\n17:12 Rancid oils\n20:52 Oils and mortality\n23:56 Smoke point\n25:06 Harvard's famous oil vs. mortality chart\n27:32 All about olive oil\n41:09 Taste testing olive oil\n43:16 Chris' conclusions",
+ "links": [
+  "https://www.sciencedirect.com/science/article/pii/S2772502226007274",
+  "https://www.ucdavis.edu/food/news/study-finds-82-percent-avocado-oil-rancid-or-mixed-other-oils",
+  "https://www.sciencedirect.com/science/article/abs/pii/S2212267212004649",
+  "https://publichealth.jhu.edu/2025/the-evidence-behind-seed-oils-health-effects",
+  "https://www.jlr.org/article/S0022-2275(20",
+  "https://drive.google.com/file/d/1GlQ40z1s7pXKP57oKQbQyMFgqEUPcU-u/view?usp=sharing"
+ ],
+ "study_links": [
+  "https://www.sciencedirect.com/science/article/pii/S2772502226007274",
+  "https://www.sciencedirect.com/science/article/abs/pii/S2212267212004649"
+ ],
+ "chapters": [
+  {
+   "start_sec": 0,
+   "end_sec": 61,
+   "title": "Dr. Wang, edible oil scientist"
+  },
+  {
+   "start_sec": 61,
+   "end_sec": 172,
+   "title": "Fried in avocado oil?"
+  },
+  {
+   "start_sec": 172,
+   "end_sec": 287,
+   "title": "What extra virgin means"
+  },
+  {
+   "start_sec": 287,
+   "end_sec": 356,
+   "title": "What expeller pressed means"
+  },
+  {
+   "start_sec": 356,
+   "end_sec": 425,
+   "title": "Hexane!"
+  },
+  {
+   "start_sec": 425,
+   "end_sec": 501,
+   "title": "What is bleaching?"
+  },
+  {
+   "start_sec": 501,
+   "end_sec": 657,
+   "title": "Are seed oils toxic?"
+  },
+  {
+   "start_sec": 657,
+   "end_sec": 887,
+   "title": "Reviewing Catherine Shanahan's book, Dark Calories"
+  },
+  {
+   "start_sec": 887,
+   "end_sec": 1032,
+   "title": "The history of seed oils"
+  },
+  {
+   "start_sec": 1032,
+   "end_sec": 1252,
+   "title": "Rancid oils"
+  },
+  {
+   "start_sec": 1252,
+   "end_sec": 1436,
+   "title": "Oils and mortality"
+  },
+  {
+   "start_sec": 1436,
+   "end_sec": 1506,
+   "title": "Smoke point"
+  },
+  {
+   "start_sec": 1506,
+   "end_sec": 1652,
+   "title": "Harvard's famous oil vs. mortality chart"
+  },
+  {
+   "start_sec": 1652,
+   "end_sec": 2469,
+   "title": "All about olive oil"
+  },
+  {
+   "start_sec": 2469,
+   "end_sec": 2596,
+   "title": "Taste testing olive oil"
+  },
+  {
+   "start_sec": 2596,
+   "end_sec": 2731,
+   "title": "Chris' conclusions"
+  }
+ ],
+ "tags": [
+  "olive oil",
+  "food safety",
+  "seed oils",
+  "avocado oil"
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi_webp/ehjU26ZheFI/maxresdefault.webp",
+ "metadata_fetched_at": "2026-12-06T22:02:09+00:00",
+ "transcript": {
+  "language_code": "en",
+  "is_generated": true,
+  "fetched_at": "2026-12-06T21:41:48+00:00"
+ },
+ "snippets": [
+  {
+   "start": 0.72,
+   "duration": 5.52,
+   "text": "This is Dr. Selena Wang. She is a"
+  },
+  {
+   "start": 3.76,
+   "duration": 5.68,
+   "text": "professor at UC Davis who has devoted"
+  },
+  {
+   "start": 6.24,
+   "duration": 5.28,
+   "text": "her career to studying edible oils. She"
+  },
+  {
+   "start": 9.44,
+   "duration": 4.72,
+   "text": "just published a paper analyzing which"
+  },
+  {
+   "start": 11.52,
+   "duration": 4.8,
+   "text": "oils are really in your food. Spoiler"
+  },
+  {
+   "start": 14.16,
+   "duration": 5.12,
+   "text": "alert. Just because the package says"
+  },
+  {
+   "start": 16.32,
+   "duration": 4.56,
+   "text": "it's avocado oil doesn't mean it is. The"
+  },
+  {
+   "start": 19.28,
+   "duration": 3.2,
+   "text": "reason I'm filming you this way is"
+  },
+  {
+   "start": 20.88,
+   "duration": 3.52,
+   "text": "because people are going to say this was"
+  },
+  {
+   "start": 22.48,
+   "duration": 2.8,
+   "text": "an AI generated video."
+  },
+  {
+   "start": 24.4,
+   "duration": 4.16,
+   "text": ">> This was not."
+  },
+  {
+   "start": 25.28,
+   "duration": 4.8,
+   "text": ">> It was not an AI generated video. I"
+  },
+  {
+   "start": 28.56,
+   "duration": 3.36,
+   "text": "attended a talk she gave here at"
+  },
+  {
+   "start": 30.08,
+   "duration": 5.04,
+   "text": "Stanford to a group of nutrition"
+  },
+  {
+   "start": 31.92,
+   "duration": 4.8,
+   "text": "scientists and she lit up the room."
+  },
+  {
+   "start": 35.12,
+   "duration": 3.6,
+   "text": ">> A lot of these phenolics you can"
+  },
+  {
+   "start": 36.72,
+   "duration": 3.92,
+   "text": "actually taste, right? When you eat"
+  },
+  {
+   "start": 38.72,
+   "duration": 4.0,
+   "text": "these black ripe olives, I hope there's"
+  },
+  {
+   "start": 40.64,
+   "duration": 4.16,
+   "text": "no black ripe olive processors in the"
+  },
+  {
+   "start": 42.72,
+   "duration": 4.08,
+   "text": "audience. If you taste these, they don't"
+  },
+  {
+   "start": 44.8,
+   "duration": 3.92,
+   "text": "have much flavor other than they taste a"
+  },
+  {
+   "start": 46.8,
+   "duration": 3.52,
+   "text": "little bit like the cans that they came"
+  },
+  {
+   "start": 48.72,
+   "duration": 2.16,
+   "text": "in with."
+  },
+  {
+   "start": 50.32,
+   "duration": 2.88,
+   "text": "Right."
+  },
+  {
+   "start": 50.88,
+   "duration": 4.88,
+   "text": ">> So, we traveled to UC Davis to ask her"
+  },
+  {
+   "start": 53.2,
+   "duration": 5.68,
+   "text": "about all the things. The type, the"
+  },
+  {
+   "start": 55.76,
+   "duration": 5.6,
+   "text": "texture, oxidation, inflammation,"
+  },
+  {
+   "start": 58.88,
+   "duration": 3.92,
+   "text": "storage, the smoke point. I hope you"
+  },
+  {
+   "start": 61.36,
+   "duration": 3.44,
+   "text": "don't mind, but it took so long to set"
+  },
+  {
+   "start": 62.8,
+   "duration": 3.28,
+   "text": "up. I'm starving. I'm going to have a"
+  },
+  {
+   "start": 64.8,
+   "duration": 1.92,
+   "text": "snack. Okay."
+  },
+  {
+   "start": 66.08,
+   "duration": 3.68,
+   "text": ">> Yeah."
+  },
+  {
+   "start": 66.72,
+   "duration": 4.48,
+   "text": ">> It's fried in avocado oil, so I'm good."
+  },
+  {
+   "start": 69.76,
+   "duration": 5.2,
+   "text": "Right."
+  },
+  {
+   "start": 71.2,
+   "duration": 5.44,
+   "text": ">> How does it taste? Tastes good. I hope"
+  },
+  {
+   "start": 74.96,
+   "duration": 3.44,
+   "text": "so."
+  },
+  {
+   "start": 76.64,
+   "duration": 2.88,
+   "text": ">> Tell me about this frying in avocado"
+  },
+  {
+   "start": 78.4,
+   "duration": 3.28,
+   "text": "oil. M."
+  },
+  {
+   "start": 79.52,
+   "duration": 4.48,
+   "text": ">> Does that make me safe?"
+  },
+  {
+   "start": 81.68,
+   "duration": 3.28,
+   "text": ">> Well, it's still ultrarocessed foods."
+  },
+  {
+   "start": 84.0,
+   "duration": 3.04,
+   "text": ">> Yes."
+  },
+  {
+   "start": 84.96,
+   "duration": 4.24,
+   "text": ">> It's still designed to be hyper"
+  },
+  {
+   "start": 87.04,
+   "duration": 2.8,
+   "text": "palatable, which makes it hard to stop"
+  },
+  {
+   "start": 89.2,
+   "duration": 1.2,
+   "text": "eating."
+  },
+  {
+   "start": 89.84,
+   "duration": 2.8,
+   "text": ">> Yeah."
+  },
+  {
+   "start": 90.4,
+   "duration": 3.2,
+   "text": ">> That's why you got a handful over there."
+  },
+  {
+   "start": 92.64,
+   "duration": 3.6,
+   "text": ">> Yeah."
+  },
+  {
+   "start": 93.6,
+   "duration": 4.48,
+   "text": ">> Avocado oil. I heard some scientist"
+  },
+  {
+   "start": 96.24,
+   "duration": 5.12,
+   "text": "published a paper a couple years ago"
+  },
+  {
+   "start": 98.08,
+   "duration": 5.12,
+   "text": "saying most avocado oil is diluted with"
+  },
+  {
+   "start": 101.36,
+   "duration": 2.16,
+   "text": "some other kind of oils."
+  },
+  {
+   "start": 103.2,
+   "duration": 1.84,
+   "text": ">> Yeah."
+  },
+  {
+   "start": 103.52,
+   "duration": 3.6,
+   "text": ">> Who wrote that paper?"
+  },
+  {
+   "start": 105.04,
+   "duration": 3.6,
+   "text": ">> That was me and my research group. The"
+  },
+  {
+   "start": 107.12,
+   "duration": 2.4,
+   "text": "headlines in that paper were kind of"
+  },
+  {
+   "start": 108.64,
+   "duration": 3.92,
+   "text": "extraordinary."
+  },
+  {
+   "start": 109.52,
+   "duration": 6.08,
+   "text": ">> Yeah. We went to the local grocery store"
+  },
+  {
+   "start": 112.56,
+   "duration": 5.44,
+   "text": "and collected avocado oil just like any"
+  },
+  {
+   "start": 115.6,
+   "duration": 5.44,
+   "text": "consumers would. And then we took them"
+  },
+  {
+   "start": 118.0,
+   "duration": 5.28,
+   "text": "to the lab, did some chemical analysis"
+  },
+  {
+   "start": 121.04,
+   "duration": 4.4,
+   "text": "and we found that majority of them were"
+  },
+  {
+   "start": 123.28,
+   "duration": 2.8,
+   "text": "either rancid meaning"
+  },
+  {
+   "start": 125.44,
+   "duration": 3.6,
+   "text": ">> rancid."
+  },
+  {
+   "start": 126.08,
+   "duration": 4.48,
+   "text": ">> Yeah. meaning the oil has gone stale,"
+  },
+  {
+   "start": 129.04,
+   "duration": 5.28,
+   "text": "oxidized"
+  },
+  {
+   "start": 130.56,
+   "duration": 8.16,
+   "text": ">> or in some cases they were blended with"
+  },
+  {
+   "start": 134.32,
+   "duration": 7.52,
+   "text": "lower value oil such as soybean, canola,"
+  },
+  {
+   "start": 138.72,
+   "duration": 4.0,
+   "text": "hyalate sunflower oil, hy safflower oil."
+  },
+  {
+   "start": 141.84,
+   "duration": 3.04,
+   "text": "That's what we found."
+  },
+  {
+   "start": 142.72,
+   "duration": 4.56,
+   "text": ">> So they're allowed to put on the label"
+  },
+  {
+   "start": 144.88,
+   "duration": 4.24,
+   "text": "avocado oil even though is there some"
+  },
+  {
+   "start": 147.28,
+   "duration": 2.72,
+   "text": "percentage it has to be to be called"
+  },
+  {
+   "start": 149.12,
+   "duration": 2.32,
+   "text": "avocado oil?"
+  },
+  {
+   "start": 150.0,
+   "duration": 2.8,
+   "text": ">> Currently there are no standards."
+  },
+  {
+   "start": 151.44,
+   "duration": 4.56,
+   "text": ">> So it could be 1%."
+  },
+  {
+   "start": 152.8,
+   "duration": 7.44,
+   "text": ">> It could be 1% or zero. In couple cases,"
+  },
+  {
+   "start": 156.0,
+   "duration": 6.24,
+   "text": "the oil on the label, it says extra"
+  },
+  {
+   "start": 160.24,
+   "duration": 2.56,
+   "text": "virgin avocado oil."
+  },
+  {
+   "start": 162.24,
+   "duration": 2.64,
+   "text": ">> Oh, really?"
+  },
+  {
+   "start": 162.8,
+   "duration": 5.6,
+   "text": ">> When we did analysis in the lab, it"
+  },
+  {
+   "start": 164.88,
+   "duration": 5.92,
+   "text": "turned out to be 100% refined soybean"
+  },
+  {
+   "start": 168.4,
+   "duration": 2.96,
+   "text": "oil. So, it wasn't extra virgin."
+  },
+  {
+   "start": 170.8,
+   "duration": 2.48,
+   "text": ">> Wow."
+  },
+  {
+   "start": 171.36,
+   "duration": 3.92,
+   "text": ">> Also wasn't avocado oil."
+  },
+  {
+   "start": 173.28,
+   "duration": 4.88,
+   "text": ">> And what does extra virgin mean?"
+  },
+  {
+   "start": 175.28,
+   "duration": 7.2,
+   "text": ">> Extra virgin is the highest quality"
+  },
+  {
+   "start": 178.16,
+   "duration": 6.4,
+   "text": "grade of coldressed unrefined oil. So"
+  },
+  {
+   "start": 182.48,
+   "duration": 5.04,
+   "text": "basically the oil has gone through"
+  },
+  {
+   "start": 184.56,
+   "duration": 5.28,
+   "text": "mechanical extraction with no added heat"
+  },
+  {
+   "start": 187.52,
+   "duration": 4.88,
+   "text": "or solvent. It's kind of like how you"
+  },
+  {
+   "start": 189.84,
+   "duration": 4.88,
+   "text": "make fruit juice, right? You squeeze to"
+  },
+  {
+   "start": 192.4,
+   "duration": 5.6,
+   "text": "get the juice out of it. You squeeze"
+  },
+  {
+   "start": 194.72,
+   "duration": 6.08,
+   "text": "olives and then you get extra virgin or"
+  },
+  {
+   "start": 198.0,
+   "duration": 5.28,
+   "text": "you get virgin olive oil, but the"
+  },
+  {
+   "start": 200.8,
+   "duration": 4.56,
+   "text": "highest grade is called extra virgin."
+  },
+  {
+   "start": 203.28,
+   "duration": 4.0,
+   "text": ">> Maybe we better switch to another food."
+  },
+  {
+   "start": 205.36,
+   "duration": 3.6,
+   "text": "So these are all peas, right?"
+  },
+  {
+   "start": 207.28,
+   "duration": 2.24,
+   "text": ">> So we can munch on some peas. Have you"
+  },
+  {
+   "start": 208.96,
+   "duration": 2.32,
+   "text": "had these?"
+  },
+  {
+   "start": 209.52,
+   "duration": 2.8,
+   "text": ">> That's right. Yeah. My kids love them."
+  },
+  {
+   "start": 211.28,
+   "duration": 2.24,
+   "text": "They're pretty good, huh?"
+  },
+  {
+   "start": 212.32,
+   "duration": 2.88,
+   "text": ">> Yeah."
+  },
+  {
+   "start": 213.52,
+   "duration": 3.04,
+   "text": ">> A little bit refined. They're not the"
+  },
+  {
+   "start": 215.2,
+   "duration": 5.6,
+   "text": "pea pods you think they are. They're"
+  },
+  {
+   "start": 216.56,
+   "duration": 5.36,
+   "text": "extruded. And they're 70% peas and 30%"
+  },
+  {
+   "start": 220.8,
+   "duration": 3.36,
+   "text": "rice."
+  },
+  {
+   "start": 221.92,
+   "duration": 4.56,
+   "text": ">> And I think they're ground pretty fine."
+  },
+  {
+   "start": 224.16,
+   "duration": 5.12,
+   "text": "They're salted. They got oil in them."
+  },
+  {
+   "start": 226.48,
+   "duration": 5.52,
+   "text": "They say on the oil it's either canola,"
+  },
+  {
+   "start": 229.28,
+   "duration": 4.32,
+   "text": "safflower, or sunflower oil."
+  },
+  {
+   "start": 232.0,
+   "duration": 2.08,
+   "text": ">> So, how do you know which it is? You"
+  },
+  {
+   "start": 233.6,
+   "duration": 0.96,
+   "text": "don't, right?"
+  },
+  {
+   "start": 234.08,
+   "duration": 1.68,
+   "text": ">> You don't."
+  },
+  {
+   "start": 234.56,
+   "duration": 3.36,
+   "text": ">> You don't."
+  },
+  {
+   "start": 235.76,
+   "duration": 5.36,
+   "text": ">> And does it make a difference? Well,"
+  },
+  {
+   "start": 237.92,
+   "duration": 5.2,
+   "text": "canola oil, safflower oil, they have"
+  },
+  {
+   "start": 241.12,
+   "duration": 3.84,
+   "text": "different fatty acid profile,"
+  },
+  {
+   "start": 243.12,
+   "duration": 4.64,
+   "text": ">> right? So, that makes it different. But"
+  },
+  {
+   "start": 244.96,
+   "duration": 4.48,
+   "text": "we don't know how much of each and at"
+  },
+  {
+   "start": 247.76,
+   "duration": 4.4,
+   "text": "the end of the day, no one should be"
+  },
+  {
+   "start": 249.44,
+   "duration": 4.16,
+   "text": "eating this at a huge amount where it"
+  },
+  {
+   "start": 252.16,
+   "duration": 2.88,
+   "text": "become our main source of fat,"
+  },
+  {
+   "start": 253.6,
+   "duration": 2.64,
+   "text": ">> processed food. How come we haven't been"
+  },
+  {
+   "start": 255.04,
+   "duration": 3.04,
+   "text": "offering Penny anything?"
+  },
+  {
+   "start": 256.24,
+   "duration": 4.56,
+   "text": ">> That's right."
+  },
+  {
+   "start": 258.08,
+   "duration": 4.4,
+   "text": ">> This is my granddaughter and I gave her"
+  },
+  {
+   "start": 260.8,
+   "duration": 3.36,
+   "text": "one. How generous am I?"
+  },
+  {
+   "start": 262.48,
+   "duration": 4.08,
+   "text": ">> You gave her ultra processed foods."
+  },
+  {
+   "start": 264.16,
+   "duration": 3.76,
+   "text": ">> I know. It's terrible. Mhm."
+  },
+  {
+   "start": 266.56,
+   "duration": 5.84,
+   "text": ">> I'm going to get in trouble. I better"
+  },
+  {
+   "start": 267.92,
+   "duration": 7.2,
+   "text": "set these down. So, sauce."
+  },
+  {
+   "start": 272.4,
+   "duration": 4.16,
+   "text": ">> M. That stuff's good. Have you had that?"
+  },
+  {
+   "start": 275.12,
+   "duration": 4.0,
+   "text": ">> Yes, I have."
+  },
+  {
+   "start": 276.56,
+   "duration": 4.64,
+   "text": ">> So, the first ingredient is expeller"
+  },
+  {
+   "start": 279.12,
+   "duration": 3.76,
+   "text": "pressed. And it depends on whether you"
+  },
+  {
+   "start": 281.2,
+   "duration": 3.84,
+   "text": "buy it at Costco in the big containers."
+  },
+  {
+   "start": 282.88,
+   "duration": 5.92,
+   "text": "Then it's sunflower seed oil, but this"
+  },
+  {
+   "start": 285.04,
+   "duration": 6.16,
+   "text": "one is grape seed oil. So, expeller"
+  },
+  {
+   "start": 288.8,
+   "duration": 6.16,
+   "text": "pressed, what does that mean? It means"
+  },
+  {
+   "start": 291.2,
+   "duration": 4.8,
+   "text": "it's a extraction process. That's using"
+  },
+  {
+   "start": 294.96,
+   "duration": 1.84,
+   "text": "a screw"
+  },
+  {
+   "start": 296.0,
+   "duration": 2.56,
+   "text": ">> squeezing."
+  },
+  {
+   "start": 296.8,
+   "duration": 3.92,
+   "text": ">> Yeah. To get the oil out instead of"
+  },
+  {
+   "start": 298.56,
+   "duration": 3.84,
+   "text": "using solvent to extract."
+  },
+  {
+   "start": 300.72,
+   "duration": 5.04,
+   "text": ">> But they use some heat right"
+  },
+  {
+   "start": 302.4,
+   "duration": 6.0,
+   "text": ">> during the processing or the extraction."
+  },
+  {
+   "start": 305.76,
+   "duration": 4.64,
+   "text": "There's friction. So heat is created"
+  },
+  {
+   "start": 308.4,
+   "duration": 4.4,
+   "text": "during that process. So it's not"
+  },
+  {
+   "start": 310.4,
+   "duration": 5.31,
+   "text": "coldressed because there's some heat"
+  },
+  {
+   "start": 312.8,
+   "duration": 4.32,
+   "text": "that's generated."
+  },
+  {
+   "start": 315.71,
+   "duration": 2.53,
+   "text": "[laughter]"
+  },
+  {
+   "start": 317.12,
+   "duration": 2.64,
+   "text": ">> Isn't that good?"
+  },
+  {
+   "start": 318.24,
+   "duration": 5.36,
+   "text": ">> Mhm."
+  },
+  {
+   "start": 319.76,
+   "duration": 7.28,
+   "text": "So, sunflower, a little bit of heat,"
+  },
+  {
+   "start": 323.6,
+   "duration": 5.04,
+   "text": "expeller pressed, almonds, spices, not"
+  },
+  {
+   "start": 327.04,
+   "duration": 3.28,
+   "text": "too much sodium."
+  },
+  {
+   "start": 328.64,
+   "duration": 5.52,
+   "text": ">> But one thing to keep in mind though,"
+  },
+  {
+   "start": 330.32,
+   "duration": 4.56,
+   "text": "expeller press is a process to extract"
+  },
+  {
+   "start": 334.16,
+   "duration": 1.92,
+   "text": "the oil."
+  },
+  {
+   "start": 334.88,
+   "duration": 3.6,
+   "text": ">> Yeah. From the seed."
+  },
+  {
+   "start": 336.08,
+   "duration": 6.64,
+   "text": ">> And they're still subject to the same"
+  },
+  {
+   "start": 338.48,
+   "duration": 6.64,
+   "text": "refining process like solvent extracted"
+  },
+  {
+   "start": 342.72,
+   "duration": 5.36,
+   "text": "oil. still it will go through the"
+  },
+  {
+   "start": 345.12,
+   "duration": 7.04,
+   "text": "refining process to remove undesirable"
+  },
+  {
+   "start": 348.08,
+   "duration": 6.24,
+   "text": "flavors, oxidation products, impurities."
+  },
+  {
+   "start": 352.16,
+   "duration": 4.08,
+   "text": "So even if it's expeller pressed, it's"
+  },
+  {
+   "start": 354.32,
+   "duration": 5.28,
+   "text": "still a refined product."
+  },
+  {
+   "start": 356.24,
+   "duration": 4.08,
+   "text": ">> So hexane is a common solvent they use."
+  },
+  {
+   "start": 359.6,
+   "duration": 2.72,
+   "text": ">> Yes."
+  },
+  {
+   "start": 360.32,
+   "duration": 3.12,
+   "text": ">> So am I eating a lot of hexane?"
+  },
+  {
+   "start": 362.32,
+   "duration": 1.6,
+   "text": ">> No, of course not."
+  },
+  {
+   "start": 363.44,
+   "duration": 3.92,
+   "text": ">> Why not?"
+  },
+  {
+   "start": 363.92,
+   "duration": 6.4,
+   "text": ">> Hexane has very low boiling point."
+  },
+  {
+   "start": 367.36,
+   "duration": 5.76,
+   "text": ">> So it's around 155 Fahrenheit. still"
+  },
+  {
+   "start": 370.32,
+   "duration": 4.48,
+   "text": "doing refining which is a much higher"
+  },
+  {
+   "start": 373.12,
+   "duration": 3.6,
+   "text": "temperature than that or even cold"
+  },
+  {
+   "start": 374.8,
+   "duration": 3.92,
+   "text": "cooking which is higher temperature than"
+  },
+  {
+   "start": 376.72,
+   "duration": 4.08,
+   "text": "that too. It's evaporated off"
+  },
+  {
+   "start": 378.72,
+   "duration": 6.08,
+   "text": ">> so there's trace amounts left"
+  },
+  {
+   "start": 380.8,
+   "duration": 6.08,
+   "text": ">> and yeah so Prop 65 actually has a"
+  },
+  {
+   "start": 384.8,
+   "duration": 5.92,
+   "text": "maximum allowable limit"
+  },
+  {
+   "start": 386.88,
+   "duration": 4.32,
+   "text": ">> for hexine and it's 28 milligrams per"
+  },
+  {
+   "start": 390.72,
+   "duration": 2.8,
+   "text": "day."
+  },
+  {
+   "start": 391.2,
+   "duration": 4.8,
+   "text": ">> Wow. And if we look at what how much is"
+  },
+  {
+   "start": 393.52,
+   "duration": 4.48,
+   "text": "it in the oil so far none of the study"
+  },
+  {
+   "start": 396.0,
+   "duration": 5.12,
+   "text": "have shown that it has more than one"
+  },
+  {
+   "start": 398.0,
+   "duration": 5.12,
+   "text": "milligram per kilo grains of oil. So to"
+  },
+  {
+   "start": 401.12,
+   "duration": 3.52,
+   "text": "reach 28 milligrams"
+  },
+  {
+   "start": 403.12,
+   "duration": 3.28,
+   "text": ">> you have to go to the gas station fill"
+  },
+  {
+   "start": 404.64,
+   "duration": 5.12,
+   "text": "up your car with gasoline"
+  },
+  {
+   "start": 406.4,
+   "duration": 5.68,
+   "text": ">> 28 kilos of oil. So what we really need"
+  },
+  {
+   "start": 409.76,
+   "duration": 4.72,
+   "text": "to worry about yeah is the environmental"
+  },
+  {
+   "start": 412.08,
+   "duration": 4.24,
+   "text": "exposure for factory workers. When"
+  },
+  {
+   "start": 414.48,
+   "duration": 3.68,
+   "text": "you're getting gasoline the exposure of"
+  },
+  {
+   "start": 416.32,
+   "duration": 4.32,
+   "text": "that is much much greater."
+  },
+  {
+   "start": 418.16,
+   "duration": 4.24,
+   "text": ">> How much greater? 100x or thousandx or"
+  },
+  {
+   "start": 420.64,
+   "duration": 2.48,
+   "text": "something like that. It's in a different"
+  },
+  {
+   "start": 422.4,
+   "duration": 1.2,
+   "text": "universe."
+  },
+  {
+   "start": 423.12,
+   "duration": 2.96,
+   "text": ">> Yes."
+  },
+  {
+   "start": 423.6,
+   "duration": 3.44,
+   "text": ">> Yeah. Fascinating. And what is"
+  },
+  {
+   "start": 426.08,
+   "duration": 3.76,
+   "text": "bleaching?"
+  },
+  {
+   "start": 427.04,
+   "duration": 6.16,
+   "text": ">> Bleaching is a process to remove"
+  },
+  {
+   "start": 429.84,
+   "duration": 5.36,
+   "text": "pigment. So you can see refined oil tend"
+  },
+  {
+   "start": 433.2,
+   "duration": 4.72,
+   "text": "to have lighter color"
+  },
+  {
+   "start": 435.2,
+   "duration": 5.28,
+   "text": ">> and an impur. It's not like we're"
+  },
+  {
+   "start": 437.92,
+   "duration": 5.36,
+   "text": "dumping bleach into the oil, right?"
+  },
+  {
+   "start": 440.48,
+   "duration": 6.0,
+   "text": ">> It's an absorption process to remove"
+  },
+  {
+   "start": 443.28,
+   "duration": 5.2,
+   "text": "those impurities that's in the oil."
+  },
+  {
+   "start": 446.48,
+   "duration": 2.48,
+   "text": ">> Bleaching sounds terrible. It sounds"
+  },
+  {
+   "start": 448.48,
+   "duration": 2.72,
+   "text": "bad."
+  },
+  {
+   "start": 448.96,
+   "duration": 4.24,
+   "text": ">> You know, I love scientists. They're my"
+  },
+  {
+   "start": 451.2,
+   "duration": 3.76,
+   "text": "heroes. You're one of them. But"
+  },
+  {
+   "start": 453.2,
+   "duration": 2.16,
+   "text": "scientists really suck at naming."
+  },
+  {
+   "start": 454.96,
+   "duration": 2.16,
+   "text": ">> Yes."
+  },
+  {
+   "start": 455.36,
+   "duration": 3.2,
+   "text": ">> How could they name it bleaching?"
+  },
+  {
+   "start": 457.12,
+   "duration": 3.68,
+   "text": ">> That's right."
+  },
+  {
+   "start": 458.56,
+   "duration": 3.6,
+   "text": ">> There's no bleach. No bleach was harmed"
+  },
+  {
+   "start": 460.8,
+   "duration": 3.36,
+   "text": "in this process, right?"
+  },
+  {
+   "start": 462.16,
+   "duration": 4.08,
+   "text": ">> Yeah. I guess some they use bleaching"
+  },
+  {
+   "start": 464.16,
+   "duration": 3.04,
+   "text": "clay. That's what's called the technical"
+  },
+  {
+   "start": 466.24,
+   "duration": 3.12,
+   "text": "term. Yeah."
+  },
+  {
+   "start": 467.2,
+   "duration": 3.68,
+   "text": ">> Scientists tend to want to be as"
+  },
+  {
+   "start": 469.36,
+   "duration": 2.16,
+   "text": "accurate as possible."
+  },
+  {
+   "start": 470.88,
+   "duration": 3.36,
+   "text": ">> I see."
+  },
+  {
+   "start": 471.52,
+   "duration": 4.8,
+   "text": ">> Not focusing on how the consumers or"
+  },
+  {
+   "start": 474.24,
+   "duration": 4.0,
+   "text": "general public may react to those terms."
+  },
+  {
+   "start": 476.32,
+   "duration": 3.84,
+   "text": "How does bleaching clay work?"
+  },
+  {
+   "start": 478.24,
+   "duration": 3.52,
+   "text": ">> It's basically just a process that"
+  },
+  {
+   "start": 480.16,
+   "duration": 2.08,
+   "text": "remove absorb"
+  },
+  {
+   "start": 481.76,
+   "duration": 2.8,
+   "text": ">> Mhm."
+  },
+  {
+   "start": 482.24,
+   "duration": 4.24,
+   "text": ">> these pigments like I said oxidation"
+  },
+  {
+   "start": 484.56,
+   "duration": 3.84,
+   "text": "products and impurities"
+  },
+  {
+   "start": 486.48,
+   "duration": 3.68,
+   "text": ">> but not using bleach and not pouring"
+  },
+  {
+   "start": 488.4,
+   "duration": 4.0,
+   "text": "bleach on clay."
+  },
+  {
+   "start": 490.16,
+   "duration": 4.24,
+   "text": ">> Even though I think when consumer hear"
+  },
+  {
+   "start": 492.4,
+   "duration": 3.44,
+   "text": "the word bleaching that's probably the"
+  },
+  {
+   "start": 494.4,
+   "duration": 3.52,
+   "text": "mental image that they have."
+  },
+  {
+   "start": 495.84,
+   "duration": 2.96,
+   "text": ">> It's like drinking bleach to cure co or"
+  },
+  {
+   "start": 497.92,
+   "duration": 2.8,
+   "text": "something."
+  },
+  {
+   "start": 498.8,
+   "duration": 2.48,
+   "text": ">> No wonder they hate seed oils so much."
+  },
+  {
+   "start": 500.72,
+   "duration": 2.4,
+   "text": ">> Yeah."
+  },
+  {
+   "start": 501.28,
+   "duration": 3.92,
+   "text": ">> So looking at Amazon yesterday there"
+  },
+  {
+   "start": 503.12,
+   "duration": 5.04,
+   "text": "were a lot of bestselling books on seed"
+  },
+  {
+   "start": 505.2,
+   "duration": 5.04,
+   "text": "oils. Mhm. by Kate, by Dr. Kate,"
+  },
+  {
+   "start": 508.16,
+   "duration": 3.68,
+   "text": ">> Kate Shanahan. It's got I don't know how"
+  },
+  {
+   "start": 510.24,
+   "duration": 4.88,
+   "text": "many reviews and ratings and everything"
+  },
+  {
+   "start": 511.84,
+   "duration": 3.84,
+   "text": "else and she named the Hateful Eight"
+  },
+  {
+   "start": 515.12,
+   "duration": 3.92,
+   "text": ">> Mhm."
+  },
+  {
+   "start": 515.68,
+   "duration": 5.04,
+   "text": ">> seed oils as just being terrible, toxic,"
+  },
+  {
+   "start": 519.04,
+   "duration": 3.76,
+   "text": "and everything else. What's the"
+  },
+  {
+   "start": 520.72,
+   "duration": 3.92,
+   "text": "scientific consensus on that?"
+  },
+  {
+   "start": 522.8,
+   "duration": 3.84,
+   "text": ">> I think the science is pretty clear."
+  },
+  {
+   "start": 524.64,
+   "duration": 4.48,
+   "text": "Decades of research has shown"
+  },
+  {
+   "start": 526.64,
+   "duration": 5.04,
+   "text": "polyunsaturated fatty acids, which is"
+  },
+  {
+   "start": 529.12,
+   "duration": 5.68,
+   "text": "what's in the seed oil, correlate with"
+  },
+  {
+   "start": 531.68,
+   "duration": 5.76,
+   "text": "better cardiovascular health markers. I"
+  },
+  {
+   "start": 534.8,
+   "duration": 5.12,
+   "text": "can't understate how consistent the"
+  },
+  {
+   "start": 537.44,
+   "duration": 4.88,
+   "text": "science has been on this."
+  },
+  {
+   "start": 539.92,
+   "duration": 3.92,
+   "text": ">> But but Kate says they're inflammatory."
+  },
+  {
+   "start": 542.32,
+   "duration": 3.6,
+   "text": ">> That's not what the science shows."
+  },
+  {
+   "start": 543.84,
+   "duration": 3.84,
+   "text": ">> Aren't there like 12 well controlled"
+  },
+  {
+   "start": 545.92,
+   "duration": 3.2,
+   "text": "randomized trials showing there's no"
+  },
+  {
+   "start": 547.68,
+   "duration": 2.16,
+   "text": "inflammatory nature?"
+  },
+  {
+   "start": 549.12,
+   "duration": 2.64,
+   "text": ">> Yeah."
+  },
+  {
+   "start": 549.84,
+   "duration": 3.84,
+   "text": ">> But I'm worried about the French because"
+  },
+  {
+   "start": 551.76,
+   "duration": 4.16,
+   "text": "one of our hateful eights was grape seed"
+  },
+  {
+   "start": 553.68,
+   "duration": 4.0,
+   "text": "oil. And isn't that their preferred oil?"
+  },
+  {
+   "start": 555.92,
+   "duration": 5.68,
+   "text": "Why do they like grape seed oil so much?"
+  },
+  {
+   "start": 557.68,
+   "duration": 5.28,
+   "text": ">> So grape seed oil is a byproduct from"
+  },
+  {
+   "start": 561.6,
+   "duration": 4.32,
+   "text": "wine making. Mhm."
+  },
+  {
+   "start": 562.96,
+   "duration": 5.28,
+   "text": ">> Essentially, you either solvent extract"
+  },
+  {
+   "start": 565.92,
+   "duration": 4.8,
+   "text": "or you expel press"
+  },
+  {
+   "start": 568.24,
+   "duration": 5.2,
+   "text": ">> to get the oil of the grape seed."
+  },
+  {
+   "start": 570.72,
+   "duration": 4.64,
+   "text": ">> So, it's in a place where they have a"
+  },
+  {
+   "start": 573.44,
+   "duration": 3.84,
+   "text": "lot of those. That makes sense."
+  },
+  {
+   "start": 575.36,
+   "duration": 4.56,
+   "text": ">> And also, it doesn't it have a neutral"
+  },
+  {
+   "start": 577.28,
+   "duration": 5.12,
+   "text": "taste and the French are so nuanced"
+  },
+  {
+   "start": 579.92,
+   "duration": 4.16,
+   "text": "about their preparation of food. So, are"
+  },
+  {
+   "start": 582.4,
+   "duration": 2.8,
+   "text": "they just walking heart attacks waiting"
+  },
+  {
+   "start": 584.08,
+   "duration": 2.64,
+   "text": "to happen because they're eating grape"
+  },
+  {
+   "start": 585.2,
+   "duration": 3.44,
+   "text": "seed oil or what's the deal?"
+  },
+  {
+   "start": 586.72,
+   "duration": 3.28,
+   "text": ">> No. Grape seed oil is high in"
+  },
+  {
+   "start": 588.64,
+   "duration": 3.04,
+   "text": "polyunsaturated fats,"
+  },
+  {
+   "start": 590.0,
+   "duration": 3.52,
+   "text": ">> but it's on the Hateful eight. And that"
+  },
+  {
+   "start": 591.68,
+   "duration": 4.4,
+   "text": "book is selling like crazy."
+  },
+  {
+   "start": 593.52,
+   "duration": 4.88,
+   "text": ">> Yeah, I think they have really good"
+  },
+  {
+   "start": 596.08,
+   "duration": 4.56,
+   "text": "marketing. Hateful aid sounds"
+  },
+  {
+   "start": 598.4,
+   "duration": 4.56,
+   "text": ">> there seems to be something about so in"
+  },
+  {
+   "start": 600.64,
+   "duration": 4.16,
+   "text": "the law there's this uh strategy well"
+  },
+  {
+   "start": 602.96,
+   "duration": 4.08,
+   "text": "known among personal injury lawyers"
+  },
+  {
+   "start": 604.8,
+   "duration": 4.24,
+   "text": "which is the reptile strategy and it's"
+  },
+  {
+   "start": 607.04,
+   "duration": 4.72,
+   "text": "how to strike fear in the reptilian"
+  },
+  {
+   "start": 609.04,
+   "duration": 4.16,
+   "text": "brain for juries to bypass the logical"
+  },
+  {
+   "start": 611.76,
+   "duration": 3.52,
+   "text": "part of the brain. That's the whole"
+  },
+  {
+   "start": 613.2,
+   "duration": 4.08,
+   "text": "intent and feels like that's what's"
+  },
+  {
+   "start": 615.28,
+   "duration": 4.08,
+   "text": "going on with the hateful eight. It's a"
+  },
+  {
+   "start": 617.28,
+   "duration": 3.12,
+   "text": "reptile brain kind of strategy. Yeah,"
+  },
+  {
+   "start": 619.36,
+   "duration": 2.16,
+   "text": ">> some people are going to be really mad"
+  },
+  {
+   "start": 620.4,
+   "duration": 4.32,
+   "text": "at me watching this."
+  },
+  {
+   "start": 621.52,
+   "duration": 6.4,
+   "text": ">> Well, scientists don't come out and say"
+  },
+  {
+   "start": 624.72,
+   "duration": 3.84,
+   "text": "this food is poison or this food is a"
+  },
+  {
+   "start": 627.92,
+   "duration": 1.12,
+   "text": "superfood."
+  },
+  {
+   "start": 628.56,
+   "duration": 2.24,
+   "text": ">> Yeah."
+  },
+  {
+   "start": 629.04,
+   "duration": 2.32,
+   "text": ">> Scientists don't speak that way."
+  },
+  {
+   "start": 630.8,
+   "duration": 3.68,
+   "text": ">> Yeah."
+  },
+  {
+   "start": 631.36,
+   "duration": 4.8,
+   "text": ">> We will say we have found some markers"
+  },
+  {
+   "start": 634.48,
+   "duration": 4.4,
+   "text": "that correlate with positive health"
+  },
+  {
+   "start": 636.16,
+   "duration": 5.12,
+   "text": "outcomes because it's never an isolated"
+  },
+  {
+   "start": 638.88,
+   "duration": 3.92,
+   "text": "case where we're looking at one compound"
+  },
+  {
+   "start": 641.28,
+   "duration": 2.72,
+   "text": "at a time, right? They were consuming"
+  },
+  {
+   "start": 642.8,
+   "duration": 5.12,
+   "text": "the food"
+  },
+  {
+   "start": 644.0,
+   "duration": 5.36,
+   "text": ">> and when someone says this is poison,"
+  },
+  {
+   "start": 647.92,
+   "duration": 3.04,
+   "text": "that's a red flag."
+  },
+  {
+   "start": 649.36,
+   "duration": 3.76,
+   "text": ">> It's the reptile strategy."
+  },
+  {
+   "start": 650.96,
+   "duration": 4.16,
+   "text": ">> Yes, that research has shown me"
+  },
+  {
+   "start": 653.12,
+   "duration": 3.28,
+   "text": "potentially it's a neurotoxin that we"
+  },
+  {
+   "start": 655.12,
+   "duration": 5.2,
+   "text": "need to watch out for."
+  },
+  {
+   "start": 656.4,
+   "duration": 5.76,
+   "text": ">> I see. I don't know a sharper divide in"
+  },
+  {
+   "start": 660.32,
+   "duration": 4.88,
+   "text": "nutrition than the debate over seed"
+  },
+  {
+   "start": 662.16,
+   "duration": 6.32,
+   "text": "oils. Every nutrition scientist I'm"
+  },
+  {
+   "start": 665.2,
+   "duration": 5.84,
+   "text": "aware of, like Selena, believes oils are"
+  },
+  {
+   "start": 668.48,
+   "duration": 4.72,
+   "text": "healthy. But millions of people believe"
+  },
+  {
+   "start": 671.04,
+   "duration": 4.0,
+   "text": "they're poison, including some smart"
+  },
+  {
+   "start": 673.2,
+   "duration": 4.32,
+   "text": "doctors. But here's what you don't cook"
+  },
+  {
+   "start": 675.04,
+   "duration": 4.16,
+   "text": "with. Any seed oils for sure. Absolutely"
+  },
+  {
+   "start": 677.52,
+   "duration": 3.6,
+   "text": "not. Vegetable and canola oil."
+  },
+  {
+   "start": 679.2,
+   "duration": 4.88,
+   "text": ">> Seed oils are quite possibly an even"
+  },
+  {
+   "start": 681.12,
+   "duration": 5.76,
+   "text": "more significant cause of modern disease"
+  },
+  {
+   "start": 684.08,
+   "duration": 5.28,
+   "text": "than our carbohydrates and sugars. I"
+  },
+  {
+   "start": 686.88,
+   "duration": 4.56,
+   "text": "wanted to understand how it was possible"
+  },
+  {
+   "start": 689.36,
+   "duration": 5.36,
+   "text": "that two groups of smart people could"
+  },
+  {
+   "start": 691.44,
+   "duration": 5.76,
+   "text": "hold such polar opposite beliefs. So, I"
+  },
+  {
+   "start": 694.72,
+   "duration": 6.0,
+   "text": "read Katherine Shanahan's best-selling"
+  },
+  {
+   "start": 697.2,
+   "duration": 6.32,
+   "text": "book, Dark Calories. Oh my gosh, this"
+  },
+  {
+   "start": 700.72,
+   "duration": 4.24,
+   "text": "book is persuasive. I can't blame anyone"
+  },
+  {
+   "start": 703.52,
+   "duration": 3.68,
+   "text": "who doesn't have a background in"
+  },
+  {
+   "start": 704.96,
+   "duration": 4.24,
+   "text": "nutrition science who comes away after"
+  },
+  {
+   "start": 707.2,
+   "duration": 5.44,
+   "text": "reading this book thinking seed oils are"
+  },
+  {
+   "start": 709.2,
+   "duration": 6.0,
+   "text": "the devil. For one thing, it makes 100%"
+  },
+  {
+   "start": 712.64,
+   "duration": 4.8,
+   "text": "intuitive sense. Seed oils are"
+  },
+  {
+   "start": 715.2,
+   "duration": 4.8,
+   "text": "processed. The fiber and protein are"
+  },
+  {
+   "start": 717.44,
+   "duration": 4.88,
+   "text": "stripped. They're sometimes processed at"
+  },
+  {
+   "start": 720.0,
+   "duration": 4.0,
+   "text": "high temperatures and with chemicals."
+  },
+  {
+   "start": 722.32,
+   "duration": 4.56,
+   "text": "Some of the color and nutrients are"
+  },
+  {
+   "start": 724.0,
+   "duration": 4.56,
+   "text": "stripped out. I, for one, have never"
+  },
+  {
+   "start": 726.88,
+   "duration": 4.16,
+   "text": "been able to understand how healthy"
+  },
+  {
+   "start": 728.56,
+   "duration": 4.96,
+   "text": "calories can come from that. For"
+  },
+  {
+   "start": 731.04,
+   "duration": 5.52,
+   "text": "another, she explains how unsaturated"
+  },
+  {
+   "start": 733.52,
+   "duration": 5.84,
+   "text": "fats are more easily oxidized than"
+  },
+  {
+   "start": 736.56,
+   "duration": 6.48,
+   "text": "saturated fat and how oxidation could"
+  },
+  {
+   "start": 739.36,
+   "duration": 5.84,
+   "text": "cause inflammation. But I think 80% of"
+  },
+  {
+   "start": 743.04,
+   "duration": 4.48,
+   "text": "the divide can be explained by one"
+  },
+  {
+   "start": 745.2,
+   "duration": 5.52,
+   "text": "thing. Katherine is focused on"
+  },
+  {
+   "start": 747.52,
+   "duration": 6.4,
+   "text": "mechanisms and nutrition scientists are"
+  },
+  {
+   "start": 750.72,
+   "duration": 5.68,
+   "text": "focused on outcomes. For example, Joe"
+  },
+  {
+   "start": 753.92,
+   "duration": 4.48,
+   "text": "Rogan gets millions of views by talking"
+  },
+  {
+   "start": 756.4,
+   "duration": 4.8,
+   "text": "about how oils are made."
+  },
+  {
+   "start": 758.4,
+   "duration": 6.0,
+   "text": ">> Please explain though the process cuz"
+  },
+  {
+   "start": 761.2,
+   "duration": 4.72,
+   "text": "it's so vile. It's insane. And so to"
+  },
+  {
+   "start": 764.4,
+   "duration": 3.68,
+   "text": "deum it, you use something called"
+  },
+  {
+   "start": 765.92,
+   "duration": 3.44,
+   "text": "hexane. and hexane. If you go to"
+  },
+  {
+   "start": 768.08,
+   "duration": 2.48,
+   "text": "National Institute of Health or National"
+  },
+  {
+   "start": 769.36,
+   "duration": 3.92,
+   "text": "Library of Medicine, you'll see that"
+  },
+  {
+   "start": 770.56,
+   "duration": 5.2,
+   "text": "that is a known neurotoxin. And you heat"
+  },
+  {
+   "start": 773.28,
+   "duration": 5.04,
+   "text": "it to 405 degrees, which turns it"
+  },
+  {
+   "start": 775.76,
+   "duration": 5.2,
+   "text": "rancid. But that is focused on"
+  },
+  {
+   "start": 778.32,
+   "duration": 5.2,
+   "text": "mechanisms. He's using his intuition to"
+  },
+  {
+   "start": 780.96,
+   "duration": 5.76,
+   "text": "guess what the result of that processing"
+  },
+  {
+   "start": 783.52,
+   "duration": 6.08,
+   "text": "is on human health. Once we understand"
+  },
+  {
+   "start": 786.72,
+   "duration": 5.6,
+   "text": "why chemists process oil the way they"
+  },
+  {
+   "start": 789.6,
+   "duration": 5.84,
+   "text": "do, it makes so much more sense. For"
+  },
+  {
+   "start": 792.32,
+   "duration": 5.36,
+   "text": "example, the oil is heated in a vacuum"
+  },
+  {
+   "start": 795.44,
+   "duration": 4.88,
+   "text": "that causes plant matter to be sucked"
+  },
+  {
+   "start": 797.68,
+   "duration": 5.6,
+   "text": "out of the oil. Stuff that would oxidize"
+  },
+  {
+   "start": 800.32,
+   "duration": 5.52,
+   "text": "in time if it were left in the oil. Most"
+  },
+  {
+   "start": 803.28,
+   "duration": 5.44,
+   "text": "of that stuff has complicated names only"
+  },
+  {
+   "start": 805.84,
+   "duration": 5.36,
+   "text": "a chemist can understand like aldahhides"
+  },
+  {
+   "start": 808.72,
+   "duration": 4.0,
+   "text": "and peroxides. They are considered"
+  },
+  {
+   "start": 811.2,
+   "duration": 3.92,
+   "text": "impurities."
+  },
+  {
+   "start": 812.72,
+   "duration": 4.8,
+   "text": "But here's the thing. Chemists are"
+  },
+  {
+   "start": 815.12,
+   "duration": 4.56,
+   "text": "making sure there is no oxygen in the"
+  },
+  {
+   "start": 817.52,
+   "duration": 4.72,
+   "text": "vacuum chamber when the oil is heated."
+  },
+  {
+   "start": 819.68,
+   "duration": 4.72,
+   "text": "So it can't oxidize. Just like you can't"
+  },
+  {
+   "start": 822.24,
+   "duration": 4.88,
+   "text": "start a fire in a room that doesn't have"
+  },
+  {
+   "start": 824.4,
+   "duration": 4.72,
+   "text": "oxygen, that's a whole different thing"
+  },
+  {
+   "start": 827.12,
+   "duration": 3.6,
+   "text": "than adding potatoes to oil at"
+  },
+  {
+   "start": 829.12,
+   "duration": 4.32,
+   "text": "McDonald's and jacking up the"
+  },
+  {
+   "start": 830.72,
+   "duration": 5.28,
+   "text": "temperature in the presence of oxygen."
+  },
+  {
+   "start": 833.44,
+   "duration": 5.04,
+   "text": "And this is why it's a good thing"
+  },
+  {
+   "start": 836.0,
+   "duration": 5.12,
+   "text": "chemists designed the process and check"
+  },
+  {
+   "start": 838.48,
+   "duration": 5.36,
+   "text": "the final product for safety, not Joe"
+  },
+  {
+   "start": 841.12,
+   "duration": 7.04,
+   "text": "Rogan. When Katherine talks mechanisms,"
+  },
+  {
+   "start": 843.84,
+   "duration": 6.88,
+   "text": "she uses really scary emotional language"
+  },
+  {
+   "start": 848.16,
+   "duration": 5.36,
+   "text": ">> during episodes of oxidative stress."
+  },
+  {
+   "start": 850.72,
+   "duration": 5.76,
+   "text": "Free radicals fly everywhere, shattering"
+  },
+  {
+   "start": 853.52,
+   "duration": 5.28,
+   "text": "enzymes, mutating genes. It's a kind of"
+  },
+  {
+   "start": 856.48,
+   "duration": 4.4,
+   "text": "toxic chaos that pretends potential"
+  },
+  {
+   "start": 858.8,
+   "duration": 6.16,
+   "text": "Armageddon for a cell."
+  },
+  {
+   "start": 860.88,
+   "duration": 6.88,
+   "text": ">> So, what does she say about the boring"
+  },
+  {
+   "start": 864.96,
+   "duration": 5.28,
+   "text": "randomized trials that actually test to"
+  },
+  {
+   "start": 867.76,
+   "duration": 5.68,
+   "text": "see if oils create Armageddon in our"
+  },
+  {
+   "start": 870.24,
+   "duration": 5.44,
+   "text": "cells? She doesn't mention them. Every"
+  },
+  {
+   "start": 873.44,
+   "duration": 4.64,
+   "text": "nutrition scientist in the world can"
+  },
+  {
+   "start": 875.68,
+   "duration": 4.88,
+   "text": "tell you about those trials. There are"
+  },
+  {
+   "start": 878.08,
+   "duration": 5.68,
+   "text": "dozens of them over decades from around"
+  },
+  {
+   "start": 880.56,
+   "duration": 5.84,
+   "text": "the world, but no mention in the book. I"
+  },
+  {
+   "start": 883.76,
+   "duration": 5.68,
+   "text": "am sorry, but I think that's just bad"
+  },
+  {
+   "start": 886.4,
+   "duration": 5.36,
+   "text": "faith. Speaking of bad faith,"
+  },
+  {
+   "start": 889.44,
+   "duration": 4.96,
+   "text": ">> the story of how vegetable oil became a"
+  },
+  {
+   "start": 891.76,
+   "duration": 5.2,
+   "text": "staple in our diets doesn't begin with"
+  },
+  {
+   "start": 894.4,
+   "duration": 5.2,
+   "text": "hunters in a forest or farmers in a"
+  },
+  {
+   "start": 896.96,
+   "duration": 5.52,
+   "text": "field like that of other substances we"
+  },
+  {
+   "start": 899.6,
+   "duration": 5.84,
+   "text": "consider food. It begins with chemists"
+  },
+  {
+   "start": 902.48,
+   "duration": 5.28,
+   "text": "in a soap factory. You know, 120 years"
+  },
+  {
+   "start": 905.44,
+   "duration": 4.08,
+   "text": "ago, humans did not eat seed oils."
+  },
+  {
+   "start": 907.76,
+   "duration": 4.8,
+   "text": "Surely, I can't be the only one who"
+  },
+  {
+   "start": 909.52,
+   "duration": 6.0,
+   "text": "loves food history. These are just some"
+  },
+  {
+   "start": 912.56,
+   "duration": 5.44,
+   "text": "of the books in my library about food"
+  },
+  {
+   "start": 915.52,
+   "duration": 5.68,
+   "text": "history. And most were reasonably"
+  },
+  {
+   "start": 918.0,
+   "duration": 5.84,
+   "text": "popular. Food, a history, a history of"
+  },
+  {
+   "start": 921.2,
+   "duration": 5.6,
+   "text": "the world in six glasses. Food and"
+  },
+  {
+   "start": 923.84,
+   "duration": 4.96,
+   "text": "history. One of the most interesting is"
+  },
+  {
+   "start": 926.8,
+   "duration": 4.88,
+   "text": "Ken Albala's book, which is a"
+  },
+  {
+   "start": 928.8,
+   "duration": 5.84,
+   "text": "translation of ancient recipes into"
+  },
+  {
+   "start": 931.68,
+   "duration": 5.44,
+   "text": "English. Rehea Tanahill's best seller"
+  },
+  {
+   "start": 934.64,
+   "duration": 4.72,
+   "text": "got rave reviews for being historically"
+  },
+  {
+   "start": 937.12,
+   "duration": 4.32,
+   "text": "accurate. She wrote, \"Oils were"
+  },
+  {
+   "start": 939.36,
+   "duration": 4.0,
+   "text": "everywhere in demand in the ancient"
+  },
+  {
+   "start": 941.44,
+   "duration": 4.96,
+   "text": "world for cooking, lighting, and"
+  },
+  {
+   "start": 943.36,
+   "duration": 5.84,
+   "text": "medicine. The olive was by no means the"
+  },
+  {
+   "start": 946.4,
+   "duration": 5.28,
+   "text": "only provider, of course. In Greece,"
+  },
+  {
+   "start": 949.2,
+   "duration": 5.44,
+   "text": "oils were also extracted from the walnut"
+  },
+  {
+   "start": 951.68,
+   "duration": 5.92,
+   "text": "and the opium poppy. in Mesopotamia and"
+  },
+  {
+   "start": 954.64,
+   "duration": 6.0,
+   "text": "Africa from sesame from almonds in"
+  },
+  {
+   "start": 957.6,
+   "duration": 6.16,
+   "text": "Anatolia, flax and radish seeds in"
+  },
+  {
+   "start": 960.64,
+   "duration": 5.52,
+   "text": "Egypt, flax and choline in northern"
+  },
+  {
+   "start": 963.76,
+   "duration": 5.36,
+   "text": "Europe. In America there were ground"
+  },
+  {
+   "start": 966.16,
+   "duration": 5.04,
+   "text": "nut, maize and sunflower seed oils."
+  },
+  {
+   "start": 969.12,
+   "duration": 3.84,
+   "text": "While in Asia the soybean and the"
+  },
+  {
+   "start": 971.2,
+   "duration": 4.32,
+   "text": "coconut palm were among the early"
+  },
+  {
+   "start": 972.96,
+   "duration": 5.44,
+   "text": "sources. The only thing that's changed"
+  },
+  {
+   "start": 975.52,
+   "duration": 6.0,
+   "text": "is science has figured out new ways,"
+  },
+  {
+   "start": 978.4,
+   "duration": 6.48,
+   "text": "safer ways to extract oils from new"
+  },
+  {
+   "start": 981.52,
+   "duration": 6.08,
+   "text": "kinds of seeds like canola oil. Would it"
+  },
+  {
+   "start": 984.88,
+   "duration": 5.76,
+   "text": "surprise you to learn that scientists"
+  },
+  {
+   "start": 987.6,
+   "duration": 5.6,
+   "text": "who studied oils for years in countries"
+  },
+  {
+   "start": 990.64,
+   "duration": 5.12,
+   "text": "that are much healthier than the US like"
+  },
+  {
+   "start": 993.2,
+   "duration": 5.2,
+   "text": "most European countries in Canada"
+  },
+  {
+   "start": 995.76,
+   "duration": 5.52,
+   "text": "explicitly recommend canola oil in their"
+  },
+  {
+   "start": 998.4,
+   "duration": 6.0,
+   "text": "dietary guidelines. But there are some"
+  },
+  {
+   "start": 1001.28,
+   "duration": 6.16,
+   "text": "studies showing that oxidized oils do"
+  },
+  {
+   "start": 1004.4,
+   "duration": 5.68,
+   "text": "cause bad health like cardiovascular and"
+  },
+  {
+   "start": 1007.44,
+   "duration": 4.96,
+   "text": "liver diseases. And it would be bad"
+  },
+  {
+   "start": 1010.08,
+   "duration": 4.8,
+   "text": "faith of me to not mention those"
+  },
+  {
+   "start": 1012.4,
+   "duration": 4.08,
+   "text": "studies. Those studies are performed on"
+  },
+  {
+   "start": 1014.88,
+   "duration": 3.68,
+   "text": "animals because it's considered"
+  },
+  {
+   "start": 1016.48,
+   "duration": 4.24,
+   "text": "unethical to perform them on humans"
+  },
+  {
+   "start": 1018.56,
+   "duration": 4.48,
+   "text": "since oxidized oils are known to be"
+  },
+  {
+   "start": 1020.72,
+   "duration": 3.92,
+   "text": "harmful. Why do I get the feeling that"
+  },
+  {
+   "start": 1023.04,
+   "duration": 5.12,
+   "text": "humans got all the votes in that"
+  },
+  {
+   "start": 1024.64,
+   "duration": 6.32,
+   "text": "decision and not the animals? But I"
+  },
+  {
+   "start": 1028.16,
+   "duration": 4.96,
+   "text": "forgot to ask Selena about rancid oils"
+  },
+  {
+   "start": 1030.96,
+   "duration": 4.56,
+   "text": "when we were with her. So the thing I"
+  },
+  {
+   "start": 1033.12,
+   "duration": 4.96,
+   "text": "forgot to ask you about was rancidity."
+  },
+  {
+   "start": 1035.52,
+   "duration": 5.2,
+   "text": "These studies that show that rancid oils"
+  },
+  {
+   "start": 1038.08,
+   "duration": 4.64,
+   "text": "are actually not healthy. What is the"
+  },
+  {
+   "start": 1040.72,
+   "duration": 2.8,
+   "text": "difference between oxidation and"
+  },
+  {
+   "start": 1042.72,
+   "duration": 3.44,
+   "text": "rancidity?"
+  },
+  {
+   "start": 1043.52,
+   "duration": 5.28,
+   "text": ">> Oxidation or oxidize refer to a chemical"
+  },
+  {
+   "start": 1046.16,
+   "duration": 6.16,
+   "text": "reaction with oxygen. Rensidity really"
+  },
+  {
+   "start": 1048.8,
+   "duration": 7.76,
+   "text": "is what you would experience at the end"
+  },
+  {
+   "start": 1052.32,
+   "duration": 8.96,
+   "text": "of fat oxidation. It's a off smell and"
+  },
+  {
+   "start": 1056.56,
+   "duration": 8.16,
+   "text": "taste. I was also say a caveat in these,"
+  },
+  {
+   "start": 1061.28,
+   "duration": 7.36,
+   "text": "you know, human trials. A lot of times"
+  },
+  {
+   "start": 1064.72,
+   "duration": 5.6,
+   "text": "the oil quality is not tested"
+  },
+  {
+   "start": 1068.64,
+   "duration": 3.28,
+   "text": ">> and yet those studies still came out"
+  },
+  {
+   "start": 1070.32,
+   "duration": 2.96,
+   "text": "healthy. What does that say? Does that"
+  },
+  {
+   "start": 1071.92,
+   "duration": 2.88,
+   "text": "say that there just isn't that much"
+  },
+  {
+   "start": 1073.28,
+   "duration": 3.28,
+   "text": "rancid oil around or"
+  },
+  {
+   "start": 1074.8,
+   "duration": 5.68,
+   "text": ">> maybe in some of those studies the oil"
+  },
+  {
+   "start": 1076.56,
+   "duration": 7.92,
+   "text": "is not as fresh as other as the oil in"
+  },
+  {
+   "start": 1080.48,
+   "duration": 8.0,
+   "text": "other studies, but very consistently"
+  },
+  {
+   "start": 1084.48,
+   "duration": 8.24,
+   "text": "research shows that polyunsaturated fat"
+  },
+  {
+   "start": 1088.48,
+   "duration": 7.44,
+   "text": "would result in positive health outcomes"
+  },
+  {
+   "start": 1092.72,
+   "duration": 6.72,
+   "text": "in comparison to saturated fats. But"
+  },
+  {
+   "start": 1095.92,
+   "duration": 5.52,
+   "text": "there are these studies on animals"
+  },
+  {
+   "start": 1099.44,
+   "duration": 4.8,
+   "text": "that are not considered ethical to do on"
+  },
+  {
+   "start": 1101.44,
+   "duration": 5.36,
+   "text": "humans where they take known oxidized"
+  },
+  {
+   "start": 1104.24,
+   "duration": 4.56,
+   "text": "oils and they feed them to the animals"
+  },
+  {
+   "start": 1106.8,
+   "duration": 4.24,
+   "text": "and then the animals get liver disease"
+  },
+  {
+   "start": 1108.8,
+   "duration": 2.88,
+   "text": "and cardiovascular disease. Is that not"
+  },
+  {
+   "start": 1111.04,
+   "duration": 2.96,
+   "text": "true?"
+  },
+  {
+   "start": 1111.68,
+   "duration": 5.12,
+   "text": ">> I've seen a couple of those studies. As"
+  },
+  {
+   "start": 1114.0,
+   "duration": 5.6,
+   "text": "far as I know, there's no long-term"
+  },
+  {
+   "start": 1116.8,
+   "duration": 5.44,
+   "text": "human health studies. All of us have"
+  },
+  {
+   "start": 1119.6,
+   "duration": 3.04,
+   "text": "consumed oxidized oils."
+  },
+  {
+   "start": 1122.24,
+   "duration": 3.12,
+   "text": ">> Mhm."
+  },
+  {
+   "start": 1122.64,
+   "duration": 5.76,
+   "text": ">> The oils in the restaurants, right? You"
+  },
+  {
+   "start": 1125.36,
+   "duration": 4.96,
+   "text": "know, it's likely oxidized. If you go to"
+  },
+  {
+   "start": 1128.4,
+   "duration": 4.8,
+   "text": "a restaurant where they're reusing the"
+  },
+  {
+   "start": 1130.32,
+   "duration": 3.84,
+   "text": "oil over and over, that oil is likely"
+  },
+  {
+   "start": 1133.2,
+   "duration": 3.76,
+   "text": "oxidized."
+  },
+  {
+   "start": 1134.16,
+   "duration": 4.56,
+   "text": ">> Are oxidized compounds words I don't"
+  },
+  {
+   "start": 1136.96,
+   "duration": 4.08,
+   "text": "know the meaning of, like aldahhides and"
+  },
+  {
+   "start": 1138.72,
+   "duration": 3.04,
+   "text": "peroxides and things that only chemists"
+  },
+  {
+   "start": 1141.04,
+   "duration": 2.56,
+   "text": "understand."
+  },
+  {
+   "start": 1141.76,
+   "duration": 3.44,
+   "text": ">> Yes. The aldahhides are actually the"
+  },
+  {
+   "start": 1143.6,
+   "duration": 3.68,
+   "text": "compounds that you're smelling when"
+  },
+  {
+   "start": 1145.2,
+   "duration": 4.96,
+   "text": "you're experiencing rancidity."
+  },
+  {
+   "start": 1147.28,
+   "duration": 5.44,
+   "text": ">> And those predispose the oil to lower"
+  },
+  {
+   "start": 1150.16,
+   "duration": 4.56,
+   "text": "shelf life because they're kind of"
+  },
+  {
+   "start": 1152.72,
+   "duration": 2.72,
+   "text": "oxidation products already. And"
+  },
+  {
+   "start": 1154.72,
+   "duration": 3.52,
+   "text": ">> yes,"
+  },
+  {
+   "start": 1155.44,
+   "duration": 5.68,
+   "text": ">> so that heating in a vacuum removes"
+  },
+  {
+   "start": 1158.24,
+   "duration": 5.04,
+   "text": "those things making the oil more stable."
+  },
+  {
+   "start": 1161.12,
+   "duration": 3.44,
+   "text": "Right. So we ought to Isn't that a good"
+  },
+  {
+   "start": 1163.28,
+   "duration": 4.72,
+   "text": "thing, not a bad thing?"
+  },
+  {
+   "start": 1164.56,
+   "duration": 7.52,
+   "text": ">> It's a good thing. In fact, refining"
+  },
+  {
+   "start": 1168.0,
+   "duration": 6.8,
+   "text": "remove oxidized compounds. You reduce"
+  },
+  {
+   "start": 1172.08,
+   "duration": 5.68,
+   "text": "the oxidation of the oils. There's also"
+  },
+  {
+   "start": 1174.8,
+   "duration": 5.52,
+   "text": "part of the refining process that"
+  },
+  {
+   "start": 1177.76,
+   "duration": 3.92,
+   "text": "neutralize the free fatty acids that's"
+  },
+  {
+   "start": 1180.32,
+   "duration": 3.68,
+   "text": "in the oil. Yeah. Yeah."
+  },
+  {
+   "start": 1181.68,
+   "duration": 4.48,
+   "text": ">> Free fatty acids are prooxidants,"
+  },
+  {
+   "start": 1184.0,
+   "duration": 5.84,
+   "text": "meaning they make oxidation happen"
+  },
+  {
+   "start": 1186.16,
+   "duration": 4.8,
+   "text": "faster and refining removes the free"
+  },
+  {
+   "start": 1189.84,
+   "duration": 3.12,
+   "text": "fatty acids."
+  },
+  {
+   "start": 1190.96,
+   "duration": 3.76,
+   "text": ">> I think that's what Kate was seeing when"
+  },
+  {
+   "start": 1192.96,
+   "duration": 4.24,
+   "text": "she wrote this in her book."
+  },
+  {
+   "start": 1194.72,
+   "duration": 5.2,
+   "text": ">> All eight of these oils are far cheaper"
+  },
+  {
+   "start": 1197.2,
+   "duration": 5.28,
+   "text": "to produce than animal fats and don't"
+  },
+  {
+   "start": 1199.92,
+   "duration": 5.36,
+   "text": "require refrigeration to reduce spoilage"
+  },
+  {
+   "start": 1202.48,
+   "duration": 5.04,
+   "text": "the way lard and butter do. I edited"
+  },
+  {
+   "start": 1205.28,
+   "duration": 4.48,
+   "text": "that Zoom session down from a much"
+  },
+  {
+   "start": 1207.52,
+   "duration": 3.92,
+   "text": "longer conversation and I wouldn't want"
+  },
+  {
+   "start": 1209.76,
+   "duration": 4.72,
+   "text": "my edit to give the impression that"
+  },
+  {
+   "start": 1211.44,
+   "duration": 5.2,
+   "text": "Selena is okay with oxidized oils. In"
+  },
+  {
+   "start": 1214.48,
+   "duration": 4.56,
+   "text": "fact, this conversation broke out."
+  },
+  {
+   "start": 1216.64,
+   "duration": 5.44,
+   "text": ">> And it's not just from oil, right? You"
+  },
+  {
+   "start": 1219.04,
+   "duration": 6.24,
+   "text": "know, you have Have you had stale nuts?"
+  },
+  {
+   "start": 1222.08,
+   "duration": 3.76,
+   "text": "Walnuts go rinsed super quick, right?"
+  },
+  {
+   "start": 1225.28,
+   "duration": 1.36,
+   "text": "You know, they"
+  },
+  {
+   "start": 1225.84,
+   "duration": 2.88,
+   "text": ">> You know that?"
+  },
+  {
+   "start": 1226.64,
+   "duration": 5.28,
+   "text": ">> Yeah. They kind of become soft and then"
+  },
+  {
+   "start": 1228.72,
+   "duration": 4.96,
+   "text": "it has this stale smell."
+  },
+  {
+   "start": 1231.92,
+   "duration": 4.4,
+   "text": ">> Yeah. All my nuts are in the freezer."
+  },
+  {
+   "start": 1233.68,
+   "duration": 4.4,
+   "text": "Yeah, Chris, you never had stale nuts."
+  },
+  {
+   "start": 1236.32,
+   "duration": 3.61,
+   "text": ">> Well,"
+  },
+  {
+   "start": 1238.08,
+   "duration": 3.28,
+   "text": ">> maybe he's never had fresh nuts."
+  },
+  {
+   "start": 1239.93,
+   "duration": 3.51,
+   "text": "[laughter]"
+  },
+  {
+   "start": 1241.36,
+   "duration": 2.8,
+   "text": ">> Well, we buy in bulk, so I'm a little"
+  },
+  {
+   "start": 1243.44,
+   "duration": 2.48,
+   "text": "worried now."
+  },
+  {
+   "start": 1244.16,
+   "duration": 3.68,
+   "text": ">> Well, where can you put them? Do you put"
+  },
+  {
+   "start": 1245.92,
+   "duration": 3.76,
+   "text": "them in their freezer like Michelle?"
+  },
+  {
+   "start": 1247.84,
+   "duration": 2.4,
+   "text": ">> No, I don't know as much as Michelle"
+  },
+  {
+   "start": 1249.68,
+   "duration": 2.08,
+   "text": "does about"
+  },
+  {
+   "start": 1250.24,
+   "duration": 2.8,
+   "text": ">> They should be in your freezer. They"
+  },
+  {
+   "start": 1251.76,
+   "duration": 2.72,
+   "text": "will go bad."
+  },
+  {
+   "start": 1253.04,
+   "duration": 4.56,
+   "text": ">> I didn't know that."
+  },
+  {
+   "start": 1254.48,
+   "duration": 4.72,
+   "text": ">> But scientists do say"
+  },
+  {
+   "start": 1257.6,
+   "duration": 2.24,
+   "text": "this."
+  },
+  {
+   "start": 1259.2,
+   "duration": 2.48,
+   "text": ">> Yeah,"
+  },
+  {
+   "start": 1259.84,
+   "duration": 3.68,
+   "text": ">> that's kind of an extraordinary chart."
+  },
+  {
+   "start": 1261.68,
+   "duration": 4.48,
+   "text": ">> Yes. I mean published about 10 years"
+  },
+  {
+   "start": 1263.52,
+   "duration": 6.24,
+   "text": "ago. Absolutely extraordinary because"
+  },
+  {
+   "start": 1266.16,
+   "duration": 5.68,
+   "text": "it's comparing carbohydrate consumption"
+  },
+  {
+   "start": 1269.76,
+   "duration": 4.32,
+   "text": "as you know the nurs's health study"
+  },
+  {
+   "start": 1271.84,
+   "duration": 4.64,
+   "text": "people normally consume it's 75% of it's"
+  },
+  {
+   "start": 1274.08,
+   "duration": 4.24,
+   "text": "refined the mortality from an equal"
+  },
+  {
+   "start": 1276.48,
+   "duration": 4.24,
+   "text": "amount of calories from carbohydrate"
+  },
+  {
+   "start": 1278.32,
+   "duration": 4.48,
+   "text": "compared to the different types of oils."
+  },
+  {
+   "start": 1280.72,
+   "duration": 4.16,
+   "text": "The thing I didn't see coming did you"
+  },
+  {
+   "start": 1282.8,
+   "duration": 5.2,
+   "text": "see this coming that polyunsaturated"
+  },
+  {
+   "start": 1284.88,
+   "duration": 4.64,
+   "text": "oils would have such a huge drop in the"
+  },
+  {
+   "start": 1288.0,
+   "duration": 4.24,
+   "text": "risk of mortality."
+  },
+  {
+   "start": 1289.52,
+   "duration": 3.52,
+   "text": ">> Mhm. What do the anti-sea oil people say"
+  },
+  {
+   "start": 1292.24,
+   "duration": 3.28,
+   "text": "about this?"
+  },
+  {
+   "start": 1293.04,
+   "duration": 5.92,
+   "text": ">> Uh, they bail on watching my episodes"
+  },
+  {
+   "start": 1295.52,
+   "duration": 5.6,
+   "text": "and you go to some other episode."
+  },
+  {
+   "start": 1298.96,
+   "duration": 4.48,
+   "text": ">> It's pretty clear what research has"
+  },
+  {
+   "start": 1301.12,
+   "duration": 4.96,
+   "text": "shown. Some of these studies have been"
+  },
+  {
+   "start": 1303.44,
+   "duration": 4.4,
+   "text": "going on for 20, 30 years. Hundreds of"
+  },
+  {
+   "start": 1306.08,
+   "duration": 4.24,
+   "text": "thousands of people being involved in"
+  },
+  {
+   "start": 1307.84,
+   "duration": 3.6,
+   "text": "the study and it's incredibly"
+  },
+  {
+   "start": 1310.32,
+   "duration": 4.16,
+   "text": "consistent."
+  },
+  {
+   "start": 1311.44,
+   "duration": 4.48,
+   "text": ">> Yeah. Amazing. But here's the thing. The"
+  },
+  {
+   "start": 1314.48,
+   "duration": 4.16,
+   "text": "people who are concerned about seed oils"
+  },
+  {
+   "start": 1315.92,
+   "duration": 4.96,
+   "text": "have a legitimate concern, which is the"
+  },
+  {
+   "start": 1318.64,
+   "duration": 4.56,
+   "text": "processing of the seed oil does strip"
+  },
+  {
+   "start": 1320.88,
+   "duration": 3.92,
+   "text": "out things that you find in olive oil,"
+  },
+  {
+   "start": 1323.2,
+   "duration": 3.36,
+   "text": "the polyphenols and all that kind of"
+  },
+  {
+   "start": 1324.8,
+   "duration": 5.6,
+   "text": "stuff. I'm assuming that the"
+  },
+  {
+   "start": 1326.56,
+   "duration": 6.72,
+   "text": "monossaturated line is mostly olive oil"
+  },
+  {
+   "start": 1330.4,
+   "duration": 4.72,
+   "text": "and it has polyphenols and so on and"
+  },
+  {
+   "start": 1333.28,
+   "duration": 4.56,
+   "text": "those are good for you. And yet the"
+  },
+  {
+   "start": 1335.12,
+   "duration": 5.2,
+   "text": "polyunsaturated oils, which I'm assuming"
+  },
+  {
+   "start": 1337.84,
+   "duration": 4.4,
+   "text": "are like soybean oil and corn oil,"
+  },
+  {
+   "start": 1340.32,
+   "duration": 3.92,
+   "text": "highly refined, stripped of a lot of the"
+  },
+  {
+   "start": 1342.24,
+   "duration": 4.16,
+   "text": "nutrients, they're still in terms of"
+  },
+  {
+   "start": 1344.24,
+   "duration": 4.4,
+   "text": "mortality beating out the olive oil. Is"
+  },
+  {
+   "start": 1346.4,
+   "duration": 5.04,
+   "text": "it just because of lowering the LDL or"
+  },
+  {
+   "start": 1348.64,
+   "duration": 5.92,
+   "text": "do we really know? I don't know if the"
+  },
+  {
+   "start": 1351.44,
+   "duration": 6.0,
+   "text": "mechanism of that is well understood,"
+  },
+  {
+   "start": 1354.56,
+   "duration": 6.08,
+   "text": "but what we know is polyunsaturated"
+  },
+  {
+   "start": 1357.44,
+   "duration": 5.52,
+   "text": "fats, especially when you're using that"
+  },
+  {
+   "start": 1360.64,
+   "duration": 5.44,
+   "text": "instead of saturated fats, correlate"
+  },
+  {
+   "start": 1362.96,
+   "duration": 5.44,
+   "text": "with long-term positive outcome. And"
+  },
+  {
+   "start": 1366.08,
+   "duration": 4.4,
+   "text": "most of the oils, they're somewhere"
+  },
+  {
+   "start": 1368.4,
+   "duration": 5.76,
+   "text": "between those lines, right? They're a"
+  },
+  {
+   "start": 1370.48,
+   "duration": 6.64,
+   "text": "combination of polyunsaturated fats,"
+  },
+  {
+   "start": 1374.16,
+   "duration": 5.92,
+   "text": "monounsaturated fats, saturated fats,"
+  },
+  {
+   "start": 1377.12,
+   "duration": 5.52,
+   "text": "but in different ratios. You scientists"
+  },
+  {
+   "start": 1380.08,
+   "duration": 5.6,
+   "text": "have to complicate everything. This was"
+  },
+  {
+   "start": 1382.64,
+   "duration": 4.96,
+   "text": "created by the PR department or the"
+  },
+  {
+   "start": 1385.68,
+   "duration": 4.24,
+   "text": "publishing department of Harvard, but"
+  },
+  {
+   "start": 1387.6,
+   "duration": 3.92,
+   "text": "you scientists have to go wreck it all"
+  },
+  {
+   "start": 1389.92,
+   "duration": 2.88,
+   "text": "and make it like that."
+  },
+  {
+   "start": 1391.52,
+   "duration": 2.88,
+   "text": ">> Yep."
+  },
+  {
+   "start": 1392.8,
+   "duration": 4.48,
+   "text": ">> I mean, I don't even know if the camera"
+  },
+  {
+   "start": 1394.4,
+   "duration": 5.36,
+   "text": "can capture all that, but like where's"
+  },
+  {
+   "start": 1397.28,
+   "duration": 5.04,
+   "text": "canola oil? Would you call canola oil a"
+  },
+  {
+   "start": 1399.76,
+   "duration": 3.12,
+   "text": "polyunsaturated oil or a monossaturated"
+  },
+  {
+   "start": 1402.32,
+   "duration": 3.28,
+   "text": "oil?"
+  },
+  {
+   "start": 1402.88,
+   "duration": 6.48,
+   "text": ">> Yeah. So, canola oil is an interesting"
+  },
+  {
+   "start": 1405.6,
+   "duration": 5.36,
+   "text": "one. It was bred from rape seed oil in"
+  },
+  {
+   "start": 1409.36,
+   "duration": 4.96,
+   "text": "the 1970s"
+  },
+  {
+   "start": 1410.96,
+   "duration": 4.24,
+   "text": ">> to have a favorable balance of fatty"
+  },
+  {
+   "start": 1414.32,
+   "duration": 1.36,
+   "text": "acid profile."
+  },
+  {
+   "start": 1415.2,
+   "duration": 2.72,
+   "text": ">> Yeah."
+  },
+  {
+   "start": 1415.68,
+   "duration": 4.32,
+   "text": ">> And it shows right it's high in"
+  },
+  {
+   "start": 1417.92,
+   "duration": 3.12,
+   "text": "monounsaturated fats but you also have"
+  },
+  {
+   "start": 1420.0,
+   "duration": 1.36,
+   "text": "some omega-3."
+  },
+  {
+   "start": 1421.04,
+   "duration": 3.04,
+   "text": ">> Yeah."
+  },
+  {
+   "start": 1421.36,
+   "duration": 3.36,
+   "text": ">> Which is known to be anti-inflammatory."
+  },
+  {
+   "start": 1424.08,
+   "duration": 2.72,
+   "text": ">> Yeah."
+  },
+  {
+   "start": 1424.72,
+   "duration": 5.2,
+   "text": ">> And that's how canola oil came about."
+  },
+  {
+   "start": 1426.8,
+   "duration": 5.76,
+   "text": ">> How did it come up with a 2:1 ratio of"
+  },
+  {
+   "start": 1429.92,
+   "duration": 4.32,
+   "text": "omega 6 to omega3? That's kind of"
+  },
+  {
+   "start": 1432.56,
+   "duration": 3.52,
+   "text": "extraordinary among the oils, right?"
+  },
+  {
+   "start": 1434.24,
+   "duration": 4.32,
+   "text": ">> It is. Flax seed is obviously better,"
+  },
+  {
+   "start": 1436.08,
+   "duration": 5.44,
+   "text": "but it has a lower smoke point. Canola"
+  },
+  {
+   "start": 1438.56,
+   "duration": 5.44,
+   "text": "oil smoke point is 400 or something like"
+  },
+  {
+   "start": 1441.52,
+   "duration": 5.36,
+   "text": "that. You're you're smiling"
+  },
+  {
+   "start": 1444.0,
+   "duration": 4.64,
+   "text": ">> because smoke point is not a indicator"
+  },
+  {
+   "start": 1446.88,
+   "duration": 2.88,
+   "text": "of oxidative stability."
+  },
+  {
+   "start": 1448.64,
+   "duration": 2.48,
+   "text": ">> I was going to ask you about that."
+  },
+  {
+   "start": 1449.76,
+   "duration": 3.68,
+   "text": "What's the difference between smoke"
+  },
+  {
+   "start": 1451.12,
+   "duration": 5.76,
+   "text": "point and oxidation?"
+  },
+  {
+   "start": 1453.44,
+   "duration": 5.92,
+   "text": ">> Smoke point is exactly what it sounds."
+  },
+  {
+   "start": 1456.88,
+   "duration": 3.28,
+   "text": "It's the temperature in which the oil"
+  },
+  {
+   "start": 1459.36,
+   "duration": 2.64,
+   "text": "starting to smoke."
+  },
+  {
+   "start": 1460.16,
+   "duration": 3.6,
+   "text": ">> You start to see it smoke on your stove."
+  },
+  {
+   "start": 1462.0,
+   "duration": 4.88,
+   "text": "Yeah, you could do the test at home"
+  },
+  {
+   "start": 1463.76,
+   "duration": 5.2,
+   "text": "yourself. But oxidative stability is"
+  },
+  {
+   "start": 1466.88,
+   "duration": 4.4,
+   "text": "much more complicated. That's why people"
+  },
+  {
+   "start": 1468.96,
+   "duration": 3.92,
+   "text": "don't talk about oxidative stability the"
+  },
+  {
+   "start": 1471.28,
+   "duration": 3.84,
+   "text": "way they talk about small point. Small"
+  },
+  {
+   "start": 1472.88,
+   "duration": 4.88,
+   "text": "point is easy to communicate, give you a"
+  },
+  {
+   "start": 1475.12,
+   "duration": 4.64,
+   "text": "number. Oxidative stability has a lot to"
+  },
+  {
+   "start": 1477.76,
+   "duration": 3.92,
+   "text": "do with the fatty acid profile like you"
+  },
+  {
+   "start": 1479.76,
+   "duration": 3.6,
+   "text": "shown here, right? So, it's different"
+  },
+  {
+   "start": 1481.68,
+   "duration": 3.6,
+   "text": "for different oil."
+  },
+  {
+   "start": 1483.36,
+   "duration": 5.36,
+   "text": ">> The freshness of the oil."
+  },
+  {
+   "start": 1485.28,
+   "duration": 6.32,
+   "text": ">> If the oil is less fresh, it's going to"
+  },
+  {
+   "start": 1488.72,
+   "duration": 5.44,
+   "text": "have a lower smoke point. has to do with"
+  },
+  {
+   "start": 1491.6,
+   "duration": 6.0,
+   "text": "phenolics the antioxidants."
+  },
+  {
+   "start": 1494.16,
+   "duration": 5.92,
+   "text": ">> So if an oil has more antioxidants like"
+  },
+  {
+   "start": 1497.6,
+   "duration": 5.44,
+   "text": "extravirgin olive oil then you will have"
+  },
+  {
+   "start": 1500.08,
+   "duration": 6.24,
+   "text": "higher oil stability because the"
+  },
+  {
+   "start": 1503.04,
+   "duration": 3.92,
+   "text": "antioxidants in itself help to combat"
+  },
+  {
+   "start": 1506.32,
+   "duration": 1.6,
+   "text": ">> I see"
+  },
+  {
+   "start": 1506.96,
+   "duration": 3.36,
+   "text": ">> oxidation."
+  },
+  {
+   "start": 1507.92,
+   "duration": 4.8,
+   "text": ">> So I should say a few things about this"
+  },
+  {
+   "start": 1510.32,
+   "duration": 4.8,
+   "text": "chart. Number one it's from the Harvard"
+  },
+  {
+   "start": 1512.72,
+   "duration": 4.32,
+   "text": "Nurses and Health Professional studies."
+  },
+  {
+   "start": 1515.12,
+   "duration": 3.76,
+   "text": "They had a pretty good handle on the"
+  },
+  {
+   "start": 1517.04,
+   "duration": 4.48,
+   "text": "broad categories of fat they were"
+  },
+  {
+   "start": 1518.88,
+   "duration": 5.68,
+   "text": "consuming, but they had no idea on"
+  },
+  {
+   "start": 1521.52,
+   "duration": 5.68,
+   "text": "rancidity. My guess is if you pay"
+  },
+  {
+   "start": 1524.56,
+   "duration": 4.88,
+   "text": "attention to consuming fresh oils and"
+  },
+  {
+   "start": 1527.2,
+   "duration": 4.96,
+   "text": "storing them carefully, you can get even"
+  },
+  {
+   "start": 1529.44,
+   "duration": 5.2,
+   "text": "better results. Number two, these"
+  },
+  {
+   "start": 1532.16,
+   "duration": 5.84,
+   "text": "dramatic results came from substituting"
+  },
+  {
+   "start": 1534.64,
+   "duration": 6.4,
+   "text": "just 5% of calories from mostly refined"
+  },
+  {
+   "start": 1538.0,
+   "duration": 5.28,
+   "text": "carbohydrates with oils. From the shape"
+  },
+  {
+   "start": 1541.04,
+   "duration": 4.48,
+   "text": "of the lines, it looks like substituting"
+  },
+  {
+   "start": 1543.28,
+   "duration": 5.44,
+   "text": "even more would produce even more"
+  },
+  {
+   "start": 1545.52,
+   "duration": 5.84,
+   "text": "dramatic results. Maybe up to 10%. I"
+  },
+  {
+   "start": 1548.72,
+   "duration": 4.88,
+   "text": "don't know. Number three, the authors"
+  },
+  {
+   "start": 1551.36,
+   "duration": 4.8,
+   "text": "pointed out this was total mortality,"
+  },
+  {
+   "start": 1553.6,
+   "duration": 5.44,
+   "text": "including death from Alzheimer's."
+  },
+  {
+   "start": 1556.16,
+   "duration": 4.72,
+   "text": "Polyunsaturated fats were particularly"
+  },
+  {
+   "start": 1559.04,
+   "duration": 4.96,
+   "text": "effective at reducing the risk of"
+  },
+  {
+   "start": 1560.88,
+   "duration": 6.32,
+   "text": "Alzheimer's. Number four, your mileage"
+  },
+  {
+   "start": 1564.0,
+   "duration": 5.84,
+   "text": "may vary. I just had my DNA sequenced."
+  },
+  {
+   "start": 1567.2,
+   "duration": 5.52,
+   "text": "That's the next episode. And I won the"
+  },
+  {
+   "start": 1569.84,
+   "duration": 5.44,
+   "text": "jackpot for most of the biggest risks."
+  },
+  {
+   "start": 1572.72,
+   "duration": 4.4,
+   "text": "For example, I have five times the risk"
+  },
+  {
+   "start": 1575.28,
+   "duration": 4.16,
+   "text": "of Alzheimer's for men of European"
+  },
+  {
+   "start": 1577.12,
+   "duration": 4.08,
+   "text": "descent. And that doesn't count the time"
+  },
+  {
+   "start": 1579.44,
+   "duration": 4.24,
+   "text": "I got knocked unconscious with a"
+  },
+  {
+   "start": 1581.2,
+   "duration": 4.96,
+   "text": "fractured skull and had to be lifeline"
+  },
+  {
+   "start": 1583.68,
+   "duration": 4.4,
+   "text": "to Stanford in a helicopter. With my"
+  },
+  {
+   "start": 1586.16,
+   "duration": 4.72,
+   "text": "risk factors, it makes sense to focus on"
+  },
+  {
+   "start": 1588.08,
+   "duration": 5.28,
+   "text": "the lower line polyunsaturated fats."
+  },
+  {
+   "start": 1590.88,
+   "duration": 4.88,
+   "text": "Number five, the internet is outraged at"
+  },
+  {
+   "start": 1593.36,
+   "duration": 5.44,
+   "text": "the avocado oil fraud that Selena just"
+  },
+  {
+   "start": 1595.76,
+   "duration": 4.4,
+   "text": "exposed. Do not buy a single avocado oil"
+  },
+  {
+   "start": 1598.8,
+   "duration": 3.36,
+   "text": "product again until you see this video"
+  },
+  {
+   "start": 1600.16,
+   "duration": 2.64,
+   "text": "and the study that just came out from UC"
+  },
+  {
+   "start": 1602.16,
+   "duration": 3.68,
+   "text": "Davis."
+  },
+  {
+   "start": 1602.8,
+   "duration": 4.64,
+   "text": ">> These I always pay the $7.99 for these"
+  },
+  {
+   "start": 1605.84,
+   "duration": 4.32,
+   "text": "because they're healthier. UC Davis did"
+  },
+  {
+   "start": 1607.44,
+   "duration": 5.04,
+   "text": "a study that says 89%"
+  },
+  {
+   "start": 1610.16,
+   "duration": 3.84,
+   "text": "they have other oils mixed in there with"
+  },
+  {
+   "start": 1612.48,
+   "duration": 4.24,
+   "text": "them. Well, jokes's on us."
+  },
+  {
+   "start": 1614.0,
+   "duration": 6.32,
+   "text": ">> I know fraud is fraud. Food companies"
+  },
+  {
+   "start": 1616.72,
+   "duration": 5.36,
+   "text": "lie and it makes me scream, too."
+  },
+  {
+   "start": 1620.32,
+   "duration": 4.64,
+   "text": "Think of all the videos people made"
+  },
+  {
+   "start": 1622.08,
+   "duration": 4.8,
+   "text": "about the miraculous changes they saw"
+  },
+  {
+   "start": 1624.96,
+   "duration": 4.56,
+   "text": "when they abandoned seed oils for"
+  },
+  {
+   "start": 1626.88,
+   "duration": 4.64,
+   "text": "avocado oil, not knowing that they were"
+  },
+  {
+   "start": 1629.52,
+   "duration": 4.4,
+   "text": "actually eating seed oils."
+  },
+  {
+   "start": 1631.52,
+   "duration": 4.88,
+   "text": ">> You stop eating seed oils and you stop"
+  },
+  {
+   "start": 1633.92,
+   "duration": 6.32,
+   "text": "wearing sunglasses and wait a month or"
+  },
+  {
+   "start": 1636.4,
+   "duration": 4.88,
+   "text": "two, I don't care how white you are, you"
+  },
+  {
+   "start": 1640.24,
+   "duration": 4.24,
+   "text": "will tan."
+  },
+  {
+   "start": 1641.28,
+   "duration": 5.68,
+   "text": ">> But ironically, less expensive oils they"
+  },
+  {
+   "start": 1644.48,
+   "duration": 5.6,
+   "text": "used like soybean fall on this lower"
+  },
+  {
+   "start": 1646.96,
+   "duration": 5.52,
+   "text": "line. So contrary to what the internet"
+  },
+  {
+   "start": 1650.08,
+   "duration": 4.32,
+   "text": "believes about seed oils, it's probably"
+  },
+  {
+   "start": 1652.48,
+   "duration": 4.16,
+   "text": "a healthy substitution."
+  },
+  {
+   "start": 1654.4,
+   "duration": 4.24,
+   "text": ">> So olive oil is everyone's favorite oil"
+  },
+  {
+   "start": 1656.64,
+   "duration": 4.48,
+   "text": "and it always gets a pass on all the oil"
+  },
+  {
+   "start": 1658.64,
+   "duration": 4.08,
+   "text": "wars and my granddaughter Penny has some"
+  },
+  {
+   "start": 1661.12,
+   "duration": 3.92,
+   "text": "questions about that."
+  },
+  {
+   "start": 1662.72,
+   "duration": 4.08,
+   "text": ">> So my grandpa buys his olive oil in"
+  },
+  {
+   "start": 1665.04,
+   "duration": 2.96,
+   "text": "opaque glass bottles and cans. Why do"
+  },
+  {
+   "start": 1666.8,
+   "duration": 3.92,
+   "text": "you think he does that?"
+  },
+  {
+   "start": 1668.0,
+   "duration": 5.12,
+   "text": ">> I think it's to make sure he buys oil"
+  },
+  {
+   "start": 1670.72,
+   "duration": 6.08,
+   "text": "that's fresh and not oxidized. Dark"
+  },
+  {
+   "start": 1673.12,
+   "duration": 6.16,
+   "text": "glass is a protective packaging for oil"
+  },
+  {
+   "start": 1676.8,
+   "duration": 5.12,
+   "text": "to prevent the light getting to it,"
+  },
+  {
+   "start": 1679.28,
+   "duration": 4.16,
+   "text": "oxygen getting to it so that the oil can"
+  },
+  {
+   "start": 1681.92,
+   "duration": 3.6,
+   "text": "stay as fresh as it can."
+  },
+  {
+   "start": 1683.44,
+   "duration": 4.0,
+   "text": ">> And then why do the oils make us cough?"
+  },
+  {
+   "start": 1685.52,
+   "duration": 5.04,
+   "text": ">> That's a good question. So there's a"
+  },
+  {
+   "start": 1687.44,
+   "duration": 6.0,
+   "text": "compound, a molecule called ooliothol."
+  },
+  {
+   "start": 1690.56,
+   "duration": 5.76,
+   "text": "It's unique in extravirgin olive oil and"
+  },
+  {
+   "start": 1693.44,
+   "duration": 5.2,
+   "text": "it has a similar property as ibuprofen."
+  },
+  {
+   "start": 1696.32,
+   "duration": 5.44,
+   "text": "It's an anti-inflammatory compound. If"
+  },
+  {
+   "start": 1698.64,
+   "duration": 5.44,
+   "text": "you ever taken ibuprofen and then you"
+  },
+  {
+   "start": 1701.76,
+   "duration": 4.88,
+   "text": "have it stuck in your throat, it has the"
+  },
+  {
+   "start": 1704.08,
+   "duration": 4.64,
+   "text": "feeling in in the back of your throat"
+  },
+  {
+   "start": 1706.64,
+   "duration": 4.08,
+   "text": "kind of what we call a pungency. It"
+  },
+  {
+   "start": 1708.72,
+   "duration": 3.2,
+   "text": "tickles your throat a little and it make"
+  },
+  {
+   "start": 1710.72,
+   "duration": 2.72,
+   "text": "you cough."
+  },
+  {
+   "start": 1711.92,
+   "duration": 3.6,
+   "text": ">> So that's the reason."
+  },
+  {
+   "start": 1713.44,
+   "duration": 3.44,
+   "text": ">> So what's a toucaf oil and why would"
+  },
+  {
+   "start": 1715.52,
+   "duration": 3.52,
+   "text": "anybody buy that?"
+  },
+  {
+   "start": 1716.88,
+   "duration": 4.96,
+   "text": ">> Some professional tasters, they would"
+  },
+  {
+   "start": 1719.04,
+   "duration": 4.96,
+   "text": "judge an oil that was joke around and"
+  },
+  {
+   "start": 1721.84,
+   "duration": 5.12,
+   "text": "then say this oil makes me cough one"
+  },
+  {
+   "start": 1724.0,
+   "duration": 7.12,
+   "text": "time. This oil make me cough two times,"
+  },
+  {
+   "start": 1726.96,
+   "duration": 6.88,
+   "text": "three times. It's a way to say how"
+  },
+  {
+   "start": 1731.12,
+   "duration": 4.56,
+   "text": "robust this oil is because it's like"
+  },
+  {
+   "start": 1733.84,
+   "duration": 4.08,
+   "text": "when you first start drinking coffee and"
+  },
+  {
+   "start": 1735.68,
+   "duration": 3.52,
+   "text": "then you drink coffee with a lot of milk"
+  },
+  {
+   "start": 1737.92,
+   "duration": 3.6,
+   "text": "and sugar"
+  },
+  {
+   "start": 1739.2,
+   "duration": 5.28,
+   "text": ">> and then as you start drinking more and"
+  },
+  {
+   "start": 1741.52,
+   "duration": 5.36,
+   "text": "more it becomes just drink it black"
+  },
+  {
+   "start": 1744.48,
+   "duration": 4.48,
+   "text": "without less milk and sugar. So the more"
+  },
+  {
+   "start": 1746.88,
+   "duration": 4.96,
+   "text": "extravirgin olive oil you have probably"
+  },
+  {
+   "start": 1748.96,
+   "duration": 4.72,
+   "text": "the more robust that you prefer. So"
+  },
+  {
+   "start": 1751.84,
+   "duration": 3.92,
+   "text": "maybe your grandpa have had a lot of"
+  },
+  {
+   "start": 1753.68,
+   "duration": 4.4,
+   "text": "good extravirgin olive oil and then"
+  },
+  {
+   "start": 1755.76,
+   "duration": 5.04,
+   "text": "prefer extravirgin olive oil with a"
+  },
+  {
+   "start": 1758.08,
+   "duration": 5.04,
+   "text": "little bit more oomph to it."
+  },
+  {
+   "start": 1760.8,
+   "duration": 2.88,
+   "text": ">> That one that says rich and robust."
+  },
+  {
+   "start": 1763.12,
+   "duration": 2.8,
+   "text": ">> Mhm."
+  },
+  {
+   "start": 1763.68,
+   "duration": 3.04,
+   "text": ">> That one was a three cough oil for me."
+  },
+  {
+   "start": 1765.92,
+   "duration": 3.04,
+   "text": ">> Oh,"
+  },
+  {
+   "start": 1766.72,
+   "duration": 4.08,
+   "text": ">> so it's California."
+  },
+  {
+   "start": 1768.96,
+   "duration": 3.92,
+   "text": ">> Yeah. So speaking of that, why do you"
+  },
+  {
+   "start": 1770.8,
+   "duration": 3.92,
+   "text": "insist on buying California olive oils"
+  },
+  {
+   "start": 1772.88,
+   "duration": 3.36,
+   "text": "instead of like other states oil?"
+  },
+  {
+   "start": 1774.72,
+   "duration": 4.48,
+   "text": ">> Because he watched your seminar."
+  },
+  {
+   "start": 1776.24,
+   "duration": 5.28,
+   "text": ">> Yeah. I say buy local, buy fresh. You"
+  },
+  {
+   "start": 1779.2,
+   "duration": 4.64,
+   "text": "know, if you're traveling in Italy, you"
+  },
+  {
+   "start": 1781.52,
+   "duration": 4.4,
+   "text": "probably have really fresh olive oil."
+  },
+  {
+   "start": 1783.84,
+   "duration": 4.64,
+   "text": "Olive oil is best wherever you are."
+  },
+  {
+   "start": 1785.92,
+   "duration": 5.36,
+   "text": ">> I We are so lucky to be in California"
+  },
+  {
+   "start": 1788.48,
+   "duration": 4.8,
+   "text": "where 99% of olive oil is produced in"
+  },
+  {
+   "start": 1791.28,
+   "duration": 2.72,
+   "text": "this country. It's the freshest that we"
+  },
+  {
+   "start": 1793.28,
+   "duration": 3.52,
+   "text": "can get."
+  },
+  {
+   "start": 1794.0,
+   "duration": 6.08,
+   "text": ">> But but you also made a point about some"
+  },
+  {
+   "start": 1796.8,
+   "duration": 5.28,
+   "text": "enforcement like there's inspections and"
+  },
+  {
+   "start": 1800.08,
+   "duration": 4.08,
+   "text": "enforcement in California when they say"
+  },
+  {
+   "start": 1802.08,
+   "duration": 3.52,
+   "text": "extra virgin and California olive oil"
+  },
+  {
+   "start": 1804.16,
+   "duration": 3.04,
+   "text": "and all that and there isn't in the"
+  },
+  {
+   "start": 1805.6,
+   "duration": 3.84,
+   "text": "other states. Is that right? California"
+  },
+  {
+   "start": 1807.2,
+   "duration": 4.96,
+   "text": "is the only state that has a mandatory"
+  },
+  {
+   "start": 1809.44,
+   "duration": 6.0,
+   "text": "quality standard. I helped to draft that"
+  },
+  {
+   "start": 1812.16,
+   "duration": 6.0,
+   "text": "standard in 2014. California producers"
+  },
+  {
+   "start": 1815.44,
+   "duration": 4.96,
+   "text": "who make more than 5,000 gallons every"
+  },
+  {
+   "start": 1818.16,
+   "duration": 4.24,
+   "text": "year are subject to the mandatory"
+  },
+  {
+   "start": 1820.4,
+   "duration": 4.56,
+   "text": "testing program. That means there's"
+  },
+  {
+   "start": 1822.4,
+   "duration": 6.56,
+   "text": "quality standards that they need to meet"
+  },
+  {
+   "start": 1824.96,
+   "duration": 5.92,
+   "text": "in order to call their oil extravirgin."
+  },
+  {
+   "start": 1828.96,
+   "duration": 3.28,
+   "text": ">> Yeah. So, you said extravirgin olive oil"
+  },
+  {
+   "start": 1830.88,
+   "duration": 3.76,
+   "text": "doesn't stay extravirgin. What do you"
+  },
+  {
+   "start": 1832.24,
+   "duration": 5.68,
+   "text": "mean by that? So extra version is the"
+  },
+  {
+   "start": 1834.64,
+   "duration": 6.08,
+   "text": "highest grade, but that changes with"
+  },
+  {
+   "start": 1837.92,
+   "duration": 5.12,
+   "text": "time. Oil is never as good as it's not"
+  },
+  {
+   "start": 1840.72,
+   "duration": 5.12,
+   "text": "like wine. It doesn't age well. So it's"
+  },
+  {
+   "start": 1843.04,
+   "duration": 5.6,
+   "text": "not going to stay fresh and after time"
+  },
+  {
+   "start": 1845.84,
+   "duration": 4.88,
+   "text": "or exposed to temperature or light, you"
+  },
+  {
+   "start": 1848.64,
+   "duration": 4.24,
+   "text": "will become oxidized and then you will"
+  },
+  {
+   "start": 1850.72,
+   "duration": 3.12,
+   "text": "no longer meet the extra virgin grade"
+  },
+  {
+   "start": 1852.88,
+   "duration": 2.4,
+   "text": "standards."
+  },
+  {
+   "start": 1853.84,
+   "duration": 3.92,
+   "text": ">> Is there anything you can do to keep it"
+  },
+  {
+   "start": 1855.28,
+   "duration": 5.52,
+   "text": "extra virgin? Yeah, you can keep it away"
+  },
+  {
+   "start": 1857.76,
+   "duration": 4.96,
+   "text": "from light temperature and consume it as"
+  },
+  {
+   "start": 1860.8,
+   "duration": 4.08,
+   "text": "fast as you can. If you live by yourself"
+  },
+  {
+   "start": 1862.72,
+   "duration": 4.48,
+   "text": "and you don't cook a lot, I would not"
+  },
+  {
+   "start": 1864.88,
+   "duration": 4.96,
+   "text": "recommend buying a huge bottle and have"
+  },
+  {
+   "start": 1867.2,
+   "duration": 4.0,
+   "text": "it for a year or two. Also, if you have"
+  },
+  {
+   "start": 1869.84,
+   "duration": 3.36,
+   "text": "good oil, you should use it up. Don't"
+  },
+  {
+   "start": 1871.2,
+   "duration": 4.08,
+   "text": "save it for special occasions again"
+  },
+  {
+   "start": 1873.2,
+   "duration": 2.8,
+   "text": "because the oil is not going to get"
+  },
+  {
+   "start": 1875.28,
+   "duration": 2.56,
+   "text": "better."
+  },
+  {
+   "start": 1876.0,
+   "duration": 3.6,
+   "text": ">> Mhm. And then why does some olive oil"
+  },
+  {
+   "start": 1877.84,
+   "duration": 4.24,
+   "text": "look more green than other?"
+  },
+  {
+   "start": 1879.6,
+   "duration": 4.8,
+   "text": ">> There are different varieties. Some"
+  },
+  {
+   "start": 1882.08,
+   "duration": 4.24,
+   "text": "varieties tend to be greener than others"
+  },
+  {
+   "start": 1884.4,
+   "duration": 5.04,
+   "text": "and it's from a pigment called"
+  },
+  {
+   "start": 1886.32,
+   "duration": 5.12,
+   "text": "chlorophyll and also earlier harvests"
+  },
+  {
+   "start": 1889.44,
+   "duration": 3.6,
+   "text": "extravirgin olive oil would have green"
+  },
+  {
+   "start": 1891.44,
+   "duration": 2.56,
+   "text": "more chlorophyll so they tend to be"
+  },
+  {
+   "start": 1893.04,
+   "duration": 3.04,
+   "text": "greener."
+  },
+  {
+   "start": 1894.0,
+   "duration": 4.16,
+   "text": ">> Mhm. And then what are like all the"
+  },
+  {
+   "start": 1896.08,
+   "duration": 2.64,
+   "text": "flavors with names like aricquina and"
+  },
+  {
+   "start": 1898.16,
+   "duration": 3.2,
+   "text": "stuff like that?"
+  },
+  {
+   "start": 1898.72,
+   "duration": 6.0,
+   "text": ">> There are different varieties akina"
+  },
+  {
+   "start": 1901.36,
+   "duration": 5.84,
+   "text": "coroniki pqual aana these are all"
+  },
+  {
+   "start": 1904.72,
+   "duration": 5.04,
+   "text": "different varieties of olives and then"
+  },
+  {
+   "start": 1907.2,
+   "duration": 4.32,
+   "text": "they have different flavor profile"
+  },
+  {
+   "start": 1909.76,
+   "duration": 2.96,
+   "text": "associated with them. So, what"
+  },
+  {
+   "start": 1911.52,
+   "duration": 1.52,
+   "text": "temperature should we store our olive"
+  },
+  {
+   "start": 1912.72,
+   "duration": 2.56,
+   "text": "oil?"
+  },
+  {
+   "start": 1913.04,
+   "duration": 4.4,
+   "text": ">> If you're going to use it in a month,"
+  },
+  {
+   "start": 1915.28,
+   "duration": 4.96,
+   "text": "just room temperature in the cover. I"
+  },
+  {
+   "start": 1917.44,
+   "duration": 5.2,
+   "text": "wouldn't put it next to your stove. And"
+  },
+  {
+   "start": 1920.24,
+   "duration": 6.72,
+   "text": "if you have an oil, and this is not just"
+  },
+  {
+   "start": 1922.64,
+   "duration": 6.72,
+   "text": "to olive oil, any oil really, what we're"
+  },
+  {
+   "start": 1926.96,
+   "duration": 4.56,
+   "text": "trying to do is to keep them away from"
+  },
+  {
+   "start": 1929.36,
+   "duration": 4.16,
+   "text": "oxidation. So, if it's an oil that"
+  },
+  {
+   "start": 1931.52,
+   "duration": 3.92,
+   "text": "you're planning on keeping for a while,"
+  },
+  {
+   "start": 1933.52,
+   "duration": 4.32,
+   "text": "you can store in the fridge. Keeping in"
+  },
+  {
+   "start": 1935.44,
+   "duration": 4.72,
+   "text": "mind for olive oils, parts of it may"
+  },
+  {
+   "start": 1937.84,
+   "duration": 3.84,
+   "text": "become solidified and then you know it"
+  },
+  {
+   "start": 1940.16,
+   "duration": 3.6,
+   "text": "may be too much trouble to take it in"
+  },
+  {
+   "start": 1941.68,
+   "duration": 4.08,
+   "text": "and out of the fridge all the time. But"
+  },
+  {
+   "start": 1943.76,
+   "duration": 5.6,
+   "text": "if you have two bottles of your favorite"
+  },
+  {
+   "start": 1945.76,
+   "duration": 5.44,
+   "text": "oil, you can have one and then use it as"
+  },
+  {
+   "start": 1949.36,
+   "duration": 3.2,
+   "text": "fast as you can while the other one is"
+  },
+  {
+   "start": 1951.2,
+   "duration": 2.0,
+   "text": "stored in the refrigerator."
+  },
+  {
+   "start": 1952.56,
+   "duration": 2.08,
+   "text": ">> Okay?"
+  },
+  {
+   "start": 1953.2,
+   "duration": 2.4,
+   "text": ">> And it becomes cloudy in the"
+  },
+  {
+   "start": 1954.64,
+   "duration": 3.36,
+   "text": "refrigerator because it's"
+  },
+  {
+   "start": 1955.6,
+   "duration": 3.28,
+   "text": "monossaturated. The polyunsaturated ones"
+  },
+  {
+   "start": 1958.0,
+   "duration": 1.68,
+   "text": "don't do that."
+  },
+  {
+   "start": 1958.88,
+   "duration": 2.87,
+   "text": ">> Right."
+  },
+  {
+   "start": 1959.68,
+   "duration": 2.96,
+   "text": ">> Same as in your arteries, maybe."
+  },
+  {
+   "start": 1961.75,
+   "duration": 1.85,
+   "text": "[laughter]"
+  },
+  {
+   "start": 1962.64,
+   "duration": 3.12,
+   "text": ">> Debatable."
+  },
+  {
+   "start": 1963.6,
+   "duration": 3.2,
+   "text": ">> Debatable. Good job, Penny. Thank you."
+  },
+  {
+   "start": 1965.76,
+   "duration": 2.48,
+   "text": ">> Mhm."
+  },
+  {
+   "start": 1966.8,
+   "duration": 3.2,
+   "text": ">> How are the chips, Tony?"
+  },
+  {
+   "start": 1968.24,
+   "duration": 2.24,
+   "text": ">> Oh, they're delicious. I love these"
+  },
+  {
+   "start": 1970.0,
+   "duration": 2.72,
+   "text": "things."
+  },
+  {
+   "start": 1970.48,
+   "duration": 2.8,
+   "text": ">> Do they taste like avocados?"
+  },
+  {
+   "start": 1972.72,
+   "duration": 2.64,
+   "text": ">> No."
+  },
+  {
+   "start": 1973.28,
+   "duration": 3.12,
+   "text": ">> There's no way you can't tell, right?"
+  },
+  {
+   "start": 1975.36,
+   "duration": 1.84,
+   "text": ">> No, I can't."
+  },
+  {
+   "start": 1976.4,
+   "duration": 1.92,
+   "text": ">> Wow."
+  },
+  {
+   "start": 1977.2,
+   "duration": 2.64,
+   "text": ">> They taste great."
+  },
+  {
+   "start": 1978.32,
+   "duration": 3.84,
+   "text": ">> They do taste great. And I think that's"
+  },
+  {
+   "start": 1979.84,
+   "duration": 4.56,
+   "text": "it, right? We should You We're eating it"
+  },
+  {
+   "start": 1982.16,
+   "duration": 4.72,
+   "text": "for pleasure. We shouldn't fool oursel"
+  },
+  {
+   "start": 1984.4,
+   "duration": 4.8,
+   "text": "to think that it's good for our health."
+  },
+  {
+   "start": 1986.88,
+   "duration": 6.08,
+   "text": "In some ways, I think for a consumer,"
+  },
+  {
+   "start": 1989.2,
+   "duration": 8.16,
+   "text": "you will probably eat more because you"
+  },
+  {
+   "start": 1992.96,
+   "duration": 5.44,
+   "text": "think it's not as harmful to me,"
+  },
+  {
+   "start": 1997.36,
+   "duration": 4.32,
+   "text": ">> right?"
+  },
+  {
+   "start": 1998.4,
+   "duration": 4.48,
+   "text": ">> Comparing to soybean oil."
+  },
+  {
+   "start": 2001.68,
+   "duration": 3.68,
+   "text": ">> That's deceptive."
+  },
+  {
+   "start": 2002.88,
+   "duration": 4.48,
+   "text": ">> Yeah. And it costs more."
+  },
+  {
+   "start": 2005.36,
+   "duration": 3.92,
+   "text": ">> We try to avoid coconut oil"
+  },
+  {
+   "start": 2007.36,
+   "duration": 2.24,
+   "text": ">> cuz it's full of saturated fats."
+  },
+  {
+   "start": 2009.28,
+   "duration": 2.88,
+   "text": ">> Yeah."
+  },
+  {
+   "start": 2009.6,
+   "duration": 5.52,
+   "text": ">> Well, I'm glad the whole coconut oil"
+  },
+  {
+   "start": 2012.16,
+   "duration": 4.96,
+   "text": "craze has kind of died down."
+  },
+  {
+   "start": 2015.12,
+   "duration": 3.92,
+   "text": ">> Yeah. Some people think that's what will"
+  },
+  {
+   "start": 2017.12,
+   "duration": 2.48,
+   "text": "happen to avocado oil. I don't think it"
+  },
+  {
+   "start": 2019.04,
+   "duration": 2.08,
+   "text": "will."
+  },
+  {
+   "start": 2019.6,
+   "duration": 3.68,
+   "text": ">> I do have a question for you. This one"
+  },
+  {
+   "start": 2021.12,
+   "duration": 3.84,
+   "text": "says Greek extravirgin olive oil and the"
+  },
+  {
+   "start": 2023.28,
+   "duration": 2.72,
+   "text": "other two say just extra virgin. What's"
+  },
+  {
+   "start": 2024.96,
+   "duration": 3.28,
+   "text": "the difference?"
+  },
+  {
+   "start": 2026.0,
+   "duration": 3.92,
+   "text": ">> Oh, just cuz it's from Greek."
+  },
+  {
+   "start": 2028.24,
+   "duration": 2.56,
+   "text": ">> Is it going to taste any different? Like"
+  },
+  {
+   "start": 2029.92,
+   "duration": 1.6,
+   "text": ">> we should see."
+  },
+  {
+   "start": 2030.8,
+   "duration": 3.28,
+   "text": ">> Yeah."
+  },
+  {
+   "start": 2031.52,
+   "duration": 4.0,
+   "text": ">> Although this one, wait, Chrissy, you"
+  },
+  {
+   "start": 2034.08,
+   "duration": 1.92,
+   "text": "just ordered this?"
+  },
+  {
+   "start": 2035.52,
+   "duration": 3.84,
+   "text": ">> Yeah."
+  },
+  {
+   "start": 2036.0,
+   "duration": 4.4,
+   "text": ">> This oil was harvested 2 years ago."
+  },
+  {
+   "start": 2039.36,
+   "duration": 3.2,
+   "text": ">> Oh, really?"
+  },
+  {
+   "start": 2040.4,
+   "duration": 5.2,
+   "text": ">> So, one of the things to look for is the"
+  },
+  {
+   "start": 2042.56,
+   "duration": 5.6,
+   "text": "harvest date, right? So this oil, what"
+  },
+  {
+   "start": 2045.6,
+   "duration": 5.28,
+   "text": "we want to get is harvest date by"
+  },
+  {
+   "start": 2048.16,
+   "duration": 4.88,
+   "text": "November 2025"
+  },
+  {
+   "start": 2050.88,
+   "duration": 3.6,
+   "text": ">> because that's the most recent harvest."
+  },
+  {
+   "start": 2053.04,
+   "duration": 4.48,
+   "text": "This"
+  },
+  {
+   "start": 2054.48,
+   "duration": 4.8,
+   "text": ">> was harvest a year before that."
+  },
+  {
+   "start": 2057.52,
+   "duration": 3.36,
+   "text": ">> So that should tell you a little bit"
+  },
+  {
+   "start": 2059.28,
+   "duration": 3.84,
+   "text": "about the freshness of the oil."
+  },
+  {
+   "start": 2060.88,
+   "duration": 3.92,
+   "text": ">> Then that one is also handpicked and"
+  },
+  {
+   "start": 2063.12,
+   "duration": 2.64,
+   "text": "cold extracted. Does that also make a"
+  },
+  {
+   "start": 2064.8,
+   "duration": 3.84,
+   "text": "difference?"
+  },
+  {
+   "start": 2065.76,
+   "duration": 6.16,
+   "text": ">> No, you just say it to be fancy."
+  },
+  {
+   "start": 2068.64,
+   "duration": 5.76,
+   "text": "No, cuz they're all coal extracted."
+  },
+  {
+   "start": 2071.92,
+   "duration": 4.8,
+   "text": "And this one doesn't have the harvest"
+  },
+  {
+   "start": 2074.4,
+   "duration": 4.08,
+   "text": "date. You can go back the best before"
+  },
+  {
+   "start": 2076.72,
+   "duration": 3.6,
+   "text": "date, but the best before date, it"
+  },
+  {
+   "start": 2078.48,
+   "duration": 6.0,
+   "text": "doesn't really tell you much cuz usually"
+  },
+  {
+   "start": 2080.32,
+   "duration": 6.32,
+   "text": "it's 2 years from bottling date, which"
+  },
+  {
+   "start": 2084.48,
+   "duration": 4.24,
+   "text": "could be years"
+  },
+  {
+   "start": 2086.64,
+   "duration": 4.24,
+   "text": ">> from harvest date depending on the"
+  },
+  {
+   "start": 2088.72,
+   "duration": 4.96,
+   "text": "producer. You know, before this whole"
+  },
+  {
+   "start": 2090.88,
+   "duration": 5.6,
+   "text": "seed oil thing, it's just edible oil or"
+  },
+  {
+   "start": 2093.68,
+   "duration": 4.72,
+   "text": "vegetable oil. There was never a turn"
+  },
+  {
+   "start": 2096.48,
+   "duration": 3.36,
+   "text": "seed oil. All right, I got a tough"
+  },
+  {
+   "start": 2098.4,
+   "duration": 1.84,
+   "text": "question for you that I have to ask."
+  },
+  {
+   "start": 2099.84,
+   "duration": 2.4,
+   "text": "Okay."
+  },
+  {
+   "start": 2100.24,
+   "duration": 4.4,
+   "text": ">> Are you funded by the olive oil interest"
+  },
+  {
+   "start": 2102.24,
+   "duration": 5.6,
+   "text": "and that's why you promote it?"
+  },
+  {
+   "start": 2104.64,
+   "duration": 7.6,
+   "text": ">> They don't fund me personally. They do"
+  },
+  {
+   "start": 2107.84,
+   "duration": 6.72,
+   "text": "support research for my research group."
+  },
+  {
+   "start": 2112.24,
+   "duration": 4.16,
+   "text": "We do receive funding from Olive Oil"
+  },
+  {
+   "start": 2114.56,
+   "duration": 5.12,
+   "text": "Commission of California, which is a"
+  },
+  {
+   "start": 2116.4,
+   "duration": 6.0,
+   "text": "government entity of California. as we"
+  },
+  {
+   "start": 2119.68,
+   "duration": 5.44,
+   "text": "help to develop quality standards, the"
+  },
+  {
+   "start": 2122.4,
+   "duration": 5.6,
+   "text": "monitoring program and research that's"
+  },
+  {
+   "start": 2125.12,
+   "duration": 5.36,
+   "text": "going on to ensure that we have the best"
+  },
+  {
+   "start": 2128.0,
+   "duration": 5.68,
+   "text": "quality of olive oil in California."
+  },
+  {
+   "start": 2130.48,
+   "duration": 5.44,
+   "text": ">> So, what does the money go for? Do you"
+  },
+  {
+   "start": 2133.68,
+   "duration": 4.08,
+   "text": "help them determine how to breed the"
+  },
+  {
+   "start": 2135.92,
+   "duration": 3.6,
+   "text": "olives? Anything about olive trees,"
+  },
+  {
+   "start": 2137.76,
+   "duration": 2.32,
+   "text": "harvesting, any of that stuff?"
+  },
+  {
+   "start": 2139.52,
+   "duration": 2.16,
+   "text": ">> All of that."
+  },
+  {
+   "start": 2140.08,
+   "duration": 3.6,
+   "text": ">> Because you're an agricultural school,"
+  },
+  {
+   "start": 2141.68,
+   "duration": 3.76,
+   "text": ">> right? And the money goes to graduate"
+  },
+  {
+   "start": 2143.68,
+   "duration": 5.76,
+   "text": "student tuations"
+  },
+  {
+   "start": 2145.44,
+   "duration": 8.32,
+   "text": ">> and their stipen and covers from the"
+  },
+  {
+   "start": 2149.44,
+   "duration": 7.2,
+   "text": "orchard to processing to chemical"
+  },
+  {
+   "start": 2153.76,
+   "duration": 3.92,
+   "text": "standards and packaging."
+  },
+  {
+   "start": 2156.64,
+   "duration": 4.56,
+   "text": ">> I see all that."
+  },
+  {
+   "start": 2157.68,
+   "duration": 5.52,
+   "text": ">> So talk about the harvest time because I"
+  },
+  {
+   "start": 2161.2,
+   "duration": 3.6,
+   "text": "think you said in one of your seminars"
+  },
+  {
+   "start": 2163.2,
+   "duration": 2.56,
+   "text": "it's a lot easier to harvest when"
+  },
+  {
+   "start": 2164.8,
+   "duration": 2.16,
+   "text": "they're black. Yeah."
+  },
+  {
+   "start": 2165.76,
+   "duration": 4.0,
+   "text": ">> And they fall on the ground."
+  },
+  {
+   "start": 2166.96,
+   "duration": 5.36,
+   "text": ">> Yeah. When the fruits are less mature,"
+  },
+  {
+   "start": 2169.76,
+   "duration": 4.16,
+   "text": "they tend to want to stick to the trees"
+  },
+  {
+   "start": 2172.32,
+   "duration": 5.04,
+   "text": "a little bit more. So, it's harder to"
+  },
+  {
+   "start": 2173.92,
+   "duration": 6.24,
+   "text": "get them off the trees. But that's when"
+  },
+  {
+   "start": 2177.36,
+   "duration": 6.96,
+   "text": "the antioxidants are higher. There's"
+  },
+  {
+   "start": 2180.16,
+   "duration": 6.72,
+   "text": "more phenolics, right? And to maximize"
+  },
+  {
+   "start": 2184.32,
+   "duration": 5.2,
+   "text": "the health benefits, we want to go with"
+  },
+  {
+   "start": 2186.88,
+   "duration": 5.04,
+   "text": "an early harvest olives."
+  },
+  {
+   "start": 2189.52,
+   "duration": 5.44,
+   "text": ">> But that's also when the oil content is"
+  },
+  {
+   "start": 2191.92,
+   "duration": 4.96,
+   "text": "a little lower. So, the yield is lower."
+  },
+  {
+   "start": 2194.96,
+   "duration": 4.32,
+   "text": "So for producers they're not able to"
+  },
+  {
+   "start": 2196.88,
+   "duration": 4.16,
+   "text": "make as much money versus when you"
+  },
+  {
+   "start": 2199.28,
+   "duration": 4.0,
+   "text": "harvest really late the fruits come off"
+  },
+  {
+   "start": 2201.04,
+   "duration": 4.64,
+   "text": "the tree easily the oil content is"
+  },
+  {
+   "start": 2203.28,
+   "duration": 4.32,
+   "text": "higher but the finelix and the"
+  },
+  {
+   "start": 2205.68,
+   "duration": 3.68,
+   "text": "antioxidant contents are lower."
+  },
+  {
+   "start": 2207.6,
+   "duration": 4.08,
+   "text": ">> So this is why you participated in"
+  },
+  {
+   "start": 2209.36,
+   "duration": 2.88,
+   "text": "enforcement and inspection standards and"
+  },
+  {
+   "start": 2211.68,
+   "duration": 2.48,
+   "text": "everything."
+  },
+  {
+   "start": 2212.24,
+   "duration": 3.76,
+   "text": ">> California tend to harvest a little"
+  },
+  {
+   "start": 2214.16,
+   "duration": 3.52,
+   "text": "earlier few months earlier than some"
+  },
+  {
+   "start": 2216.0,
+   "duration": 3.68,
+   "text": "other traditional producing countries."
+  },
+  {
+   "start": 2217.68,
+   "duration": 4.08,
+   "text": "This one though says it's a Greek oil"
+  },
+  {
+   "start": 2219.68,
+   "duration": 5.28,
+   "text": "but it does say early harvest. So, this"
+  },
+  {
+   "start": 2221.76,
+   "duration": 5.36,
+   "text": "one is from Morocco"
+  },
+  {
+   "start": 2224.96,
+   "duration": 6.4,
+   "text": ">> and right on the label it says low in"
+  },
+  {
+   "start": 2227.12,
+   "duration": 6.72,
+   "text": "acidity 0.1 to 0.2. Do I get points for"
+  },
+  {
+   "start": 2231.36,
+   "duration": 3.2,
+   "text": "buying a lower acidity oil or does it"
+  },
+  {
+   "start": 2233.84,
+   "duration": 3.52,
+   "text": "matter?"
+  },
+  {
+   "start": 2234.56,
+   "duration": 5.04,
+   "text": ">> So, lower acidity, it's not like sour"
+  },
+  {
+   "start": 2237.36,
+   "duration": 5.44,
+   "text": "tasting. So, first of all, that's"
+  },
+  {
+   "start": 2239.6,
+   "duration": 6.0,
+   "text": "different. OE means is that they"
+  },
+  {
+   "start": 2242.8,
+   "duration": 4.8,
+   "text": "harvested from fruit that has not"
+  },
+  {
+   "start": 2245.6,
+   "duration": 5.68,
+   "text": "started breaking down yet. So free"
+  },
+  {
+   "start": 2247.6,
+   "duration": 5.84,
+   "text": "acidity is correlated to the health of"
+  },
+  {
+   "start": 2251.28,
+   "duration": 5.68,
+   "text": "olives. This number doesn't change"
+  },
+  {
+   "start": 2253.44,
+   "duration": 5.52,
+   "text": "during storage. So the international"
+  },
+  {
+   "start": 2256.96,
+   "duration": 5.36,
+   "text": "olive oil standard for extravirgin olive"
+  },
+  {
+   "start": 2258.96,
+   "duration": 6.32,
+   "text": "oil, the free fatty acidity cannot be"
+  },
+  {
+   "start": 2262.32,
+   "duration": 7.36,
+   "text": "higher than 0.8%."
+  },
+  {
+   "start": 2265.28,
+   "duration": 5.92,
+   "text": "In California, the standard is at 0.5%."
+  },
+  {
+   "start": 2269.68,
+   "duration": 5.36,
+   "text": ">> So they have some other things here."
+  },
+  {
+   "start": 2271.2,
+   "duration": 5.36,
+   "text": "Peroxide valve less than 10. So proxide"
+  },
+  {
+   "start": 2275.04,
+   "duration": 3.6,
+   "text": "value increases."
+  },
+  {
+   "start": 2276.56,
+   "duration": 4.96,
+   "text": ">> It says val V A L V."
+  },
+  {
+   "start": 2278.64,
+   "duration": 6.8,
+   "text": ">> I think they meant value. It's peroxide"
+  },
+  {
+   "start": 2281.52,
+   "duration": 6.48,
+   "text": "value or peroxide is a primary oxidation"
+  },
+  {
+   "start": 2285.44,
+   "duration": 5.04,
+   "text": "product. When the oil start to oxidize,"
+  },
+  {
+   "start": 2288.0,
+   "duration": 7.12,
+   "text": "you will see an increase in peroxides."
+  },
+  {
+   "start": 2290.48,
+   "duration": 6.4,
+   "text": "That number changes with time. So when"
+  },
+  {
+   "start": 2295.12,
+   "duration": 4.48,
+   "text": "you're putting it here suggesting that"
+  },
+  {
+   "start": 2296.88,
+   "duration": 3.84,
+   "text": "that number doesn't change, that's"
+  },
+  {
+   "start": 2299.6,
+   "duration": 3.6,
+   "text": "problematic."
+  },
+  {
+   "start": 2300.72,
+   "duration": 5.44,
+   "text": ">> I have a question. I was wondering about"
+  },
+  {
+   "start": 2303.2,
+   "duration": 4.8,
+   "text": "containers because you see olive oil in"
+  },
+  {
+   "start": 2306.16,
+   "duration": 6.72,
+   "text": "all kinds of containers. Everything from"
+  },
+  {
+   "start": 2308.0,
+   "duration": 7.12,
+   "text": "metal to bottles to probably plastic."
+  },
+  {
+   "start": 2312.88,
+   "duration": 6.32,
+   "text": "What kind of container do you think is"
+  },
+  {
+   "start": 2315.12,
+   "duration": 6.64,
+   "text": "the best? I really like oil that's in a"
+  },
+  {
+   "start": 2319.2,
+   "duration": 3.12,
+   "text": "bagging box. Have you seen those?"
+  },
+  {
+   "start": 2321.76,
+   "duration": 4.0,
+   "text": ">> No."
+  },
+  {
+   "start": 2322.32,
+   "duration": 6.64,
+   "text": ">> But you know box wine. So they're in a"
+  },
+  {
+   "start": 2325.76,
+   "duration": 6.08,
+   "text": "carbal box. I like that for olive oil"
+  },
+  {
+   "start": 2328.96,
+   "duration": 5.68,
+   "text": "because one of the issue is that once"
+  },
+  {
+   "start": 2331.84,
+   "duration": 6.16,
+   "text": "the cap is open, oxygen could get into"
+  },
+  {
+   "start": 2334.64,
+   "duration": 5.6,
+   "text": "it. But when you have this system, it's"
+  },
+  {
+   "start": 2338.0,
+   "duration": 4.24,
+   "text": "bagging box basically you push a button"
+  },
+  {
+   "start": 2340.24,
+   "duration": 4.16,
+   "text": "for the oil to come out each time. So"
+  },
+  {
+   "start": 2342.24,
+   "duration": 4.56,
+   "text": "there's no way for the oxygen to get"
+  },
+  {
+   "start": 2344.4,
+   "duration": 4.48,
+   "text": "into it and then it's in a cardboard box"
+  },
+  {
+   "start": 2346.8,
+   "duration": 5.12,
+   "text": "that protects it from light. We don't"
+  },
+  {
+   "start": 2348.88,
+   "duration": 4.72,
+   "text": "see that a lot in retails. So for"
+  },
+  {
+   "start": 2351.92,
+   "duration": 4.0,
+   "text": "consumers, it's harder to get, although"
+  },
+  {
+   "start": 2353.6,
+   "duration": 4.96,
+   "text": "you could find them online and they're"
+  },
+  {
+   "start": 2355.92,
+   "duration": 4.48,
+   "text": "very common in food service. So in"
+  },
+  {
+   "start": 2358.56,
+   "duration": 5.44,
+   "text": "restaurants, that's a really good"
+  },
+  {
+   "start": 2360.4,
+   "duration": 5.44,
+   "text": "packaging. I also like these tank cans"
+  },
+  {
+   "start": 2364.0,
+   "duration": 4.32,
+   "text": "that's also protective and then they're"
+  },
+  {
+   "start": 2365.84,
+   "duration": 4.0,
+   "text": "lighter to carry and you don't have to"
+  },
+  {
+   "start": 2368.32,
+   "duration": 4.16,
+   "text": "worry about breaking."
+  },
+  {
+   "start": 2369.84,
+   "duration": 4.48,
+   "text": ">> So another question, RFK Jr. went to"
+  },
+  {
+   "start": 2372.48,
+   "duration": 2.24,
+   "text": "shake and bake. Shake and what is it"
+  },
+  {
+   "start": 2374.32,
+   "duration": 2.48,
+   "text": "called?"
+  },
+  {
+   "start": 2374.72,
+   "duration": 3.76,
+   "text": ">> Shake and bake. Shake and shake."
+  },
+  {
+   "start": 2376.8,
+   "duration": 2.32,
+   "text": ">> Shake and shake and shake."
+  },
+  {
+   "start": 2378.48,
+   "duration": 1.92,
+   "text": ">> Steak and shake."
+  },
+  {
+   "start": 2379.12,
+   "duration": 2.72,
+   "text": ">> Shake and bake is good. You can tell"
+  },
+  {
+   "start": 2380.4,
+   "duration": 2.72,
+   "text": "where I don't shop."
+  },
+  {
+   "start": 2381.84,
+   "duration": 3.44,
+   "text": ">> Where you don't go. Yeah."
+  },
+  {
+   "start": 2383.12,
+   "duration": 4.56,
+   "text": ">> He went to Steak and Shake and he ate"
+  },
+  {
+   "start": 2385.28,
+   "duration": 4.88,
+   "text": "fries cooked in tallow."
+  },
+  {
+   "start": 2387.68,
+   "duration": 4.16,
+   "text": ">> Was it really tallow? 100% tallow."
+  },
+  {
+   "start": 2390.16,
+   "duration": 4.8,
+   "text": ">> It's possible though. Tallow is pretty"
+  },
+  {
+   "start": 2391.84,
+   "duration": 6.56,
+   "text": "expensive. It's much more expensive than"
+  },
+  {
+   "start": 2394.96,
+   "duration": 6.56,
+   "text": "vegetable oil. So, one of worries that I"
+  },
+  {
+   "start": 2398.4,
+   "duration": 5.84,
+   "text": "would have is how often is that oil swap"
+  },
+  {
+   "start": 2401.52,
+   "duration": 6.0,
+   "text": "gets changed because one of the concerns"
+  },
+  {
+   "start": 2404.24,
+   "duration": 5.36,
+   "text": "about oxidation is the repeated use of"
+  },
+  {
+   "start": 2407.52,
+   "duration": 4.88,
+   "text": "the oil. And that applies to tallow too."
+  },
+  {
+   "start": 2409.6,
+   "duration": 6.24,
+   "text": ">> That applies to all oils. Tallow is has"
+  },
+  {
+   "start": 2412.4,
+   "duration": 5.92,
+   "text": "lower polyunsaturated fats. So oxidative"
+  },
+  {
+   "start": 2415.84,
+   "duration": 5.76,
+   "text": "stability wise, it's more stable because"
+  },
+  {
+   "start": 2418.32,
+   "duration": 5.6,
+   "text": "saturated fats is more stable. But still"
+  },
+  {
+   "start": 2421.6,
+   "duration": 4.72,
+   "text": ">> Yeah. But you said in a Stanford talk"
+  },
+  {
+   "start": 2423.92,
+   "duration": 5.44,
+   "text": "that those fries that they were eating"
+  },
+  {
+   "start": 2426.32,
+   "duration": 4.56,
+   "text": "that they sell were actually precooked."
+  },
+  {
+   "start": 2429.36,
+   "duration": 2.96,
+   "text": ">> Correct. In vegetable oil"
+  },
+  {
+   "start": 2430.88,
+   "duration": 2.16,
+   "text": ">> and then heated up in"
+  },
+  {
+   "start": 2432.32,
+   "duration": 3.52,
+   "text": ">> in tallow."
+  },
+  {
+   "start": 2433.04,
+   "duration": 4.8,
+   "text": ">> In tallow. So, what percentage do you"
+  },
+  {
+   "start": 2435.84,
+   "duration": 3.04,
+   "text": "think is We don't know. I guess"
+  },
+  {
+   "start": 2437.84,
+   "duration": 3.2,
+   "text": ">> I have to test it."
+  },
+  {
+   "start": 2438.88,
+   "duration": 2.72,
+   "text": ">> Oh, you'll test them if I send you some"
+  },
+  {
+   "start": 2441.04,
+   "duration": 2.88,
+   "text": "fries."
+  },
+  {
+   "start": 2441.6,
+   "duration": 4.4,
+   "text": ">> Yeah, we can extract the oil out of"
+  },
+  {
+   "start": 2443.92,
+   "duration": 3.44,
+   "text": "them. Do fatty acids."
+  },
+  {
+   "start": 2446.0,
+   "duration": 2.32,
+   "text": ">> Make a note, Michelle. Let's buy some"
+  },
+  {
+   "start": 2447.36,
+   "duration": 1.52,
+   "text": "steak and shake."
+  },
+  {
+   "start": 2448.32,
+   "duration": 2.08,
+   "text": ">> All right."
+  },
+  {
+   "start": 2448.88,
+   "duration": 2.64,
+   "text": ">> What do you pour on your salad and what"
+  },
+  {
+   "start": 2450.4,
+   "duration": 2.32,
+   "text": "do you eat?"
+  },
+  {
+   "start": 2451.52,
+   "duration": 2.8,
+   "text": ">> Extra virgin olive oil."
+  },
+  {
+   "start": 2452.72,
+   "duration": 3.12,
+   "text": ">> Extra virgin. Why do you do that?"
+  },
+  {
+   "start": 2454.32,
+   "duration": 2.56,
+   "text": ">> First of all, it tastes delicious."
+  },
+  {
+   "start": 2455.84,
+   "duration": 3.68,
+   "text": ">> Tastes good. Yeah."
+  },
+  {
+   "start": 2456.88,
+   "duration": 5.28,
+   "text": ">> We're in California. We have access to"
+  },
+  {
+   "start": 2459.52,
+   "duration": 5.52,
+   "text": "local and fresh oil. And if I'm going to"
+  },
+  {
+   "start": 2462.16,
+   "duration": 5.92,
+   "text": "bake with it, I would go with canola"
+  },
+  {
+   "start": 2465.04,
+   "duration": 5.36,
+   "text": "oil, refined avocado oil because they're"
+  },
+  {
+   "start": 2468.08,
+   "duration": 4.64,
+   "text": "neutral and mild in flavor."
+  },
+  {
+   "start": 2470.4,
+   "duration": 3.36,
+   "text": ">> So, let's do the testing. We'll put"
+  },
+  {
+   "start": 2472.72,
+   "duration": 3.36,
+   "text": "Michelle here."
+  },
+  {
+   "start": 2473.76,
+   "duration": 5.52,
+   "text": ">> There was research down here and it"
+  },
+  {
+   "start": 2476.08,
+   "duration": 6.16,
+   "text": "found majority of consumers like rinsed"
+  },
+  {
+   "start": 2479.28,
+   "duration": 6.4,
+   "text": "oil cuz it tastes familiar to them"
+  },
+  {
+   "start": 2482.24,
+   "duration": 5.28,
+   "text": ">> because we all grew up with really bad"
+  },
+  {
+   "start": 2485.68,
+   "duration": 3.84,
+   "text": "including myself when I first started"
+  },
+  {
+   "start": 2487.52,
+   "duration": 4.88,
+   "text": "doing research on this. And then I was"
+  },
+  {
+   "start": 2489.52,
+   "duration": 5.52,
+   "text": "shocked by what a good oil actually"
+  },
+  {
+   "start": 2492.4,
+   "duration": 4.0,
+   "text": "tastes like cuz that was not what I was"
+  },
+  {
+   "start": 2495.04,
+   "duration": 3.28,
+   "text": "familiar with."
+  },
+  {
+   "start": 2496.4,
+   "duration": 4.32,
+   "text": ">> All right, those are the oils we're"
+  },
+  {
+   "start": 2498.32,
+   "duration": 2.88,
+   "text": "tasting from you."
+  },
+  {
+   "start": 2500.72,
+   "duration": 1.76,
+   "text": ">> Ready?"
+  },
+  {
+   "start": 2501.2,
+   "duration": 1.68,
+   "text": ">> Mhm. Should I open my eyes?"
+  },
+  {
+   "start": 2502.48,
+   "duration": 0.8,
+   "text": ">> Yeah."
+  },
+  {
+   "start": 2502.88,
+   "duration": 2.32,
+   "text": ">> Okay."
+  },
+  {
+   "start": 2503.28,
+   "duration": 4.4,
+   "text": ">> So, remember"
+  },
+  {
+   "start": 2505.2,
+   "duration": 4.48,
+   "text": "color is not an indicator of oil"
+  },
+  {
+   "start": 2507.68,
+   "duration": 4.32,
+   "text": "quality. That's why professionals they"
+  },
+  {
+   "start": 2509.68,
+   "duration": 4.32,
+   "text": "put the oil in these blue glass cups so"
+  },
+  {
+   "start": 2512.0,
+   "duration": 3.68,
+   "text": "you cannot see the color."
+  },
+  {
+   "start": 2514.0,
+   "duration": 4.64,
+   "text": ">> Some positive attributes. So, what"
+  },
+  {
+   "start": 2515.68,
+   "duration": 4.96,
+   "text": "you're looking for is fruity. So olives"
+  },
+  {
+   "start": 2518.64,
+   "duration": 4.32,
+   "text": "is a fruit, right? So you should have"
+  },
+  {
+   "start": 2520.64,
+   "duration": 4.56,
+   "text": "some fruiness when you smell. Some"
+  },
+  {
+   "start": 2522.96,
+   "duration": 3.76,
+   "text": "people have really good sense of smell"
+  },
+  {
+   "start": 2525.2,
+   "duration": 4.88,
+   "text": "and then they'll say they can smell"
+  },
+  {
+   "start": 2526.72,
+   "duration": 5.76,
+   "text": "bananas, tomato leaves, stone fruit, you"
+  },
+  {
+   "start": 2530.08,
+   "duration": 5.2,
+   "text": "know, they can be artichoke and it also"
+  },
+  {
+   "start": 2532.48,
+   "duration": 5.44,
+   "text": "should be kind of grassy, herbaceious."
+  },
+  {
+   "start": 2535.28,
+   "duration": 5.36,
+   "text": "It should be fresh. Those are the"
+  },
+  {
+   "start": 2537.92,
+   "duration": 4.72,
+   "text": "positive aroma that we're looking for."
+  },
+  {
+   "start": 2540.64,
+   "duration": 3.92,
+   "text": "So these are designed to fit really well"
+  },
+  {
+   "start": 2542.64,
+   "duration": 3.68,
+   "text": "in the palm of your hand, right? Okay."
+  },
+  {
+   "start": 2544.56,
+   "duration": 4.64,
+   "text": "So, it holds nice and then you cover the"
+  },
+  {
+   "start": 2546.32,
+   "duration": 5.12,
+   "text": "top to trap the flavor molecules. If you"
+  },
+  {
+   "start": 2549.2,
+   "duration": 3.92,
+   "text": "had cheese, you know that a room"
+  },
+  {
+   "start": 2551.44,
+   "duration": 3.12,
+   "text": "temperature cheese has more flavor"
+  },
+  {
+   "start": 2553.12,
+   "duration": 3.28,
+   "text": "compared to cheese that you've just"
+  },
+  {
+   "start": 2554.56,
+   "duration": 4.16,
+   "text": "taken out of the refrigerator, for"
+  },
+  {
+   "start": 2556.4,
+   "duration": 5.44,
+   "text": "example. You want to bring this to room"
+  },
+  {
+   "start": 2558.72,
+   "duration": 6.72,
+   "text": "temperature to bring up the aroma. When"
+  },
+  {
+   "start": 2561.84,
+   "duration": 4.88,
+   "text": "you're ready, we'll take a big sniff."
+  },
+  {
+   "start": 2565.44,
+   "duration": 3.52,
+   "text": "What do you smell?"
+  },
+  {
+   "start": 2566.72,
+   "duration": 4.08,
+   "text": ">> It was so brief, but definitely smells"
+  },
+  {
+   "start": 2568.96,
+   "duration": 2.08,
+   "text": "like olives and a little grassy."
+  },
+  {
+   "start": 2570.8,
+   "duration": 1.6,
+   "text": ">> Yeah."
+  },
+  {
+   "start": 2571.04,
+   "duration": 3.68,
+   "text": ">> Do you smell olives?"
+  },
+  {
+   "start": 2572.4,
+   "duration": 5.52,
+   "text": ">> A little bit. Not much. Okay. And then"
+  },
+  {
+   "start": 2574.72,
+   "duration": 6.2,
+   "text": "when you're ready, we're going to take a"
+  },
+  {
+   "start": 2577.92,
+   "duration": 3.0,
+   "text": "sip."
+  },
+  {
+   "start": 2581.84,
+   "duration": 4.16,
+   "text": ">> And [snorts] sometimes people do this"
+  },
+  {
+   "start": 2584.24,
+   "duration": 4.96,
+   "text": "kind of sucking motion to get some"
+  },
+  {
+   "start": 2586.0,
+   "duration": 5.44,
+   "text": "oxygen in there to airate the molecules."
+  },
+  {
+   "start": 2589.2,
+   "duration": 4.96,
+   "text": ">> I will spare you the details on which"
+  },
+  {
+   "start": 2591.44,
+   "duration": 5.92,
+   "text": "oils we liked and why. We also tested my"
+  },
+  {
+   "start": 2594.16,
+   "duration": 5.04,
+   "text": "oils. Long process. As usual, the"
+  },
+  {
+   "start": 2597.36,
+   "duration": 4.32,
+   "text": "interview went on much longer than what"
+  },
+  {
+   "start": 2599.2,
+   "duration": 3.92,
+   "text": "I've included here. So, I'll touch on a"
+  },
+  {
+   "start": 2601.68,
+   "duration": 4.24,
+   "text": "few of the things that I threw"
+  },
+  {
+   "start": 2603.12,
+   "duration": 5.12,
+   "text": "overboard. One is I braced her that half"
+  },
+  {
+   "start": 2605.92,
+   "duration": 3.84,
+   "text": "our viewers are American, so she's going"
+  },
+  {
+   "start": 2608.24,
+   "duration": 4.32,
+   "text": "to take a beating in the comments"
+  },
+  {
+   "start": 2609.76,
+   "duration": 5.44,
+   "text": "section. That happens to every scientist"
+  },
+  {
+   "start": 2612.56,
+   "duration": 4.8,
+   "text": "we host. It's just part of American"
+  },
+  {
+   "start": 2615.2,
+   "duration": 3.12,
+   "text": "culture. Now, here's part of her"
+  },
+  {
+   "start": 2617.36,
+   "duration": 3.04,
+   "text": "response."
+  },
+  {
+   "start": 2618.32,
+   "duration": 5.12,
+   "text": ">> But I think there's also a general"
+  },
+  {
+   "start": 2620.4,
+   "duration": 6.88,
+   "text": "distrust about food companies, food"
+  },
+  {
+   "start": 2623.44,
+   "duration": 6.88,
+   "text": "processing, and maybe also science"
+  },
+  {
+   "start": 2627.28,
+   "duration": 5.68,
+   "text": ">> in America. in America because when I go"
+  },
+  {
+   "start": 2630.32,
+   "duration": 4.8,
+   "text": "to conferences, my international"
+  },
+  {
+   "start": 2632.96,
+   "duration": 3.36,
+   "text": "colleagues are very confused."
+  },
+  {
+   "start": 2635.12,
+   "duration": 1.52,
+   "text": ">> Yeah. They don't understand what's"
+  },
+  {
+   "start": 2636.32,
+   "duration": 1.84,
+   "text": "happening."
+  },
+  {
+   "start": 2636.64,
+   "duration": 3.44,
+   "text": ">> They don't understand what's happening"
+  },
+  {
+   "start": 2638.16,
+   "duration": 5.44,
+   "text": "when we are reopening these"
+  },
+  {
+   "start": 2640.08,
+   "duration": 6.08,
+   "text": "conversations about trans fats or edible"
+  },
+  {
+   "start": 2643.6,
+   "duration": 4.16,
+   "text": "oils. Here we are."
+  },
+  {
+   "start": 2646.16,
+   "duration": 3.6,
+   "text": ">> I didn't include all of the oil"
+  },
+  {
+   "start": 2647.76,
+   "duration": 3.6,
+   "text": "chemistry and regulation stuff. I"
+  },
+  {
+   "start": 2649.76,
+   "duration": 3.68,
+   "text": "thought the episode was getting too"
+  },
+  {
+   "start": 2651.36,
+   "duration": 4.64,
+   "text": "complicated and too long. Here's"
+  },
+  {
+   "start": 2653.44,
+   "duration": 4.88,
+   "text": "Selena's bottom line from the entire"
+  },
+  {
+   "start": 2656.0,
+   "duration": 4.96,
+   "text": "episode. What really matters at the end"
+  },
+  {
+   "start": 2658.32,
+   "duration": 5.6,
+   "text": "of the day is a balanced diet. I think"
+  },
+  {
+   "start": 2660.96,
+   "duration": 4.88,
+   "text": "we have lost sight of moderation."
+  },
+  {
+   "start": 2663.92,
+   "duration": 2.4,
+   "text": ">> Yeah. And eating a wide variety of"
+  },
+  {
+   "start": 2665.84,
+   "duration": 3.76,
+   "text": "foods."
+  },
+  {
+   "start": 2666.32,
+   "duration": 6.08,
+   "text": ">> Let's say you're cooking with canola oil"
+  },
+  {
+   "start": 2669.6,
+   "duration": 5.04,
+   "text": "for your stir-fried fried vegetable."
+  },
+  {
+   "start": 2672.4,
+   "duration": 4.56,
+   "text": "That's different from eating a lot of"
+  },
+  {
+   "start": 2674.64,
+   "duration": 4.4,
+   "text": "ultrarocessed foods that has the same"
+  },
+  {
+   "start": 2676.96,
+   "duration": 4.48,
+   "text": "amount of canola oil."
+  },
+  {
+   "start": 2679.04,
+   "duration": 5.52,
+   "text": ">> So that speaks to correlation versus"
+  },
+  {
+   "start": 2681.44,
+   "duration": 6.24,
+   "text": "causation. It's true that we consume a"
+  },
+  {
+   "start": 2684.56,
+   "duration": 5.28,
+   "text": "lot of seed oils in foods like donuts."
+  },
+  {
+   "start": 2687.68,
+   "duration": 4.64,
+   "text": "Guilt by association."
+  },
+  {
+   "start": 2689.84,
+   "duration": 6.08,
+   "text": "Whenever I host an epidemiologist from"
+  },
+  {
+   "start": 2692.32,
+   "duration": 5.84,
+   "text": "Harvard, someone who spent 12 years of"
+  },
+  {
+   "start": 2695.92,
+   "duration": 5.36,
+   "text": "rigorous training about causation versus"
+  },
+  {
+   "start": 2698.16,
+   "duration": 5.68,
+   "text": "correlation and handling confounders, we"
+  },
+  {
+   "start": 2701.28,
+   "duration": 5.12,
+   "text": "get a dozen comments informing me and"
+  },
+  {
+   "start": 2703.84,
+   "duration": 5.76,
+   "text": "the scientist that correlation is not"
+  },
+  {
+   "start": 2706.4,
+   "duration": 5.92,
+   "text": "causation. I'll leave you with one final"
+  },
+  {
+   "start": 2709.6,
+   "duration": 5.12,
+   "text": "thought. If someone is passionate enough"
+  },
+  {
+   "start": 2712.32,
+   "duration": 5.68,
+   "text": "to write a book warning you about seed"
+  },
+  {
+   "start": 2714.72,
+   "duration": 5.28,
+   "text": "oils, ask yourself, why didn't they"
+  },
+  {
+   "start": 2718.0,
+   "duration": 5.04,
+   "text": "write it alongside a chemist or an"
+  },
+  {
+   "start": 2720.0,
+   "duration": 6.64,
+   "text": "epidemiologist who actually runs human"
+  },
+  {
+   "start": 2723.04,
+   "duration": 6.0,
+   "text": "dietary trials? I think it's because no"
+  },
+  {
+   "start": 2726.64,
+   "duration": 5.68,
+   "text": "qualified lipid scientist like Selena"
+  },
+  {
+   "start": 2729.04,
+   "duration": 3.28,
+   "text": "would put their name on that"
+  }
+ ]
+}

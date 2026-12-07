@@ -1,0 +1,3125 @@
+{
+ "schema_version": 2,
+ "video_id": "ks0hHmkXXuo",
+ "creator_id": "viva_longevity",
+ "url": "https://www.youtube.com/watch?v=ks0hHmkXXuo",
+ "title": "They Looked Healthy. Their Blood Tests Told a Different Story.",
+ "published_at": "2025-12-27T15:02:19+00:00",
+ "duration_sec": 1451,
+ "channel": {
+  "name": "Viva Longevity!",
+  "id": "UCfaLzWu44t7TrOMxf5n2dYw",
+  "handle": "@Viva-Longevity",
+  "url": "https://www.youtube.com/channel/UCfaLzWu44t7TrOMxf5n2dYw"
+ },
+ "description": "If you think being young and fit means you're immune to heart disease or diabetes, you need to see this data. We took 27 incredibly fit CrossFit athletes and tested their blood. We expected them to be perfect. Instead, we found high cholesterol, high blood pressure, and high glucose.\nBut then... they made simple diet changes for five weeks. The results were so shocking, even the doctors were surprised.\n\nOur mission at Viva Longevity is to find scientists who can cut through the fog of misinformation and provide accurate nutrition guidance.\n\nMiguel's recovery from Crohn's:\nhttps://youtube.com/shorts/MzAqiy_-7IE?feature=share\n\nEvidence Based Nutrition website:\nhttps://www.evidencebasednutrition.com/\n\nMiguel's diet pyramid:\nhttps://drive.google.com/file/d/1zayQXR6BGGAYQ99F4hQDgXgDPbJppyMZ/view?usp=sharing\n\n5-week results\nhttps://drive.google.com/file/d/1vIfoe29S3CCSAiu5XHLHoqGuJOWU3ffH/view?usp=sharing\n\n0:00 Protein obsession\n0:53 Miguel's Crohn's Disease\n1:33 5-week nutrition challenge\n6:18 The nutrition class\n10:03 The results\n21:47 The diet",
+ "links": [
+  "https://youtube.com/shorts/MzAqiy_-7IE?feature=share",
+  "https://www.evidencebasednutrition.com/",
+  "https://drive.google.com/file/d/1zayQXR6BGGAYQ99F4hQDgXgDPbJppyMZ/view?usp=sharing",
+  "https://drive.google.com/file/d/1vIfoe29S3CCSAiu5XHLHoqGuJOWU3ffH/view?usp=sharing"
+ ],
+ "study_links": [],
+ "chapters": [
+  {
+   "start_sec": 0,
+   "end_sec": 53,
+   "title": "Protein obsession"
+  },
+  {
+   "start_sec": 53,
+   "end_sec": 93,
+   "title": "Miguel's Crohn's Disease"
+  },
+  {
+   "start_sec": 93,
+   "end_sec": 378,
+   "title": "5-week nutrition challenge"
+  },
+  {
+   "start_sec": 378,
+   "end_sec": 603,
+   "title": "The nutrition class"
+  },
+  {
+   "start_sec": 603,
+   "end_sec": 1307,
+   "title": "The results"
+  },
+  {
+   "start_sec": 1307,
+   "end_sec": 1451,
+   "title": "The diet"
+  }
+ ],
+ "tags": [
+  "health",
+  "high protein",
+  "nutrition",
+  "diabetic",
+  "paleo diet",
+  "mediterranean diet",
+  "fitness",
+  "crossfit",
+  "blood glucose levels",
+  "protein",
+  "diet",
+  "nutrition challenge",
+  "evidence based nutrition",
+  "blood pressure"
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi_webp/ks0hHmkXXuo/maxresdefault.webp",
+ "metadata_fetched_at": "2026-12-06T22:03:00+00:00",
+ "transcript": {
+  "language_code": "en",
+  "is_generated": false,
+  "fetched_at": "2026-12-06T21:51:06+00:00"
+ },
+ "snippets": [
+  {
+   "start": 0.36,
+   "duration": 2.64,
+   "text": "- What if the diet that was born in gyms"
+  },
+  {
+   "start": 3.0,
+   "duration": 4.92,
+   "text": "and swept across everyday\nAmerica is also causing diabetes,"
+  },
+  {
+   "start": 7.92,
+   "duration": 3.51,
+   "text": "cancer, and dementia to\nsweep across America?"
+  },
+  {
+   "start": 11.43,
+   "duration": 1.83,
+   "text": "You know the diet, because it's all"
+  },
+  {
+   "start": 13.26,
+   "duration": 2.04,
+   "text": "about protein for our muscles."
+  },
+  {
+   "start": 15.3,
+   "duration": 2.13,
+   "text": "It's an American obsession."
+  },
+  {
+   "start": 17.43,
+   "duration": 2.07,
+   "text": "Ever larger portions of protein"
+  },
+  {
+   "start": 19.5,
+   "duration": 1.95,
+   "text": "are at the center of our plates."
+  },
+  {
+   "start": 21.45,
+   "duration": 2.43,
+   "text": "Bars and shakes are flying off the shelves"
+  },
+  {
+   "start": 23.88,
+   "duration": 2.1,
+   "text": "to get us to hit our protein targets."
+  },
+  {
+   "start": 25.98,
+   "duration": 3.66,
+   "text": "Classic foods like Wheaties\nare protein fortified now."
+  },
+  {
+   "start": 29.64,
+   "duration": 2.22,
+   "text": "But what if that's not working for us?"
+  },
+  {
+   "start": 31.86,
+   "duration": 1.29,
+   "text": "How would we know?"
+  },
+  {
+   "start": 33.15,
+   "duration": 2.25,
+   "text": "Friend of the channel, Miguel Ramos,"
+  },
+  {
+   "start": 35.4,
+   "duration": 2.97,
+   "text": "is 40, and isn't deficient in muscles"
+  },
+  {
+   "start": 38.37,
+   "duration": 3.24,
+   "text": "And our comments section\nnoticed. He's got guns."
+  },
+  {
+   "start": 41.61,
+   "duration": 1.71,
+   "text": "Members of his gym noticed too,"
+  },
+  {
+   "start": 43.32,
+   "duration": 1.83,
+   "text": "and asked about his diet."
+  },
+  {
+   "start": 45.15,
+   "duration": 2.16,
+   "text": "His reply is simple:"
+  },
+  {
+   "start": 47.31,
+   "duration": 1.65,
+   "text": "he follows the evidence for what"
+  },
+  {
+   "start": 48.96,
+   "duration": 1.92,
+   "text": "makes us healthy on the inside,"
+  },
+  {
+   "start": 50.88,
+   "duration": 2.49,
+   "text": "and the outside takes care of itself."
+  },
+  {
+   "start": 53.37,
+   "duration": 1.98,
+   "text": "He came to his diet after a long"
+  },
+  {
+   "start": 55.35,
+   "duration": 1.77,
+   "text": "struggle with Crohn's disease."
+  },
+  {
+   "start": 57.12,
+   "duration": 2.64,
+   "text": "- I spent years going\nto different clinicians"
+  },
+  {
+   "start": 59.76,
+   "duration": 4.44,
+   "text": "and trying different medications,\nbut I didn't improve."
+  },
+  {
+   "start": 64.2,
+   "duration": 2.37,
+   "text": "Finally, after five years,"
+  },
+  {
+   "start": 66.57,
+   "duration": 4.11,
+   "text": "I found a clinician who\nsuggested that I change my diet."
+  },
+  {
+   "start": 70.68,
+   "duration": 2.43,
+   "text": "I thought I already had a healthy diet,"
+  },
+  {
+   "start": 73.11,
+   "duration": 4.02,
+   "text": "but he directed me to the\nbest available science."
+  },
+  {
+   "start": 77.13,
+   "duration": 2.07,
+   "text": "- Miguel made it his mission to learn"
+  },
+  {
+   "start": 79.2,
+   "duration": 2.73,
+   "text": "from actual nutrition scientists,"
+  },
+  {
+   "start": 81.93,
+   "duration": 3.3,
+   "text": "not fitness magazines\nor popular influencers,"
+  },
+  {
+   "start": 85.23,
+   "duration": 2.97,
+   "text": "and his Crohn's went into remission."
+  },
+  {
+   "start": 88.2,
+   "duration": 1.8,
+   "text": "We made a YouTube Short with more"
+  },
+  {
+   "start": 90.0,
+   "duration": 2.34,
+   "text": "of his story, which you'll find below."
+  },
+  {
+   "start": 92.34,
+   "duration": 4.77,
+   "text": "So 27 members of his gym who\nlooked healthy on the outside"
+  },
+  {
+   "start": 97.11,
+   "duration": 2.31,
+   "text": "joined him for a five week challenge."
+  },
+  {
+   "start": 99.42,
+   "duration": 2.79,
+   "text": "Miguel drew blood at weeks zero and five"
+  },
+  {
+   "start": 102.21,
+   "duration": 2.4,
+   "text": "and recorded blood pressure and weight."
+  },
+  {
+   "start": 104.61,
+   "duration": 3.0,
+   "text": "And he taught weekly nutrition classes."
+  },
+  {
+   "start": 107.61,
+   "duration": 2.43,
+   "text": "When Miguel told me about\nhis plan for this class,"
+  },
+  {
+   "start": 110.04,
+   "duration": 2.55,
+   "text": "I told him I didn't think\nhe'd see a big difference."
+  },
+  {
+   "start": 112.59,
+   "duration": 2.7,
+   "text": "Not with this group and not in five weeks."
+  },
+  {
+   "start": 115.29,
+   "duration": 3.36,
+   "text": "The group sounded mostly\nfit, slender and young."
+  },
+  {
+   "start": 118.65,
+   "duration": 1.74,
+   "text": "I thought he'd need to follow them"
+  },
+  {
+   "start": 120.39,
+   "duration": 2.55,
+   "text": "for 30 years to see a big difference."
+  },
+  {
+   "start": 122.94,
+   "duration": 1.41,
+   "text": "That's why it took so long to"
+  },
+  {
+   "start": 124.35,
+   "duration": 2.04,
+   "text": "figure out smoking was harmful."
+  },
+  {
+   "start": 126.39,
+   "duration": 4.59,
+   "text": "Scientists had to follow\nsmoking doctors for 30 years."
+  },
+  {
+   "start": 130.98,
+   "duration": 2.16,
+   "text": "The important context is this group"
+  },
+  {
+   "start": 133.14,
+   "duration": 3.66,
+   "text": "is part of a CrossFit gym\nwhich adopted the Paleo Diet"
+  },
+  {
+   "start": 136.8,
+   "duration": 3.45,
+   "text": "in 2010 when it was soaring in popularity."
+  },
+  {
+   "start": 140.25,
+   "duration": 2.79,
+   "text": "It is an intuitively logical diet."
+  },
+  {
+   "start": 143.04,
+   "duration": 2.49,
+   "text": "Our muscles are meat, so to get"
+  },
+  {
+   "start": 145.53,
+   "duration": 1.65,
+   "text": "ripped like a horse or gorilla,"
+  },
+  {
+   "start": 147.18,
+   "duration": 3.78,
+   "text": "it makes intuitive sense\nthat to make the best muscle"
+  },
+  {
+   "start": 150.96,
+   "duration": 1.86,
+   "text": "you need to eat the best muscle."
+  },
+  {
+   "start": 158.43,
+   "duration": 1.08,
+   "text": "- I'm meat."
+  },
+  {
+   "start": 159.51,
+   "duration": 0.83,
+   "text": "- Yeah, right?"
+  },
+  {
+   "start": 160.34,
+   "duration": 1.09,
+   "text": "Yes, exactly."
+  },
+  {
+   "start": 161.43,
+   "duration": 1.89,
+   "text": "- I want to be lean protein,"
+  },
+  {
+   "start": 163.32,
+   "duration": 3.36,
+   "text": "so I'm gonna base my\ndiet around lean protein."
+  },
+  {
+   "start": 166.68,
+   "duration": 1.23,
+   "text": "- Yes."
+  },
+  {
+   "start": 167.91,
+   "duration": 1.14,
+   "text": "- I'm not a tomato."
+  },
+  {
+   "start": 169.05,
+   "duration": 3.55,
+   "text": "- That's why cows produce\nsuch quality beef, right?"
+  },
+  {
+   "start": 172.6,
+   "duration": 0.83,
+   "text": "(laughs)"
+  },
+  {
+   "start": 173.44,
+   "duration": 2.15,
+   "text": "Somebody's gonna take that outta context"
+  },
+  {
+   "start": 175.59,
+   "duration": 1.74,
+   "text": "and blast it around the internet."
+  },
+  {
+   "start": 177.33,
+   "duration": 2.19,
+   "text": "It's just my stupid sense of humor."
+  },
+  {
+   "start": 179.52,
+   "duration": 3.36,
+   "text": "- So this is a nutrition guide\nthat is in this CrossFit gym"
+  },
+  {
+   "start": 182.88,
+   "duration": 2.82,
+   "text": "and is definitely in a lot\nof other CrossFit gyms."
+  },
+  {
+   "start": 185.7,
+   "duration": 1.98,
+   "text": "- [Chris] Members of\nMiguel's Gym walk past"
+  },
+  {
+   "start": 187.68,
+   "duration": 2.55,
+   "text": "a huge poster of the Paleo diet,"
+  },
+  {
+   "start": 190.23,
+   "duration": 1.23,
+   "text": "showing meat at the center of"
+  },
+  {
+   "start": 191.46,
+   "duration": 2.01,
+   "text": "the plate surrounded by vegetables,"
+  },
+  {
+   "start": 193.47,
+   "duration": 1.68,
+   "text": "but no grains, legumes,"
+  },
+  {
+   "start": 195.15,
+   "duration": 1.68,
+   "text": "and limited fruit."
+  },
+  {
+   "start": 196.83,
+   "duration": 3.72,
+   "text": "But anthropologists say our\nancestors were more often"
+  },
+  {
+   "start": 200.55,
+   "duration": 2.62,
+   "text": "eating tubers and honey than broccoli."
+  },
+  {
+   "start": 203.17,
+   "duration": 2.84,
+   "text": "- So we've got some honey,\nwe've got some larva,"
+  },
+  {
+   "start": 206.01,
+   "duration": 3.39,
+   "text": "and we've got some eggs,\nand we got the beeswax."
+  },
+  {
+   "start": 210.48,
+   "duration": 2.88,
+   "text": "This is more bugs than honey."
+  },
+  {
+   "start": 214.2,
+   "duration": 1.14,
+   "text": "Here we go."
+  },
+  {
+   "start": 215.34,
+   "duration": 1.92,
+   "text": "- It gets the man strong."
+  },
+  {
+   "start": 217.26,
+   "duration": 1.62,
+   "text": "- And wild animals that weren't"
+  },
+  {
+   "start": 218.88,
+   "duration": 3.12,
+   "text": "anything like modern\nbeef, grass fed or not."
+  },
+  {
+   "start": 222.0,
+   "duration": 0.96,
+   "text": "But I told Miguel,"
+  },
+  {
+   "start": 222.96,
+   "duration": 1.53,
+   "text": "it doesn't sound like his friends"
+  },
+  {
+   "start": 224.49,
+   "duration": 1.68,
+   "text": "are eating cake or drinking Coke,"
+  },
+  {
+   "start": 226.17,
+   "duration": 2.04,
+   "text": "and they're eating some veggies."
+  },
+  {
+   "start": 228.21,
+   "duration": 2.97,
+   "text": "So they're probably way ahead\nof the average American?"
+  },
+  {
+   "start": 231.18,
+   "duration": 2.07,
+   "text": "Shockingly, at least to me,"
+  },
+  {
+   "start": 233.25,
+   "duration": 4.17,
+   "text": "at week zero, six had\nhypertensive blood pressure,"
+  },
+  {
+   "start": 237.42,
+   "duration": 3.99,
+   "text": "five had high fasting glucose\nindicating pre-diabetes,"
+  },
+  {
+   "start": 241.41,
+   "duration": 2.67,
+   "text": "and 14 had high cholesterol."
+  },
+  {
+   "start": 244.08,
+   "duration": 1.44,
+   "text": "Let's meet a few of them."
+  },
+  {
+   "start": 245.52,
+   "duration": 2.55,
+   "text": "- I'm in medical field, and\nso I've always felt like,"
+  },
+  {
+   "start": 248.07,
+   "duration": 1.5,
+   "text": "oh, I know about nutrition."
+  },
+  {
+   "start": 249.57,
+   "duration": 3.33,
+   "text": "And then I had a physical\nin January this year"
+  },
+  {
+   "start": 252.9,
+   "duration": 2.55,
+   "text": "that showed that I was pre-diabetic,"
+  },
+  {
+   "start": 255.45,
+   "duration": 1.77,
+   "text": "and I had pretty high triglycerides,"
+  },
+  {
+   "start": 257.22,
+   "duration": 2.28,
+   "text": "and it kind of shocked me, and I was like,"
+  },
+  {
+   "start": 259.5,
+   "duration": 1.71,
+   "text": "I thought I was doing everything right?"
+  },
+  {
+   "start": 261.21,
+   "duration": 1.74,
+   "text": "- I think I've always considered"
+  },
+  {
+   "start": 262.95,
+   "duration": 2.64,
+   "text": "my diet to be pretty decent,"
+  },
+  {
+   "start": 265.59,
+   "duration": 2.58,
+   "text": "but you know, heart disease,"
+  },
+  {
+   "start": 268.17,
+   "duration": 0.93,
+   "text": "and high blood pressure,"
+  },
+  {
+   "start": 269.1,
+   "duration": 1.02,
+   "text": "and things like that run in my family."
+  },
+  {
+   "start": 270.12,
+   "duration": 2.31,
+   "text": "- And I'm a coach as well at the gym."
+  },
+  {
+   "start": 272.43,
+   "duration": 2.1,
+   "text": "I have a dad who died of a heart attack,"
+  },
+  {
+   "start": 274.53,
+   "duration": 1.35,
+   "text": "so there's heart disease in my family."
+  },
+  {
+   "start": 275.88,
+   "duration": 1.2,
+   "text": "- How old was he roughly?"
+  },
+  {
+   "start": 277.08,
+   "duration": 1.95,
+   "text": "- My dad was 63."
+  },
+  {
+   "start": 279.03,
+   "duration": 2.46,
+   "text": "I've had family with joint\nreplacements, things like that."
+  },
+  {
+   "start": 281.49,
+   "duration": 3.48,
+   "text": "And so I'm in my mid\nforties and realizing like,"
+  },
+  {
+   "start": 284.97,
+   "duration": 1.59,
+   "text": "hey, if I don't make changes."
+  },
+  {
+   "start": 286.56,
+   "duration": 2.25,
+   "text": "- So I was just kind of\ngetting to a point in life"
+  },
+  {
+   "start": 288.81,
+   "duration": 2.91,
+   "text": "that I really wanted to\nsee personal improvements."
+  },
+  {
+   "start": 291.72,
+   "duration": 1.56,
+   "text": "I felt like I was kind of getting"
+  },
+  {
+   "start": 293.28,
+   "duration": 2.4,
+   "text": "stagnant and just kind of in a plateau."
+  },
+  {
+   "start": 295.68,
+   "duration": 2.37,
+   "text": "- And what kind of cancer\nwere you diagnosed with?"
+  },
+  {
+   "start": 298.05,
+   "duration": 3.57,
+   "text": "- It's a rare form of liver cancer."
+  },
+  {
+   "start": 301.62,
+   "duration": 3.92,
+   "text": "They told me at diagnosis that I had a 8%,"
+  },
+  {
+   "start": 305.54,
+   "duration": 3.1,
+   "text": "8% chance of surviving five years."
+  },
+  {
+   "start": 308.64,
+   "duration": 3.12,
+   "text": "And then after surgery\nto take the tumor out,"
+  },
+  {
+   "start": 311.76,
+   "duration": 2.64,
+   "text": "it had locally spread and they said,"
+  },
+  {
+   "start": 314.4,
+   "duration": 2.25,
+   "text": "you now have a 3% chance."
+  },
+  {
+   "start": 316.65,
+   "duration": 1.53,
+   "text": "And I went, oh crap."
+  },
+  {
+   "start": 318.18,
+   "duration": 1.74,
+   "text": "- And this was how many years ago?"
+  },
+  {
+   "start": 319.92,
+   "duration": 1.89,
+   "text": "- In September it's gonna be 10."
+  },
+  {
+   "start": 321.81,
+   "duration": 1.02,
+   "text": "- [Michelle] Wow."
+  },
+  {
+   "start": 322.83,
+   "duration": 2.79,
+   "text": "- I see kind of the worst\nof the worst at the hospital"
+  },
+  {
+   "start": 325.62,
+   "duration": 2.76,
+   "text": "and know that these\nthings can be prevented."
+  },
+  {
+   "start": 328.38,
+   "duration": 1.29,
+   "text": "I'm in like ICU."
+  },
+  {
+   "start": 329.67,
+   "duration": 2.64,
+   "text": "So I actually recently just applied"
+  },
+  {
+   "start": 332.31,
+   "duration": 1.86,
+   "text": "for my doctorate of nursing,"
+  },
+  {
+   "start": 334.17,
+   "duration": 1.92,
+   "text": "and I kind of wanna take this same"
+  },
+  {
+   "start": 336.09,
+   "duration": 1.32,
+   "text": "approach of preventative health."
+  },
+  {
+   "start": 337.41,
+   "duration": 2.13,
+   "text": "It's like, I'm just very\npassionate about it."
+  },
+  {
+   "start": 339.54,
+   "duration": 1.35,
+   "text": "What I would love to do is open up"
+  },
+  {
+   "start": 340.89,
+   "duration": 1.86,
+   "text": "a clinic within this gym space,"
+  },
+  {
+   "start": 342.75,
+   "duration": 1.86,
+   "text": "and of course we know nutrition is like"
+  },
+  {
+   "start": 344.61,
+   "duration": 3.15,
+   "text": "the biggest preventative\nhealth thing we can do, right?"
+  },
+  {
+   "start": 347.76,
+   "duration": 3.51,
+   "text": "- I presented this to the\ngym owners here at CrossFit,"
+  },
+  {
+   "start": 351.27,
+   "duration": 1.65,
+   "text": "Sandy - Caitlyn and Sammi."
+  },
+  {
+   "start": 352.92,
+   "duration": 1.65,
+   "text": "- For anyone wondering why Miguel"
+  },
+  {
+   "start": 354.57,
+   "duration": 2.1,
+   "text": "is wearing those stylin' blue gloves,"
+  },
+  {
+   "start": 356.67,
+   "duration": 2.04,
+   "text": "it's the day before we shot this,"
+  },
+  {
+   "start": 358.71,
+   "duration": 2.31,
+   "text": "he was screwing a lid on a mason jar,"
+  },
+  {
+   "start": 361.02,
+   "duration": 2.7,
+   "text": "and because he's a beast,\nhe shattered the jar,"
+  },
+  {
+   "start": 363.72,
+   "duration": 1.86,
+   "text": "cut his thumb open, and he didn't want to"
+  },
+  {
+   "start": 365.58,
+   "duration": 2.37,
+   "text": "gross you out every\ntime you saw his hands."
+  },
+  {
+   "start": 367.95,
+   "duration": 3.7,
+   "text": "I guess there's a downside to\nhaving great grip strength."
+  },
+  {
+   "start": 371.65,
+   "duration": 2.58,
+   "text": "(man grunting)"
+  },
+  {
+   "start": 377.64,
+   "duration": 2.25,
+   "text": "- And when I brought it up,\nthey said this is perfect,"
+  },
+  {
+   "start": 379.89,
+   "duration": 2.85,
+   "text": "because they get asked about nutrition"
+  },
+  {
+   "start": 382.74,
+   "duration": 2.19,
+   "text": "from almost every person\nwho joins the gym."
+  },
+  {
+   "start": 384.93,
+   "duration": 1.77,
+   "text": "They said that they would\nlove to have someone"
+  },
+  {
+   "start": 386.7,
+   "duration": 2.4,
+   "text": "who has a background in\nnutrition to teach that."
+  },
+  {
+   "start": 389.1,
+   "duration": 4.05,
+   "text": "We taught them for five weeks\nthe basics of nutrition."
+  },
+  {
+   "start": 393.15,
+   "duration": 2.25,
+   "text": "And then at the end of it,\nwe did another blood test."
+  },
+  {
+   "start": 395.4,
+   "duration": 3.51,
+   "text": "I also offered some things\nto help them along the way."
+  },
+  {
+   "start": 398.91,
+   "duration": 3.96,
+   "text": "One of the things I offered\nwas a two week meal plan"
+  },
+  {
+   "start": 402.87,
+   "duration": 2.37,
+   "text": "that came with 70 different recipes"
+  },
+  {
+   "start": 405.24,
+   "duration": 1.29,
+   "text": "for them to have for breakfast,"
+  },
+  {
+   "start": 406.53,
+   "duration": 1.95,
+   "text": "lunch and dinner, and two snacks a day."
+  },
+  {
+   "start": 408.48,
+   "duration": 1.92,
+   "text": "So they had very healthy meals,"
+  },
+  {
+   "start": 410.4,
+   "duration": 2.04,
+   "text": "and all they had to do\nis just choose from this"
+  },
+  {
+   "start": 412.44,
+   "duration": 1.77,
+   "text": "list of the things that sounded good."
+  },
+  {
+   "start": 414.21,
+   "duration": 1.62,
+   "text": "- He's like a wizard with beans."
+  },
+  {
+   "start": 415.83,
+   "duration": 1.89,
+   "text": "He's like a bean crafter."
+  },
+  {
+   "start": 417.72,
+   "duration": 2.1,
+   "text": "You've heard of\nwitchcraft, but bean craft-"
+  },
+  {
+   "start": 419.82,
+   "duration": 0.83,
+   "text": "- [Friend] Bean crafter."
+  },
+  {
+   "start": 420.65,
+   "duration": 2.23,
+   "text": "What kind of bean dishes\nhas Miguel brought?"
+  },
+  {
+   "start": 422.88,
+   "duration": 1.62,
+   "text": "- I'll let you serve as\nmuch as you want here, bud."
+  },
+  {
+   "start": 424.5,
+   "duration": 1.68,
+   "text": "- He's the lentil king."
+  },
+  {
+   "start": 427.58,
+   "duration": 2.44,
+   "text": "I don't even remember all the,"
+  },
+  {
+   "start": 430.02,
+   "duration": 4.77,
+   "text": "I remember we did the, after\nthe the open we did a potluck,"
+  },
+  {
+   "start": 434.79,
+   "duration": 2.64,
+   "text": "and everyone has like,\nthere's like pizza and stuff,"
+  },
+  {
+   "start": 437.43,
+   "duration": 2.58,
+   "text": "and then Miguel just has\nthis crockpot full of-"
+  },
+  {
+   "start": 440.01,
+   "duration": 0.83,
+   "text": "- [Miguel] Beans and rice."
+  },
+  {
+   "start": 440.84,
+   "duration": 0.94,
+   "text": "- Yeah, I don't even know what it was,"
+  },
+  {
+   "start": 441.78,
+   "duration": 1.41,
+   "text": "but it was actually one of"
+  },
+  {
+   "start": 443.19,
+   "duration": 1.89,
+   "text": "the better dishes that were there."
+  },
+  {
+   "start": 445.08,
+   "duration": 2.16,
+   "text": "- And then we provided\nthe community for people"
+  },
+  {
+   "start": 447.24,
+   "duration": 1.35,
+   "text": "to be able to talk to each other,"
+  },
+  {
+   "start": 448.59,
+   "duration": 2.79,
+   "text": "support each other, post\npictures of what they're eating,"
+  },
+  {
+   "start": 451.38,
+   "duration": 2.04,
+   "text": "and give each other advice."
+  },
+  {
+   "start": 453.42,
+   "duration": 2.43,
+   "text": "I have a bit of a confession to make."
+  },
+  {
+   "start": 455.85,
+   "duration": 1.59,
+   "text": "I love food."
+  },
+  {
+   "start": 457.44,
+   "duration": 2.34,
+   "text": "I consider myself a\nfoodie and I love to cook."
+  },
+  {
+   "start": 459.78,
+   "duration": 2.22,
+   "text": "And to me, food has to have great flavor,"
+  },
+  {
+   "start": 462.0,
+   "duration": 0.9,
+   "text": "great texture."
+  },
+  {
+   "start": 462.9,
+   "duration": 2.76,
+   "text": "And so many people, when they\nstarted this nutrition class,"
+  },
+  {
+   "start": 465.66,
+   "duration": 1.14,
+   "text": "told me that they were worried"
+  },
+  {
+   "start": 466.8,
+   "duration": 2.13,
+   "text": "that the food was gonna be inedible."
+  },
+  {
+   "start": 468.93,
+   "duration": 2.1,
+   "text": "But instead what they\nfound is that the recipes"
+  },
+  {
+   "start": 471.03,
+   "duration": 3.24,
+   "text": "I shared with them were\nnot only fantastic,"
+  },
+  {
+   "start": 474.27,
+   "duration": 3.33,
+   "text": "but in many cases better than\nwhat they were already eating."
+  },
+  {
+   "start": 477.6,
+   "duration": 1.41,
+   "text": "So I'm just gonna give you one example"
+  },
+  {
+   "start": 479.01,
+   "duration": 1.95,
+   "text": "of one of the recipes that we provided."
+  },
+  {
+   "start": 480.96,
+   "duration": 2.49,
+   "text": "This is called roasted red pepper pasta."
+  },
+  {
+   "start": 483.45,
+   "duration": 2.31,
+   "text": "And it's a very simple recipe."
+  },
+  {
+   "start": 485.76,
+   "duration": 1.74,
+   "text": "Even if you are a total novice"
+  },
+  {
+   "start": 487.5,
+   "duration": 1.32,
+   "text": "in the kitchen, you can make this,"
+  },
+  {
+   "start": 488.82,
+   "duration": 2.82,
+   "text": "and it is gonna turn out\nfantastic every time."
+  },
+  {
+   "start": 491.64,
+   "duration": 1.32,
+   "text": "Everybody in the class who tried it"
+  },
+  {
+   "start": 492.96,
+   "duration": 1.59,
+   "text": "said that they loved this recipe,"
+  },
+  {
+   "start": 494.55,
+   "duration": 2.49,
+   "text": "and it's now on their regular rotation."
+  },
+  {
+   "start": 497.04,
+   "duration": 3.99,
+   "text": "The other thing that I\nprovided was this food pyramid."
+  },
+  {
+   "start": 501.03,
+   "duration": 1.23,
+   "text": "You can see here that it's called"
+  },
+  {
+   "start": 502.26,
+   "duration": 2.76,
+   "text": "the whole food Mediterranean style diet."
+  },
+  {
+   "start": 505.02,
+   "duration": 2.19,
+   "text": "The reason why we teach a whole food"
+  },
+  {
+   "start": 507.21,
+   "duration": 2.28,
+   "text": "Mediterranean style diet\nis the Mediterranean"
+  },
+  {
+   "start": 509.49,
+   "duration": 2.4,
+   "text": "style diet is the most studied diet,"
+  },
+  {
+   "start": 511.89,
+   "duration": 1.71,
+   "text": "and it's the most studied because it has"
+  },
+  {
+   "start": 513.6,
+   "duration": 2.46,
+   "text": "the best results out of any of the dietary"
+  },
+  {
+   "start": 516.06,
+   "duration": 2.49,
+   "text": "patterns that have been studied so far."
+  },
+  {
+   "start": 518.55,
+   "duration": 1.53,
+   "text": "And we keep finding more and more things."
+  },
+  {
+   "start": 520.08,
+   "duration": 1.68,
+   "text": "Not only is it good for your heart,"
+  },
+  {
+   "start": 521.76,
+   "duration": 2.55,
+   "text": "but it's good for your brain,\nit's good for your liver,"
+  },
+  {
+   "start": 524.31,
+   "duration": 0.96,
+   "text": "it's good for your kidneys."
+  },
+  {
+   "start": 525.27,
+   "duration": 2.1,
+   "text": "And the list just goes on and on, and on."
+  },
+  {
+   "start": 527.37,
+   "duration": 1.44,
+   "text": "And what's great is if you really"
+  },
+  {
+   "start": 528.81,
+   "duration": 2.04,
+   "text": "understand the science of nutrition,"
+  },
+  {
+   "start": 530.85,
+   "duration": 2.94,
+   "text": "then you can determine what\nthings make the biggest impact"
+  },
+  {
+   "start": 533.79,
+   "duration": 2.04,
+   "text": "while making the least amount of changes."
+  },
+  {
+   "start": 535.83,
+   "duration": 2.01,
+   "text": "So what we teach is not extreme."
+  },
+  {
+   "start": 537.84,
+   "duration": 0.99,
+   "text": "It doesn't mean that you have to"
+  },
+  {
+   "start": 538.83,
+   "duration": 1.86,
+   "text": "cut out anything completely."
+  },
+  {
+   "start": 540.69,
+   "duration": 2.25,
+   "text": "It actually is pretty easy to do."
+  },
+  {
+   "start": 542.94,
+   "duration": 1.17,
+   "text": "And that was the number one thing that"
+  },
+  {
+   "start": 544.11,
+   "duration": 1.44,
+   "text": "people told me at the end of this,"
+  },
+  {
+   "start": 545.55,
+   "duration": 0.83,
+   "text": "is they said,"
+  },
+  {
+   "start": 546.38,
+   "duration": 1.0,
+   "text": "\"Hey, I made some changes,"
+  },
+  {
+   "start": 547.38,
+   "duration": 1.47,
+   "text": "but I also realized that I feel"
+  },
+  {
+   "start": 548.85,
+   "duration": 1.29,
+   "text": "like I could do this every day,"
+  },
+  {
+   "start": 550.14,
+   "duration": 2.01,
+   "text": "I feel like I can keep going.\""
+  },
+  {
+   "start": 552.15,
+   "duration": 1.47,
+   "text": "And that was really important to me,"
+  },
+  {
+   "start": 553.62,
+   "duration": 1.8,
+   "text": "because I want something that"
+  },
+  {
+   "start": 555.42,
+   "duration": 1.71,
+   "text": "is going to really promote health,"
+  },
+  {
+   "start": 557.13,
+   "duration": 1.8,
+   "text": "but is achievable for anyone."
+  },
+  {
+   "start": 558.93,
+   "duration": 1.8,
+   "text": "- Was it hard to make the health"
+  },
+  {
+   "start": 560.73,
+   "duration": 2.38,
+   "text": "changes that were recommended?"
+  },
+  {
+   "start": 563.11,
+   "duration": 2.12,
+   "text": "- I wouldn't say it was too difficult."
+  },
+  {
+   "start": 565.23,
+   "duration": 2.19,
+   "text": "It's definitely helpful to have a friend."
+  },
+  {
+   "start": 567.42,
+   "duration": 2.04,
+   "text": "So I brought a friend\nwith me to the class,"
+  },
+  {
+   "start": 569.46,
+   "duration": 3.51,
+   "text": "and together we were\nable to really kind of"
+  },
+  {
+   "start": 572.97,
+   "duration": 1.89,
+   "text": "figure it out together,\nwhich was so helpful."
+  },
+  {
+   "start": 574.86,
+   "duration": 1.68,
+   "text": "I'd recommend everyone have a partner,"
+  },
+  {
+   "start": 576.54,
+   "duration": 1.08,
+   "text": "everyone have a friend."
+  },
+  {
+   "start": 577.62,
+   "duration": 2.19,
+   "text": "- When we started, I was 100% all in,"
+  },
+  {
+   "start": 579.81,
+   "duration": 2.16,
+   "text": "trying to be completely perfect."
+  },
+  {
+   "start": 581.97,
+   "duration": 2.76,
+   "text": "And then I think I\nrealized maybe that's not,"
+  },
+  {
+   "start": 584.73,
+   "duration": 2.85,
+   "text": "I can't do that entirely."
+  },
+  {
+   "start": 587.58,
+   "duration": 2.76,
+   "text": "So I kind of take that 80-20% rule,"
+  },
+  {
+   "start": 590.34,
+   "duration": 2.79,
+   "text": "and I eat really well 80% of the time,"
+  },
+  {
+   "start": 593.13,
+   "duration": 3.39,
+   "text": "and really follow the program\n80%, maybe sometimes more."
+  },
+  {
+   "start": 596.52,
+   "duration": 1.14,
+   "text": "And then that other 20, you know,"
+  },
+  {
+   "start": 597.66,
+   "duration": 2.52,
+   "text": "I'll be a little bit lax just to still be,"
+  },
+  {
+   "start": 600.18,
+   "duration": 3.81,
+   "text": "you know, okay with some things\nwhen I'm out with friends."
+  },
+  {
+   "start": 603.99,
+   "duration": 2.22,
+   "text": "- So let's talk about\nwhat these results were."
+  },
+  {
+   "start": 606.21,
+   "duration": 1.95,
+   "text": "I didn't know if we were\ngonna see any results."
+  },
+  {
+   "start": 608.16,
+   "duration": 2.76,
+   "text": "This is a very healthy patient group"
+  },
+  {
+   "start": 610.92,
+   "duration": 3.57,
+   "text": "and I didn't see anybody\nthat fit the diet 100%."
+  },
+  {
+   "start": 614.49,
+   "duration": 2.37,
+   "text": "A lot of people were trying to hit 100%,"
+  },
+  {
+   "start": 616.86,
+   "duration": 1.29,
+   "text": "but a lot of people were coming"
+  },
+  {
+   "start": 618.15,
+   "duration": 2.19,
+   "text": "from a very different baseline,"
+  },
+  {
+   "start": 620.34,
+   "duration": 2.1,
+   "text": "where they were eating\nfast food every day."
+  },
+  {
+   "start": 622.44,
+   "duration": 2.43,
+   "text": "And even those people who went from eating"
+  },
+  {
+   "start": 624.87,
+   "duration": 1.62,
+   "text": "fast food every day to eating fast food"
+  },
+  {
+   "start": 626.49,
+   "duration": 3.33,
+   "text": "only a couple times a week\nsaw huge improvements."
+  },
+  {
+   "start": 629.82,
+   "duration": 1.35,
+   "text": "- We recorded these interviews"
+  },
+  {
+   "start": 631.17,
+   "duration": 2.16,
+   "text": "three months after the class began,"
+  },
+  {
+   "start": 633.33,
+   "duration": 2.52,
+   "text": "and everyone came in\nfor a third blood draw"
+  },
+  {
+   "start": 635.85,
+   "duration": 2.61,
+   "text": "just before sitting\ndown for the interview."
+  },
+  {
+   "start": 638.46,
+   "duration": 2.34,
+   "text": "- And I have the results in,"
+  },
+  {
+   "start": 640.8,
+   "duration": 1.44,
+   "text": "so you can pull up your phone and-"
+  },
+  {
+   "start": 642.24,
+   "duration": 0.83,
+   "text": "- Oh, okay."
+  },
+  {
+   "start": 643.07,
+   "duration": 1.03,
+   "text": "Okay!"
+  },
+  {
+   "start": 644.1,
+   "duration": 1.56,
+   "text": "- Should I be happy, Miguel?"
+  },
+  {
+   "start": 645.66,
+   "duration": 1.78,
+   "text": "- Oh, Miguel looks happy."
+  },
+  {
+   "start": 647.44,
+   "duration": 1.22,
+   "text": "So!"
+  },
+  {
+   "start": 648.66,
+   "duration": 4.5,
+   "text": "Miguel is telling me that\nyour non HDL cholesterol"
+  },
+  {
+   "start": 653.16,
+   "duration": 3.51,
+   "text": "lowered to the lowest risk\ncategory according to,"
+  },
+  {
+   "start": 656.67,
+   "duration": 2.62,
+   "text": "Miguel wrote, \"A really well\ndone study by the Lancet.\""
+  },
+  {
+   "start": 659.28,
+   "duration": 1.44,
+   "text": "(laughs) I love Miguel."
+  },
+  {
+   "start": 660.72,
+   "duration": 1.74,
+   "text": "- Yeah, I know the study."
+  },
+  {
+   "start": 662.46,
+   "duration": 1.57,
+   "text": "- Yeah, but your number specifically,"
+  },
+  {
+   "start": 664.03,
+   "duration": 3.94,
+   "text": "if you wanna look at the\nthree times it was drawn."
+  },
+  {
+   "start": 667.98,
+   "duration": 3.99,
+   "text": "So non HDL went from\ninitially before the program,"
+  },
+  {
+   "start": 671.97,
+   "duration": 3.12,
+   "text": "about 127 to 83,"
+  },
+  {
+   "start": 675.09,
+   "duration": 5.0,
+   "text": "triglycerides from 224\nbefore the program to 66 now."
+  },
+  {
+   "start": 680.49,
+   "duration": 0.93,
+   "text": "- Yeah, wow."
+  },
+  {
+   "start": 681.42,
+   "duration": 1.2,
+   "text": "That's great, I'm happy with that."
+  },
+  {
+   "start": 682.62,
+   "duration": 0.83,
+   "text": "- Yeah."
+  },
+  {
+   "start": 683.45,
+   "duration": 4.92,
+   "text": "The glucose from 94 to\n79, LDL from 82 now to 70."
+  },
+  {
+   "start": 689.73,
+   "duration": 2.1,
+   "text": "Yeah, that's amazing."
+  },
+  {
+   "start": 691.83,
+   "duration": 1.2,
+   "text": "Tell me about your triglycerides."
+  },
+  {
+   "start": 693.03,
+   "duration": 2.37,
+   "text": "Did you know it was 224 before?"
+  },
+  {
+   "start": 695.4,
+   "duration": 3.45,
+   "text": "- No, I always thought that\nI was the picture of health."
+  },
+  {
+   "start": 698.85,
+   "duration": 2.31,
+   "text": "You know, I can do 100 burpees now,"
+  },
+  {
+   "start": 701.16,
+   "duration": 2.01,
+   "text": "yeah, so I felt like I'm fit."
+  },
+  {
+   "start": 704.22,
+   "duration": 0.99,
+   "text": "I'm healthy, right?"
+  },
+  {
+   "start": 705.21,
+   "duration": 3.48,
+   "text": "- Yeah, before I cared a lot about macros."
+  },
+  {
+   "start": 708.69,
+   "duration": 1.26,
+   "text": "It was obviously a big part of it."
+  },
+  {
+   "start": 709.95,
+   "duration": 2.16,
+   "text": "You know, I was in the fitness space,"
+  },
+  {
+   "start": 712.11,
+   "duration": 4.02,
+   "text": "and so macros is a big part\nif you're trying to stay lean."
+  },
+  {
+   "start": 716.13,
+   "duration": 2.07,
+   "text": "I would try and get some\nsort of protein source,"
+  },
+  {
+   "start": 718.2,
+   "duration": 1.68,
+   "text": "which is usually like a meat,"
+  },
+  {
+   "start": 719.88,
+   "duration": 2.76,
+   "text": "albeit I'd cut out red\nmeat a long time ago."
+  },
+  {
+   "start": 722.64,
+   "duration": 1.89,
+   "text": "So I mean, I think I saw some studies"
+  },
+  {
+   "start": 724.53,
+   "duration": 2.19,
+   "text": "on red meat being pretty carcinogenic,"
+  },
+  {
+   "start": 726.72,
+   "duration": 1.71,
+   "text": "and so relatively lean meats."
+  },
+  {
+   "start": 728.43,
+   "duration": 2.13,
+   "text": "But even then, still lots of meat,"
+  },
+  {
+   "start": 730.56,
+   "duration": 1.11,
+   "text": "lots of animal products."
+  },
+  {
+   "start": 731.67,
+   "duration": 4.56,
+   "text": "My grandfather, he passed away\nat 56 with a heart attack."
+  },
+  {
+   "start": 736.23,
+   "duration": 3.33,
+   "text": "My dad, he had a triple bypass at 52."
+  },
+  {
+   "start": 739.56,
+   "duration": 1.2,
+   "text": "This has been a great experience,"
+  },
+  {
+   "start": 740.76,
+   "duration": 1.89,
+   "text": "and what I came to find was that, yeah,"
+  },
+  {
+   "start": 742.65,
+   "duration": 2.4,
+   "text": "I definitely wasn't on the right track."
+  },
+  {
+   "start": 745.05,
+   "duration": 5.0,
+   "text": "I think my LDL levels\nwere like close to 160."
+  },
+  {
+   "start": 750.15,
+   "duration": 2.22,
+   "text": "Brought it down after the course."
+  },
+  {
+   "start": 752.37,
+   "duration": 2.25,
+   "text": "My LDL levels came down to about 110,"
+  },
+  {
+   "start": 754.62,
+   "duration": 1.83,
+   "text": "which is still room for improvement"
+  },
+  {
+   "start": 756.45,
+   "duration": 1.23,
+   "text": "for sure, but way better."
+  },
+  {
+   "start": 757.68,
+   "duration": 3.24,
+   "text": "My blood pressure was, I\nthink it was 150 over like 98,"
+  },
+  {
+   "start": 760.92,
+   "duration": 0.93,
+   "text": "or something like that."
+  },
+  {
+   "start": 761.85,
+   "duration": 2.94,
+   "text": "I know my blood pressure came\ndown to about 120 over 80."
+  },
+  {
+   "start": 764.79,
+   "duration": 3.8,
+   "text": "So I think that's exactly\nwhat you'd want, so."
+  },
+  {
+   "start": 768.59,
+   "duration": 2.02,
+   "text": "- Do you wanna hear your numbers?"
+  },
+  {
+   "start": 770.61,
+   "duration": 1.83,
+   "text": "Okay, are you nervous?"
+  },
+  {
+   "start": 772.44,
+   "duration": 1.24,
+   "text": "Okay, drum roll."
+  },
+  {
+   "start": 773.68,
+   "duration": 0.98,
+   "text": "Okay."
+  },
+  {
+   "start": 774.66,
+   "duration": 2.34,
+   "text": "You started at 219."
+  },
+  {
+   "start": 778.08,
+   "duration": 2.64,
+   "text": "For reference, you wanna be below 100."
+  },
+  {
+   "start": 780.72,
+   "duration": 2.43,
+   "text": "So that 219 was over double, right?"
+  },
+  {
+   "start": 783.15,
+   "duration": 0.83,
+   "text": "- Yeah."
+  },
+  {
+   "start": 783.98,
+   "duration": 2.11,
+   "text": "- By the end of class, so five weeks,"
+  },
+  {
+   "start": 786.09,
+   "duration": 3.9,
+   "text": "you got to 131, which was 88 points."
+  },
+  {
+   "start": 789.99,
+   "duration": 3.72,
+   "text": "Today, you're at 117."
+  },
+  {
+   "start": 793.71,
+   "duration": 0.96,
+   "text": "- No way!"
+  },
+  {
+   "start": 794.67,
+   "duration": 1.02,
+   "text": "- Yes."
+  },
+  {
+   "start": 795.69,
+   "duration": 2.97,
+   "text": "So you've come down a total of 102."
+  },
+  {
+   "start": 800.01,
+   "duration": 2.54,
+   "text": "- So I just have that\nlast five pounds to lose."
+  },
+  {
+   "start": 802.55,
+   "duration": 1.39,
+   "text": "(laughs)"
+  },
+  {
+   "start": 803.94,
+   "duration": 1.62,
+   "text": "- Well, let's look at the numbers"
+  },
+  {
+   "start": 805.56,
+   "duration": 2.4,
+   "text": "since you got tested just today."
+  },
+  {
+   "start": 807.96,
+   "duration": 2.04,
+   "text": "And did you already know the results or?"
+  },
+  {
+   "start": 810.0,
+   "duration": 0.83,
+   "text": "- I do not, no."
+  },
+  {
+   "start": 810.83,
+   "duration": 1.0,
+   "text": "This is a surprise for me."
+  },
+  {
+   "start": 811.83,
+   "duration": 1.23,
+   "text": "- This will be exciting."
+  },
+  {
+   "start": 813.06,
+   "duration": 2.22,
+   "text": "Initially when you\nfirst started the class,"
+  },
+  {
+   "start": 815.28,
+   "duration": 2.23,
+   "text": "your non HDL cholesterol was 136."
+  },
+  {
+   "start": 817.51,
+   "duration": 0.83,
+   "text": "- Okay."
+  },
+  {
+   "start": 818.34,
+   "duration": 4.5,
+   "text": "- Now it's 99 about,\nso that's a crazy drop."
+  },
+  {
+   "start": 823.89,
+   "duration": 4.14,
+   "text": "Triglycerides from 95 down to 79 today."
+  },
+  {
+   "start": 828.03,
+   "duration": 3.27,
+   "text": "Fasting glucose from 93 to 74,"
+  },
+  {
+   "start": 831.3,
+   "duration": 3.63,
+   "text": "LDL went from 117 down to 83."
+  },
+  {
+   "start": 834.93,
+   "duration": 0.83,
+   "text": "- Check that out."
+  },
+  {
+   "start": 835.77,
+   "duration": 1.41,
+   "text": "- Yeah, below 100."
+  },
+  {
+   "start": 837.18,
+   "duration": 1.41,
+   "text": "That's really good."
+  },
+  {
+   "start": 838.59,
+   "duration": 2.22,
+   "text": "And blood pressure, about\nthe same it looks like,"
+  },
+  {
+   "start": 840.81,
+   "duration": 2.23,
+   "text": "but that's amazing, good job!"
+  },
+  {
+   "start": 843.04,
+   "duration": 1.85,
+   "text": "- When I saw the numbers,"
+  },
+  {
+   "start": 844.89,
+   "duration": 4.56,
+   "text": "that blows my mind that I\nwas able to dramatically"
+  },
+  {
+   "start": 849.45,
+   "duration": 3.27,
+   "text": "alter the course of of my life just by,"
+  },
+  {
+   "start": 852.72,
+   "duration": 2.19,
+   "text": "you know, five weeks of being intentional"
+  },
+  {
+   "start": 854.91,
+   "duration": 1.56,
+   "text": "with what I was putting in my body."
+  },
+  {
+   "start": 856.47,
+   "duration": 1.2,
+   "text": "- This was what blew my mind."
+  },
+  {
+   "start": 857.67,
+   "duration": 1.86,
+   "text": "I wasn't sure if I was\ngonna see any improvements,"
+  },
+  {
+   "start": 859.53,
+   "duration": 2.46,
+   "text": "and I feel like the\nimprovements were spectacular."
+  },
+  {
+   "start": 861.99,
+   "duration": 1.56,
+   "text": "The first result that I want to"
+  },
+  {
+   "start": 863.55,
+   "duration": 2.19,
+   "text": "talk about is how people felt,"
+  },
+  {
+   "start": 865.74,
+   "duration": 1.38,
+   "text": "because that's something that's really"
+  },
+  {
+   "start": 867.12,
+   "duration": 1.95,
+   "text": "important to everyone, is how they feel."
+  },
+  {
+   "start": 869.07,
+   "duration": 2.16,
+   "text": "And almost everyone in the class"
+  },
+  {
+   "start": 871.23,
+   "duration": 1.44,
+   "text": "came up to me and said that they felt"
+  },
+  {
+   "start": 872.67,
+   "duration": 1.59,
+   "text": "some sort of improvement in their life,"
+  },
+  {
+   "start": 874.26,
+   "duration": 1.44,
+   "text": "whether it was more energy,"
+  },
+  {
+   "start": 875.7,
+   "duration": 2.1,
+   "text": "less achiness, less swelling."
+  },
+  {
+   "start": 877.8,
+   "duration": 2.94,
+   "text": "And that matters a lot to\npeople who are athletic."
+  },
+  {
+   "start": 880.74,
+   "duration": 2.22,
+   "text": "- I do feel a lot better in my body,"
+  },
+  {
+   "start": 882.96,
+   "duration": 1.8,
+   "text": "and I just have a lot more energy"
+  },
+  {
+   "start": 884.76,
+   "duration": 2.85,
+   "text": "to push myself in my workout."
+  },
+  {
+   "start": 887.61,
+   "duration": 1.83,
+   "text": "It's hard 'cause I don't\nhave strict numbers of like,"
+  },
+  {
+   "start": 889.44,
+   "duration": 0.96,
+   "text": "oh, I'm lifting heavier,"
+  },
+  {
+   "start": 890.4,
+   "duration": 3.12,
+   "text": "'cause a lot of the athleticism\nI do is more low impact."
+  },
+  {
+   "start": 893.52,
+   "duration": 1.86,
+   "text": "I like to do yoga and Pilates,"
+  },
+  {
+   "start": 895.38,
+   "duration": 2.13,
+   "text": "and that's not necessarily\nperformance based,"
+  },
+  {
+   "start": 897.51,
+   "duration": 2.37,
+   "text": "but I feel a lot better in\nmy movements and in my body,"
+  },
+  {
+   "start": 899.88,
+   "duration": 1.26,
+   "text": "and it feels a lot stronger."
+  },
+  {
+   "start": 901.14,
+   "duration": 2.4,
+   "text": "And I get that's not\nsuper quantitative, but."
+  },
+  {
+   "start": 903.54,
+   "duration": 1.47,
+   "text": "- Even though I've been doing CrossFit,"
+  },
+  {
+   "start": 905.01,
+   "duration": 2.04,
+   "text": "I've done CrossFit for 12 years,"
+  },
+  {
+   "start": 907.05,
+   "duration": 2.43,
+   "text": "pretty consistent mountain biker,"
+  },
+  {
+   "start": 909.48,
+   "duration": 1.56,
+   "text": "road bike, things like that,"
+  },
+  {
+   "start": 911.04,
+   "duration": 1.14,
+   "text": "my cholesterol's been high."
+  },
+  {
+   "start": 912.18,
+   "duration": 2.94,
+   "text": "So when I started this program, my LDLs,"
+  },
+  {
+   "start": 915.12,
+   "duration": 1.71,
+   "text": "which we were most concerned about, right,"
+  },
+  {
+   "start": 916.83,
+   "duration": 2.61,
+   "text": "were 108."
+  },
+  {
+   "start": 919.44,
+   "duration": 2.85,
+   "text": "When I finish this program,\nthey dropped down to 57,"
+  },
+  {
+   "start": 922.29,
+   "duration": 1.29,
+   "text": "which most people can't achieve"
+  },
+  {
+   "start": 923.58,
+   "duration": 1.95,
+   "text": "something like that with medication."
+  },
+  {
+   "start": 925.53,
+   "duration": 2.34,
+   "text": "I also just felt like I had more energy."
+  },
+  {
+   "start": 927.87,
+   "duration": 2.19,
+   "text": "I get sleepy pretty easily."
+  },
+  {
+   "start": 930.06,
+   "duration": 2.34,
+   "text": "But even if I have not\nenough sleep at night,"
+  },
+  {
+   "start": 932.4,
+   "duration": 1.41,
+   "text": "which I'm not always great with,"
+  },
+  {
+   "start": 933.81,
+   "duration": 1.8,
+   "text": "I still feel like I'm\nnot getting the like,"
+  },
+  {
+   "start": 935.61,
+   "duration": 1.8,
+   "text": "oh, I'm so sleepy."
+  },
+  {
+   "start": 937.41,
+   "duration": 1.89,
+   "text": "Like I had a lot more energy."
+  },
+  {
+   "start": 939.3,
+   "duration": 3.45,
+   "text": "I ski, and I was having like,"
+  },
+  {
+   "start": 942.75,
+   "duration": 2.55,
+   "text": "especially joint pain in my left knee."
+  },
+  {
+   "start": 945.3,
+   "duration": 2.06,
+   "text": "But once I started changing the way I ate,"
+  },
+  {
+   "start": 947.36,
+   "duration": 2.29,
+   "text": "I don't have joint pain anymore. Really!"
+  },
+  {
+   "start": 949.65,
+   "duration": 1.29,
+   "text": "I don't have the knee pain."
+  },
+  {
+   "start": 950.94,
+   "duration": 1.5,
+   "text": "- So this skiing season,\nyou were just like going?"
+  },
+  {
+   "start": 952.44,
+   "duration": 0.83,
+   "text": "- Oh yeah."
+  },
+  {
+   "start": 953.27,
+   "duration": 0.91,
+   "text": "It was just like, oh,"
+  },
+  {
+   "start": 954.18,
+   "duration": 1.74,
+   "text": "I'm not coming home and\nmy knee's not swollen,"
+  },
+  {
+   "start": 955.92,
+   "duration": 2.4,
+   "text": "which I thought was a\nwhole different thing."
+  },
+  {
+   "start": 958.32,
+   "duration": 3.18,
+   "text": "- I found that over 50%\nof people had cholesterol"
+  },
+  {
+   "start": 961.5,
+   "duration": 2.13,
+   "text": "that was above what's considered healthy."
+  },
+  {
+   "start": 963.63,
+   "duration": 2.82,
+   "text": "Specifically we're talking\nabout LDL cholesterol."
+  },
+  {
+   "start": 966.45,
+   "duration": 3.78,
+   "text": "Your LDL cholesterol is an\nindicator of all-cause mortality."
+  },
+  {
+   "start": 970.23,
+   "duration": 2.94,
+   "text": "It can be an indicator\nof having heart disease"
+  },
+  {
+   "start": 973.17,
+   "duration": 1.77,
+   "text": "and even things like dementia."
+  },
+  {
+   "start": 974.94,
+   "duration": 1.05,
+   "text": "- I know."
+  },
+  {
+   "start": 975.99,
+   "duration": 3.12,
+   "text": "The mention of LDL ignites\na firestorm on the internet,"
+  },
+  {
+   "start": 979.11,
+   "duration": 2.64,
+   "text": "with bestselling books saying it's a myth."
+  },
+  {
+   "start": 981.75,
+   "duration": 1.8,
+   "text": "There is no doubt that heart disease"
+  },
+  {
+   "start": 983.55,
+   "duration": 1.62,
+   "text": "has many other risk factors,"
+  },
+  {
+   "start": 985.17,
+   "duration": 3.12,
+   "text": "such as high blood pressure,\nhigh fasting glucose,"
+  },
+  {
+   "start": 988.29,
+   "duration": 1.56,
+   "text": "waist size, fitness,"
+  },
+  {
+   "start": 989.85,
+   "duration": 2.13,
+   "text": "triglycerides, et cetera."
+  },
+  {
+   "start": 991.98,
+   "duration": 2.82,
+   "text": "But notice that LDL is trending with those"
+  },
+  {
+   "start": 994.8,
+   "duration": 3.39,
+   "text": "other risk factors in this\ngroup as their health improves."
+  },
+  {
+   "start": 998.19,
+   "duration": 2.4,
+   "text": "And consider the source\nof the controversy."
+  },
+  {
+   "start": 1000.59,
+   "duration": 1.98,
+   "text": "For example, Jonny Bowden,"
+  },
+  {
+   "start": 1002.57,
+   "duration": 2.52,
+   "text": "the lead author of \"The\nCholesterol Myth\" book,"
+  },
+  {
+   "start": 1005.09,
+   "duration": 2.79,
+   "text": "got his PhD in holistic nutrition from"
+  },
+  {
+   "start": 1007.88,
+   "duration": 2.13,
+   "text": "Clayton College of Natural Health,"
+  },
+  {
+   "start": 1010.01,
+   "duration": 2.1,
+   "text": "a non-accredited distance learning"
+  },
+  {
+   "start": 1012.11,
+   "duration": 2.94,
+   "text": "school that closed in 2011."
+  },
+  {
+   "start": 1015.05,
+   "duration": 2.58,
+   "text": "He is not a research scientist."
+  },
+  {
+   "start": 1017.63,
+   "duration": 3.3,
+   "text": "The most reliable data comes\nfrom research scientists"
+  },
+  {
+   "start": 1020.93,
+   "duration": 3.93,
+   "text": "who actually conduct\nlarge long-term studies,"
+  },
+  {
+   "start": 1024.86,
+   "duration": 1.95,
+   "text": "and who are trained in how to determine"
+  },
+  {
+   "start": 1026.81,
+   "duration": 2.49,
+   "text": "cause from imperfect data."
+  },
+  {
+   "start": 1029.3,
+   "duration": 2.07,
+   "text": "All data are imperfect."
+  },
+  {
+   "start": 1031.37,
+   "duration": 1.77,
+   "text": "Doctors are my heroes,"
+  },
+  {
+   "start": 1033.14,
+   "duration": 3.3,
+   "text": "and they have guessed right\nfive times in emergency rooms"
+  },
+  {
+   "start": 1036.44,
+   "duration": 1.89,
+   "text": "and brought me back from the dead,"
+  },
+  {
+   "start": 1038.33,
+   "duration": 1.74,
+   "text": "like the time my appendix burst out"
+  },
+  {
+   "start": 1040.07,
+   "duration": 2.43,
+   "text": "in the middle of nowhere when I was 27."
+  },
+  {
+   "start": 1042.5,
+   "duration": 2.25,
+   "text": "But doctors are not research scientists,"
+  },
+  {
+   "start": 1044.75,
+   "duration": 3.21,
+   "text": "and they're not trained in the\nscience of causal inference,"
+  },
+  {
+   "start": 1047.96,
+   "duration": 3.81,
+   "text": "which takes years of graduate\nschool to fully understand."
+  },
+  {
+   "start": 1051.77,
+   "duration": 1.95,
+   "text": "That is why for every doctor who"
+  },
+  {
+   "start": 1053.72,
+   "duration": 2.1,
+   "text": "believes their diet is the one,"
+  },
+  {
+   "start": 1055.82,
+   "duration": 2.49,
+   "text": "there is another who\nbelieves the opposite."
+  },
+  {
+   "start": 1058.31,
+   "duration": 2.55,
+   "text": "And that is why we interview scientists"
+  },
+  {
+   "start": 1060.86,
+   "duration": 3.63,
+   "text": "who actually conduct rigorous\nstudies on this channel."
+  },
+  {
+   "start": 1064.49,
+   "duration": 3.66,
+   "text": "For them, there is almost\nno LDL controversy."
+  },
+  {
+   "start": 1068.15,
+   "duration": 3.66,
+   "text": "So where did LDL end up\nwith Miguel's gym group?"
+  },
+  {
+   "start": 1071.81,
+   "duration": 4.53,
+   "text": "- At the beginning of class,\n14 people had high cholesterol."
+  },
+  {
+   "start": 1076.34,
+   "duration": 3.9,
+   "text": "By the end of class, only six\npeople had high cholesterol."
+  },
+  {
+   "start": 1080.24,
+   "duration": 2.85,
+   "text": "And of those six, almost\neverybody was getting pretty"
+  },
+  {
+   "start": 1083.09,
+   "duration": 2.19,
+   "text": "close to having normal\nlevels of cholesterol."
+  },
+  {
+   "start": 1085.28,
+   "duration": 3.57,
+   "text": "The next result that I want to\ntalk about is blood glucose."
+  },
+  {
+   "start": 1088.85,
+   "duration": 1.36,
+   "text": "I have a hard time saying glucose."
+  },
+  {
+   "start": 1090.21,
+   "duration": 1.79,
+   "text": "- [Michelle] Yeah, glucose is weird word."
+  },
+  {
+   "start": 1092.0,
+   "duration": 1.08,
+   "text": "Glucose, glucose,"
+  },
+  {
+   "start": 1093.08,
+   "duration": 0.83,
+   "text": "glucose."
+  },
+  {
+   "start": 1093.91,
+   "duration": 0.83,
+   "text": "- Glucose, glucose,"
+  },
+  {
+   "start": 1094.74,
+   "duration": 1.04,
+   "text": "glucose, okay."
+  },
+  {
+   "start": 1095.78,
+   "duration": 4.44,
+   "text": "So we started out with five\npeople with high blood sugar."
+  },
+  {
+   "start": 1100.22,
+   "duration": 3.6,
+   "text": "At the end of class, no\none had high blood sugar."
+  },
+  {
+   "start": 1103.82,
+   "duration": 1.68,
+   "text": "And that's the power of making"
+  },
+  {
+   "start": 1105.5,
+   "duration": 1.74,
+   "text": "the right changes to your diet."
+  },
+  {
+   "start": 1107.24,
+   "duration": 2.4,
+   "text": "And these don't have\nto be extreme changes."
+  },
+  {
+   "start": 1109.64,
+   "duration": 2.82,
+   "text": "We also measured\neveryone's blood pressure."
+  },
+  {
+   "start": 1112.46,
+   "duration": 2.43,
+   "text": "At the beginning of the five week course,"
+  },
+  {
+   "start": 1114.89,
+   "duration": 3.15,
+   "text": "six people were in the\nhypertensive category."
+  },
+  {
+   "start": 1118.04,
+   "duration": 2.07,
+   "text": "At the end of class, only one person"
+  },
+  {
+   "start": 1120.11,
+   "duration": 1.41,
+   "text": "was in the hypertensive category,"
+  },
+  {
+   "start": 1121.52,
+   "duration": 1.29,
+   "text": "and they were on the edge."
+  },
+  {
+   "start": 1122.81,
+   "duration": 2.88,
+   "text": "They almost made it to the\nnon-hypertensive category."
+  },
+  {
+   "start": 1125.69,
+   "duration": 3.42,
+   "text": "The last metric that\nwe measured was weight."
+  },
+  {
+   "start": 1129.11,
+   "duration": 2.04,
+   "text": "And weight is an interesting one,"
+  },
+  {
+   "start": 1131.15,
+   "duration": 1.65,
+   "text": "because that's usually the first thing"
+  },
+  {
+   "start": 1132.8,
+   "duration": 2.07,
+   "text": "that people think about when\nit comes to their health."
+  },
+  {
+   "start": 1134.87,
+   "duration": 2.49,
+   "text": "People were really\nhyper-focused on their weight,"
+  },
+  {
+   "start": 1137.36,
+   "duration": 2.25,
+   "text": "and we wanted to get their\nfocus off the weight."
+  },
+  {
+   "start": 1139.61,
+   "duration": 2.01,
+   "text": "We wanted to have them focus on"
+  },
+  {
+   "start": 1141.62,
+   "duration": 2.19,
+   "text": "the metrics that they couldn't see."
+  },
+  {
+   "start": 1143.81,
+   "duration": 3.93,
+   "text": "But it was really important I\nthink to measure the weight,"
+  },
+  {
+   "start": 1147.74,
+   "duration": 2.85,
+   "text": "because people wanted it so\nmuch that we could show them"
+  },
+  {
+   "start": 1150.59,
+   "duration": 2.01,
+   "text": "how their weight changed over the class."
+  },
+  {
+   "start": 1152.6,
+   "duration": 1.77,
+   "text": "And on average, we saw that people"
+  },
+  {
+   "start": 1154.37,
+   "duration": 2.88,
+   "text": "lost just under a pound per week,"
+  },
+  {
+   "start": 1157.25,
+   "duration": 1.86,
+   "text": "and that is right in line with where"
+  },
+  {
+   "start": 1159.11,
+   "duration": 2.61,
+   "text": "you want to see a healthy weight loss."
+  },
+  {
+   "start": 1161.72,
+   "duration": 2.04,
+   "text": "I really wanna stop talking about weight"
+  },
+  {
+   "start": 1163.76,
+   "duration": 2.94,
+   "text": "because this class was\nabout overall health."
+  },
+  {
+   "start": 1166.7,
+   "duration": 2.7,
+   "text": "And what's great is\nthat we have enough data"
+  },
+  {
+   "start": 1169.4,
+   "duration": 2.64,
+   "text": "that we can calculate somebody's\nrisk of a heart attack,"
+  },
+  {
+   "start": 1172.04,
+   "duration": 3.48,
+   "text": "or stroke, or other form\nof cardiovascular event,"
+  },
+  {
+   "start": 1175.52,
+   "duration": 2.13,
+   "text": "and we can do that with everybody's data"
+  },
+  {
+   "start": 1177.65,
+   "duration": 2.52,
+   "text": "from the beginning of class versus"
+  },
+  {
+   "start": 1180.17,
+   "duration": 2.58,
+   "text": "the end of that five week period."
+  },
+  {
+   "start": 1182.75,
+   "duration": 3.51,
+   "text": "And what is amazing is that\nover that five week period,"
+  },
+  {
+   "start": 1186.26,
+   "duration": 3.57,
+   "text": "we dropped everybody's risk\nof having one of those events,"
+  },
+  {
+   "start": 1189.83,
+   "duration": 3.12,
+   "text": "that we can be pretty sure\nthat we have prevented"
+  },
+  {
+   "start": 1192.95,
+   "duration": 2.22,
+   "text": "one heart attack or one stroke."
+  },
+  {
+   "start": 1195.17,
+   "duration": 2.91,
+   "text": "And to me, that's really incredible."
+  },
+  {
+   "start": 1198.08,
+   "duration": 1.62,
+   "text": "That's what this is all about,"
+  },
+  {
+   "start": 1199.7,
+   "duration": 4.38,
+   "text": "because I can't think of a\nmore scary hospital visit"
+  },
+  {
+   "start": 1204.08,
+   "duration": 2.01,
+   "text": "than to take a loved one to the hospital"
+  },
+  {
+   "start": 1206.09,
+   "duration": 1.56,
+   "text": "because of a heart attack or stroke."
+  },
+  {
+   "start": 1207.65,
+   "duration": 1.44,
+   "text": "And some of those are fatal,"
+  },
+  {
+   "start": 1209.09,
+   "duration": 4.14,
+   "text": "and some of them are at\nleast very debilitating."
+  },
+  {
+   "start": 1213.23,
+   "duration": 1.74,
+   "text": "The fact that we probably prevented"
+  },
+  {
+   "start": 1214.97,
+   "duration": 2.31,
+   "text": "one of those meant so much to me."
+  },
+  {
+   "start": 1217.28,
+   "duration": 1.8,
+   "text": "And I think it means a lot to the class,"
+  },
+  {
+   "start": 1219.08,
+   "duration": 3.03,
+   "text": "because we all looked around\nat the class at the end,"
+  },
+  {
+   "start": 1222.11,
+   "duration": 1.95,
+   "text": "and I had everybody think which one of"
+  },
+  {
+   "start": 1224.06,
+   "duration": 1.86,
+   "text": "these people that we're surrounded by,"
+  },
+  {
+   "start": 1225.92,
+   "duration": 2.61,
+   "text": "which one of our friends here was the one"
+  },
+  {
+   "start": 1228.53,
+   "duration": 3.54,
+   "text": "that we just prevented to\nhave a heart attack or stroke."
+  },
+  {
+   "start": 1232.07,
+   "duration": 1.65,
+   "text": "And to me, that really hit home,"
+  },
+  {
+   "start": 1233.72,
+   "duration": 1.41,
+   "text": "because I care about every single"
+  },
+  {
+   "start": 1235.13,
+   "duration": 1.7,
+   "text": "one of these people in this class."
+  },
+  {
+   "start": 1240.5,
+   "duration": 4.74,
+   "text": "So this video has really become\na lot more personal to me."
+  },
+  {
+   "start": 1246.86,
+   "duration": 1.44,
+   "text": "As you may have noticed,"
+  },
+  {
+   "start": 1248.3,
+   "duration": 4.53,
+   "text": "I got a haircut because\nI was at a funeral."
+  },
+  {
+   "start": 1255.65,
+   "duration": 1.32,
+   "text": "The funeral was my dad."
+  },
+  {
+   "start": 1258.68,
+   "duration": 0.83,
+   "text": "And you know,"
+  },
+  {
+   "start": 1260.81,
+   "duration": 3.51,
+   "text": "he died of complications from\na surgery from diverticulitis,"
+  },
+  {
+   "start": 1264.32,
+   "duration": 3.99,
+   "text": "and diverticulitis,\nespecially in his case,"
+  },
+  {
+   "start": 1268.31,
+   "duration": 2.34,
+   "text": "was caused from poor diet."
+  },
+  {
+   "start": 1273.68,
+   "duration": 1.74,
+   "text": "I wasn't expecting this."
+  },
+  {
+   "start": 1275.42,
+   "duration": 3.75,
+   "text": "And losing a loved one is\ndramatic, it's difficult."
+  },
+  {
+   "start": 1281.66,
+   "duration": 4.08,
+   "text": "And this is why eating a\nhealthy diet is so important."
+  },
+  {
+   "start": 1285.74,
+   "duration": 2.22,
+   "text": "This is why I did this class."
+  },
+  {
+   "start": 1287.96,
+   "duration": 1.14,
+   "text": "So hopefully we can,"
+  },
+  {
+   "start": 1292.46,
+   "duration": 1.98,
+   "text": "hopefully we can save some lives here."
+  },
+  {
+   "start": 1294.44,
+   "duration": 1.5,
+   "text": "That's why this matters."
+  },
+  {
+   "start": 1299.33,
+   "duration": 1.8,
+   "text": "- I asked Miguel to record that,"
+  },
+  {
+   "start": 1301.13,
+   "duration": 4.02,
+   "text": "and it wasn't easy because his\ndad died just two weeks ago,"
+  },
+  {
+   "start": 1305.15,
+   "duration": 2.34,
+   "text": "suddenly, way too young."
+  },
+  {
+   "start": 1307.49,
+   "duration": 1.44,
+   "text": "I have to hand it to Miguel."
+  },
+  {
+   "start": 1308.93,
+   "duration": 1.98,
+   "text": "He proved me wrong with this class."
+  },
+  {
+   "start": 1310.91,
+   "duration": 1.5,
+   "text": "Way wrong."
+  },
+  {
+   "start": 1312.41,
+   "duration": 4.59,
+   "text": "A simple Mediterranean diet\ncan make an amazing difference,"
+  },
+  {
+   "start": 1317.0,
+   "duration": 2.34,
+   "text": "even among slender, fit people."
+  },
+  {
+   "start": 1319.34,
+   "duration": 1.62,
+   "text": "I should not have been shocked,"
+  },
+  {
+   "start": 1320.96,
+   "duration": 2.82,
+   "text": "because we have been\nreporting that countries"
+  },
+  {
+   "start": 1323.78,
+   "duration": 2.58,
+   "text": "which teach the\nMediterranean diet in schools"
+  },
+  {
+   "start": 1326.36,
+   "duration": 2.85,
+   "text": "have half the obesity rate of America,"
+  },
+  {
+   "start": 1329.21,
+   "duration": 2.58,
+   "text": "half the prescription drug consumption,"
+  },
+  {
+   "start": 1331.79,
+   "duration": 4.41,
+   "text": "half the healthcare costs,\nand live five years longer."
+  },
+  {
+   "start": 1336.2,
+   "duration": 0.96,
+   "text": "But in America,"
+  },
+  {
+   "start": 1337.16,
+   "duration": 3.36,
+   "text": "profiteering influencers\nconvinced Americans that"
+  },
+  {
+   "start": 1340.52,
+   "duration": 2.43,
+   "text": "the dietary guidelines Sweden invented,"
+  },
+  {
+   "start": 1342.95,
+   "duration": 2.73,
+   "text": "that worked so well there, are a scam."
+  },
+  {
+   "start": 1345.68,
+   "duration": 0.87,
+   "text": "But, they say,"
+  },
+  {
+   "start": 1346.55,
+   "duration": 2.73,
+   "text": "we can save ourselves by\nbuying their supplements"
+  },
+  {
+   "start": 1349.28,
+   "duration": 2.46,
+   "text": "and following their special diet."
+  },
+  {
+   "start": 1351.74,
+   "duration": 2.16,
+   "text": "Miguel's Mediterranean\npyramid is different"
+  },
+  {
+   "start": 1353.9,
+   "duration": 3.09,
+   "text": "and fascinating in at least one way."
+  },
+  {
+   "start": 1356.99,
+   "duration": 1.89,
+   "text": "The bottom of Miguel's pyramid lets you"
+  },
+  {
+   "start": 1358.88,
+   "duration": 1.98,
+   "text": "eat as much as you want of veggies,"
+  },
+  {
+   "start": 1360.86,
+   "duration": 0.83,
+   "text": "fruit, beans,"
+  },
+  {
+   "start": 1361.69,
+   "duration": 1.84,
+   "text": "whole grains, and mushrooms."
+  },
+  {
+   "start": 1363.53,
+   "duration": 2.1,
+   "text": "The words protein and carbohydrate"
+  },
+  {
+   "start": 1365.63,
+   "duration": 1.92,
+   "text": "do not appear on his pyramid."
+  },
+  {
+   "start": 1367.55,
+   "duration": 3.15,
+   "text": "It's simply focused on\nfood, like the guides"
+  },
+  {
+   "start": 1370.7,
+   "duration": 2.46,
+   "text": "in almost all of the healthiest countries."
+  },
+  {
+   "start": 1373.16,
+   "duration": 2.85,
+   "text": "Miguel doesn't even know\nhow much protein he consumes"
+  },
+  {
+   "start": 1376.01,
+   "duration": 2.4,
+   "text": "because he doesn't count\nit or think about it."
+  },
+  {
+   "start": 1378.41,
+   "duration": 1.8,
+   "text": "He simply eats food."
+  },
+  {
+   "start": 1380.21,
+   "duration": 2.25,
+   "text": "And if you want to eat only plants,"
+  },
+  {
+   "start": 1382.46,
+   "duration": 2.4,
+   "text": "just follow the lower two tiers."
+  },
+  {
+   "start": 1384.86,
+   "duration": 1.74,
+   "text": "That's what Miguel does."
+  },
+  {
+   "start": 1386.6,
+   "duration": 1.98,
+   "text": "I rarely mention products on our channel"
+  },
+  {
+   "start": 1388.58,
+   "duration": 2.07,
+   "text": "because we don't accept sponsorships,"
+  },
+  {
+   "start": 1390.65,
+   "duration": 2.16,
+   "text": "but sometimes I mention Ezekiel bread"
+  },
+  {
+   "start": 1392.81,
+   "duration": 2.79,
+   "text": "and wellbeing bars because I love them."
+  },
+  {
+   "start": 1395.6,
+   "duration": 2.7,
+   "text": "So I will mention that Miguel has designed"
+  },
+  {
+   "start": 1398.3,
+   "duration": 1.62,
+   "text": "an online version of his class,"
+  },
+  {
+   "start": 1399.92,
+   "duration": 2.13,
+   "text": "and I'll provide a link below."
+  },
+  {
+   "start": 1402.05,
+   "duration": 2.16,
+   "text": "I notice several doctors are referring"
+  },
+  {
+   "start": 1404.21,
+   "duration": 1.95,
+   "text": "their patients to this course."
+  },
+  {
+   "start": 1406.16,
+   "duration": 3.09,
+   "text": "Also Miguel asked me to\nclarify that not everyone"
+  },
+  {
+   "start": 1409.25,
+   "duration": 2.7,
+   "text": "who eats a very healthy\ndiet gets full remission"
+  },
+  {
+   "start": 1411.95,
+   "duration": 3.42,
+   "text": "of their Crohn's disease\nas he has apparently done."
+  },
+  {
+   "start": 1415.37,
+   "duration": 3.87,
+   "text": "Can you imagine if America\npromoted the simple timeless"
+  },
+  {
+   "start": 1419.24,
+   "duration": 3.42,
+   "text": "principles of Asian or\nMediterranean diets,"
+  },
+  {
+   "start": 1422.66,
+   "duration": 2.52,
+   "text": "as all the healthiest\ncountries in the world do"
+  },
+  {
+   "start": 1425.18,
+   "duration": 1.89,
+   "text": "with their dietary guidelines?"
+  },
+  {
+   "start": 1427.07,
+   "duration": 2.76,
+   "text": "I can hardly think of a\ngreater cause to fight for,"
+  },
+  {
+   "start": 1429.83,
+   "duration": 2.79,
+   "text": "and that's why I spend so much time"
+  },
+  {
+   "start": 1432.62,
+   "duration": 2.1,
+   "text": "and money making these videos."
+  },
+  {
+   "start": 1434.72,
+   "duration": 4.11,
+   "text": "And to the one country\nthat decided it's a scam"
+  },
+  {
+   "start": 1438.83,
+   "duration": 3.57,
+   "text": "and the scientists who\npromoted it are frauds,"
+  },
+  {
+   "start": 1442.4,
+   "duration": 1.62,
+   "text": "I have a simple question."
+  },
+  {
+   "start": 1444.02,
+   "duration": 2.04,
+   "text": "How is the health of your country?"
+  }
+ ]
+}

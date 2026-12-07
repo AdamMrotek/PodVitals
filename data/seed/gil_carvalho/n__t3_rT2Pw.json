@@ -1,0 +1,1783 @@
+{
+ "schema_version": 2,
+ "video_id": "n__t3_rT2Pw",
+ "creator_id": "gil_carvalho",
+ "url": "https://www.youtube.com/watch?v=n__t3_rT2Pw",
+ "title": "The Salt and Blood Pressure Story is Changing",
+ "published_at": "2026-09-24T18:00:21+00:00",
+ "duration_sec": 741,
+ "channel": {
+  "name": "Nutrition Made Simple!",
+  "id": "UCosmc75v-B2Dk7GWyEyFFMw",
+  "handle": "@NutritionMadeSimple",
+  "url": "https://www.youtube.com/channel/UCosmc75v-B2Dk7GWyEyFFMw"
+ },
+ "description": "Some of us respond differently to Salt. Scientists are finding out why.\n\nSubscribe for more free nutrition and health tips: https://bit.ly/2toMJ9u\n\nConnect with me:\nFacebook: https://www.facebook.com/DrGilCarvalho/\nTwitter: https://twitter.com/NutritionMadeS3\nIG:@gilcarvalho.md\nTT:@nutrition.made.simple\nAnimations: Even Topland @toplandmedia\n\nReferences:\nhttps://jamanetwork.com/journals/jama/fullarticle/2811931\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9728138/\nhttps://pubmed.ncbi.nlm.nih.gov/12975389/\nhttps://pubmed.ncbi.nlm.nih.gov/29253389/\nhttps://pubmed.ncbi.nlm.nih.gov/41716901/\n\nDisclaimer: The contents of this video are for informational purposes only and are not intended to be medical advice, diagnosis, or treatment, nor to replace medical care. The information presented herein is accurate and conforms to the available scientific evidence to the best of the author's knowledge as of the time of posting. Always seek the advice of your physician or other qualified health provider with any questions regarding any medical condition. Never disregard professional medical advice or delay seeking it because of information contained in Nutrition Made Simple!.\n\n#NutritionMadeSimple #GilCarvalho\n\n0:00 A surprising effect\n6:10 Startling Implications\n8:52 Neglected triggers for blood pressure",
+ "links": [
+  "https://bit.ly/2toMJ9u",
+  "https://www.facebook.com/DrGilCarvalho/",
+  "https://twitter.com/NutritionMadeS3",
+  "https://jamanetwork.com/journals/jama/fullarticle/2811931",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9728138/",
+  "https://pubmed.ncbi.nlm.nih.gov/12975389/",
+  "https://pubmed.ncbi.nlm.nih.gov/29253389/",
+  "https://pubmed.ncbi.nlm.nih.gov/41716901/"
+ ],
+ "study_links": [
+  "https://jamanetwork.com/journals/jama/fullarticle/2811931",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9728138/",
+  "https://pubmed.ncbi.nlm.nih.gov/12975389/",
+  "https://pubmed.ncbi.nlm.nih.gov/29253389/",
+  "https://pubmed.ncbi.nlm.nih.gov/41716901/"
+ ],
+ "chapters": [
+  {
+   "start_sec": 0,
+   "end_sec": 370,
+   "title": "A surprising effect"
+  },
+  {
+   "start_sec": 370,
+   "end_sec": 532,
+   "title": "Startling Implications"
+  },
+  {
+   "start_sec": 532,
+   "end_sec": 741,
+   "title": "Neglected triggers for blood pressure"
+  }
+ ],
+ "tags": [
+  "nutrition",
+  "diet",
+  "plant-based",
+  "vegan",
+  "vegetarian",
+  "health food",
+  "healthy diet",
+  "nutrition facts",
+  "healthy eating",
+  "high cholesterol",
+  "cholesterol foods",
+  "salt blood pressure",
+  "sodium blood pressure",
+  "blood pressure control",
+  "blood pressure monitor",
+  "blood pressure measurement",
+  "salt sodium"
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/n__t3_rT2Pw/maxresdefault.jpg",
+ "metadata_fetched_at": "2026-12-06T22:00:26+00:00",
+ "transcript": {
+  "language_code": "en",
+  "is_generated": true,
+  "fetched_at": "2026-12-06T19:32:25+00:00"
+ },
+ "snippets": [
+  {
+   "start": 0.0,
+   "duration": 4.12,
+   "text": "We've been told our whole lives that"
+  },
+  {
+   "start": 1.64,
+   "duration": 4.48,
+   "text": "salt raises your blood pressure. And if"
+  },
+  {
+   "start": 4.12,
+   "duration": 3.88,
+   "text": "you want to bring yours down, you have"
+  },
+  {
+   "start": 6.12,
+   "duration": 4.64,
+   "text": "to cut the salt. But science is evolving"
+  },
+  {
+   "start": 8.0,
+   "duration": 4.84,
+   "text": "fast on this and we now understand"
+  },
+  {
+   "start": 10.76,
+   "duration": 4.8,
+   "text": "there's a lot more to the story because"
+  },
+  {
+   "start": 12.84,
+   "duration": 5.4,
+   "text": "the recommendations worldwide are to"
+  },
+  {
+   "start": 15.56,
+   "duration": 3.76,
+   "text": "stay under a specific amount of salt in"
+  },
+  {
+   "start": 18.24,
+   "duration": 3.16,
+   "text": "the food."
+  },
+  {
+   "start": 19.32,
+   "duration": 4.28,
+   "text": "But does that apply equally to everyone?"
+  },
+  {
+   "start": 21.4,
+   "duration": 6.8,
+   "text": "Does that apply to you? To answer this"
+  },
+  {
+   "start": 23.6,
+   "duration": 6.68,
+   "text": "question, scientists took 213 people and"
+  },
+  {
+   "start": 28.2,
+   "duration": 4.52,
+   "text": "they put them on two different diets."
+  },
+  {
+   "start": 30.28,
+   "duration": 4.92,
+   "text": "High salt and low salt. So, what's high"
+  },
+  {
+   "start": 32.72,
+   "duration": 4.52,
+   "text": "salt and what's low salt? Just to give"
+  },
+  {
+   "start": 35.2,
+   "duration": 3.4,
+   "text": "you an idea, the recommendations"
+  },
+  {
+   "start": 37.24,
+   "duration": 4.44,
+   "text": "worldwide"
+  },
+  {
+   "start": 38.6,
+   "duration": 6.08,
+   "text": "are to try to stay under 2 g of sodium"
+  },
+  {
+   "start": 41.68,
+   "duration": 4.76,
+   "text": "daily. So, WHO, European organizations,"
+  },
+  {
+   "start": 44.68,
+   "duration": 4.72,
+   "text": "that's the cutoff. In the US, it's a"
+  },
+  {
+   "start": 46.44,
+   "duration": 5.36,
+   "text": "little different. Sometimes under 2.3,"
+  },
+  {
+   "start": 49.4,
+   "duration": 5.2,
+   "text": "some recommend the ideal range is under"
+  },
+  {
+   "start": 51.8,
+   "duration": 5.84,
+   "text": "1.5, but that's the general ballpark."
+  },
+  {
+   "start": 54.6,
+   "duration": 5.36,
+   "text": "Now, that's 2 g of sodium. Table salt,"
+  },
+  {
+   "start": 57.64,
+   "duration": 5.04,
+   "text": "the regular salt we use at the table,"
+  },
+  {
+   "start": 59.96,
+   "duration": 4.76,
+   "text": "roughly half of that is sodium. So, 2 g"
+  },
+  {
+   "start": 62.68,
+   "duration": 5.2,
+   "text": "of sodium would be about 5 g, give or"
+  },
+  {
+   "start": 64.72,
+   "duration": 6.36,
+   "text": "take, of salt, which is about a level"
+  },
+  {
+   "start": 67.88,
+   "duration": 4.68,
+   "text": "teaspoon. And that's total sodium daily,"
+  },
+  {
+   "start": 71.08,
+   "duration": 3.96,
+   "text": "right? Including the sodium that's"
+  },
+  {
+   "start": 72.56,
+   "duration": 5.16,
+   "text": "naturally present in foods and sodium"
+  },
+  {
+   "start": 75.04,
+   "duration": 5.44,
+   "text": "added total over the course of the day,"
+  },
+  {
+   "start": 77.72,
+   "duration": 5.08,
+   "text": "2 g. So, it's pretty low. So, that's"
+  },
+  {
+   "start": 80.48,
+   "duration": 4.8,
+   "text": "just to give us uh some reference. Now,"
+  },
+  {
+   "start": 82.8,
+   "duration": 4.28,
+   "text": "the investigators estimated the sodium"
+  },
+  {
+   "start": 85.28,
+   "duration": 4.12,
+   "text": "intake of the participants before the"
+  },
+  {
+   "start": 87.08,
+   "duration": 5.52,
+   "text": "trial on their usual diet"
+  },
+  {
+   "start": 89.4,
+   "duration": 5.96,
+   "text": "and it came down to about 4.5 g a day."
+  },
+  {
+   "start": 92.6,
+   "duration": 5.0,
+   "text": "So, about twice those recommendations at"
+  },
+  {
+   "start": 95.36,
+   "duration": 4.64,
+   "text": "cap given by the WHO and other"
+  },
+  {
+   "start": 97.6,
+   "duration": 5.32,
+   "text": "organizations. And then on the two diets"
+  },
+  {
+   "start": 100.0,
+   "duration": 6.48,
+   "text": "of the trial, the low sodium diet, they"
+  },
+  {
+   "start": 102.92,
+   "duration": 5.72,
+   "text": "ended up eating about 1.3 g of sodium a"
+  },
+  {
+   "start": 106.48,
+   "duration": 5.84,
+   "text": "day. The investigators actually wanted"
+  },
+  {
+   "start": 108.64,
+   "duration": 4.92,
+   "text": "to shoot for 0.5, for half a gram daily,"
+  },
+  {
+   "start": 112.32,
+   "duration": 3.44,
+   "text": "but they couldn't get the participants"
+  },
+  {
+   "start": 113.56,
+   "duration": 4.12,
+   "text": "to cut back so much. So, at the end they"
+  },
+  {
+   "start": 115.76,
+   "duration": 5.0,
+   "text": "ended up eating about 1.3. And on the"
+  },
+  {
+   "start": 117.68,
+   "duration": 4.8,
+   "text": "high salt diet, it was about 5 g a day"
+  },
+  {
+   "start": 120.76,
+   "duration": 4.04,
+   "text": "of sodium. So, big difference between"
+  },
+  {
+   "start": 122.48,
+   "duration": 4.84,
+   "text": "the diets, about a threefold difference"
+  },
+  {
+   "start": 124.8,
+   "duration": 4.32,
+   "text": "give or take. And interestingly, these"
+  },
+  {
+   "start": 127.32,
+   "duration": 4.36,
+   "text": "two levels of intake from the trial,"
+  },
+  {
+   "start": 129.12,
+   "duration": 5.16,
+   "text": "they do cross the guidelines. So, one is"
+  },
+  {
+   "start": 131.68,
+   "duration": 4.36,
+   "text": "lower and one is a lot higher. So, this"
+  },
+  {
+   "start": 134.28,
+   "duration": 3.6,
+   "text": "should be a really good test of the"
+  },
+  {
+   "start": 136.04,
+   "duration": 4.16,
+   "text": "value of this cutoff used in the"
+  },
+  {
+   "start": 137.88,
+   "duration": 4.36,
+   "text": "guidelines. So, this is the average of"
+  },
+  {
+   "start": 140.2,
+   "duration": 4.48,
+   "text": "all the participants. This is what they"
+  },
+  {
+   "start": 142.24,
+   "duration": 5.04,
+   "text": "reported. So, they start at baseline,"
+  },
+  {
+   "start": 144.68,
+   "duration": 5.64,
+   "text": "their regular diet, and then they go on"
+  },
+  {
+   "start": 147.28,
+   "duration": 4.84,
+   "text": "to the study diets, high salt and low"
+  },
+  {
+   "start": 150.32,
+   "duration": 3.96,
+   "text": "salt for about a week, and then measure"
+  },
+  {
+   "start": 152.12,
+   "duration": 3.6,
+   "text": "the blood pressure before and after. And"
+  },
+  {
+   "start": 154.28,
+   "duration": 4.84,
+   "text": "what they report is that the blood"
+  },
+  {
+   "start": 155.72,
+   "duration": 5.48,
+   "text": "pressure was higher average on the high"
+  },
+  {
+   "start": 159.12,
+   "duration": 4.92,
+   "text": "salt diet, about an eight-point"
+  },
+  {
+   "start": 161.2,
+   "duration": 4.84,
+   "text": "difference, 8 mm mercury, which is in"
+  },
+  {
+   "start": 164.04,
+   "duration": 3.76,
+   "text": "the range of some common blood"
+  },
+  {
+   "start": 166.04,
+   "duration": 3.28,
+   "text": "pressure-lowering medications. So, it's"
+  },
+  {
+   "start": 167.8,
+   "duration": 4.28,
+   "text": "a substantial difference. So, this is"
+  },
+  {
+   "start": 169.32,
+   "duration": 4.36,
+   "text": "for systolic blood pressure, the top"
+  },
+  {
+   "start": 172.08,
+   "duration": 3.68,
+   "text": "value on your reading. Then they"
+  },
+  {
+   "start": 173.68,
+   "duration": 3.84,
+   "text": "switched everybody to the other diet."
+  },
+  {
+   "start": 175.76,
+   "duration": 3.68,
+   "text": "So, this is called a crossover trial."
+  },
+  {
+   "start": 177.52,
+   "duration": 3.16,
+   "text": "Everybody goes on both diets. So, the"
+  },
+  {
+   "start": 179.44,
+   "duration": 3.16,
+   "text": "guys that were in the high salt diet go"
+  },
+  {
+   "start": 180.68,
+   "duration": 3.56,
+   "text": "on low salt and vice versa. And the"
+  },
+  {
+   "start": 182.6,
+   "duration": 3.64,
+   "text": "difference was a little smaller, but"
+  },
+  {
+   "start": 184.24,
+   "duration": 4.24,
+   "text": "overall same general direction of"
+  },
+  {
+   "start": 186.24,
+   "duration": 4.2,
+   "text": "effect. The folks on high salt had"
+  },
+  {
+   "start": 188.48,
+   "duration": 3.08,
+   "text": "higher blood pressure. Now, this is"
+  },
+  {
+   "start": 190.44,
+   "duration": 3.24,
+   "text": "where it gets interesting, because this"
+  },
+  {
+   "start": 191.56,
+   "duration": 4.08,
+   "text": "is the average of everyone. Now, let's"
+  },
+  {
+   "start": 193.68,
+   "duration": 4.36,
+   "text": "look at the results individually, per"
+  },
+  {
+   "start": 195.64,
+   "duration": 4.44,
+   "text": "person. Each of these bars is one"
+  },
+  {
+   "start": 198.04,
+   "duration": 4.0,
+   "text": "person, one individual participant. And"
+  },
+  {
+   "start": 200.08,
+   "duration": 5.0,
+   "text": "these are the results comparing low salt"
+  },
+  {
+   "start": 202.04,
+   "duration": 5.36,
+   "text": "to high salt. So, basically, the effect"
+  },
+  {
+   "start": 205.08,
+   "duration": 4.0,
+   "text": "of increasing salt in the diet by about"
+  },
+  {
+   "start": 207.4,
+   "duration": 3.68,
+   "text": "threefold, which is what they did in the"
+  },
+  {
+   "start": 209.08,
+   "duration": 3.72,
+   "text": "study. So, you see that some people saw"
+  },
+  {
+   "start": 211.08,
+   "duration": 4.4,
+   "text": "a massive increase in their blood"
+  },
+  {
+   "start": 212.8,
+   "duration": 4.28,
+   "text": "pressure, close to 50 points, which is"
+  },
+  {
+   "start": 215.48,
+   "duration": 4.28,
+   "text": "gigantic."
+  },
+  {
+   "start": 217.08,
+   "duration": 5.08,
+   "text": "Vast majority were much lower than that."
+  },
+  {
+   "start": 219.76,
+   "duration": 4.4,
+   "text": "Some around 20 points, many around 10"
+  },
+  {
+   "start": 222.16,
+   "duration": 3.96,
+   "text": "points. But look at this other side over"
+  },
+  {
+   "start": 224.16,
+   "duration": 4.2,
+   "text": "here. There were a significant chunk of"
+  },
+  {
+   "start": 226.12,
+   "duration": 5.08,
+   "text": "people that saw their blood pressure"
+  },
+  {
+   "start": 228.36,
+   "duration": 6.32,
+   "text": "come down on high salt. Some of the most"
+  },
+  {
+   "start": 231.2,
+   "duration": 6.52,
+   "text": "extreme saw decrease of 30-40 points,"
+  },
+  {
+   "start": 234.68,
+   "duration": 3.76,
+   "text": "massive. The majority again are around"
+  },
+  {
+   "start": 237.72,
+   "duration": 3.04,
+   "text": "uh"
+  },
+  {
+   "start": 238.44,
+   "duration": 4.44,
+   "text": "10 points or so, a little 5-10 points."
+  },
+  {
+   "start": 240.76,
+   "duration": 3.96,
+   "text": "Now, this study had some limitations,"
+  },
+  {
+   "start": 242.88,
+   "duration": 3.76,
+   "text": "but this is not an isolated finding."
+  },
+  {
+   "start": 244.72,
+   "duration": 4.96,
+   "text": "Numerous studies have now done this,"
+  },
+  {
+   "start": 246.64,
+   "duration": 4.8,
+   "text": "broken down the results per participant,"
+  },
+  {
+   "start": 249.68,
+   "duration": 4.08,
+   "text": "and this is a pretty consistent finding."
+  },
+  {
+   "start": 251.44,
+   "duration": 3.8,
+   "text": "We see a huge spread, some people go up,"
+  },
+  {
+   "start": 253.76,
+   "duration": 2.84,
+   "text": "some people go down, and some people"
+  },
+  {
+   "start": 255.24,
+   "duration": 3.48,
+   "text": "don't see much of a difference. The"
+  },
+  {
+   "start": 256.6,
+   "duration": 4.2,
+   "text": "exact number of people that have this"
+  },
+  {
+   "start": 258.72,
+   "duration": 4.68,
+   "text": "paradoxical response where their blood"
+  },
+  {
+   "start": 260.8,
+   "duration": 5.12,
+   "text": "pressure actually improves on high salt,"
+  },
+  {
+   "start": 263.4,
+   "duration": 4.92,
+   "text": "the exact number varies. One analysis"
+  },
+  {
+   "start": 265.92,
+   "duration": 4.48,
+   "text": "estimates that it's about 15% of the"
+  },
+  {
+   "start": 268.32,
+   "duration": 3.68,
+   "text": "population. So, this has been seen and"
+  },
+  {
+   "start": 270.4,
+   "duration": 4.16,
+   "text": "reported so many times, it even has a"
+  },
+  {
+   "start": 272.0,
+   "duration": 4.24,
+   "text": "name, it's called inverse salt"
+  },
+  {
+   "start": 274.56,
+   "duration": 3.8,
+   "text": "sensitivity. So, if your blood pressure"
+  },
+  {
+   "start": 276.24,
+   "duration": 4.88,
+   "text": "goes up significantly on high salt,"
+  },
+  {
+   "start": 278.36,
+   "duration": 4.0,
+   "text": "that's called salt sensitivity. If you"
+  },
+  {
+   "start": 281.12,
+   "duration": 3.28,
+   "text": "don't see much of a change, that's"
+  },
+  {
+   "start": 282.36,
+   "duration": 4.92,
+   "text": "called salt insensitivity. And if it"
+  },
+  {
+   "start": 284.4,
+   "duration": 4.28,
+   "text": "comes down, it's called inverse salt"
+  },
+  {
+   "start": 287.28,
+   "duration": 3.68,
+   "text": "sensitivity. Next, we're going to talk"
+  },
+  {
+   "start": 288.68,
+   "duration": 3.32,
+   "text": "about some dynamited ways to lower blood"
+  },
+  {
+   "start": 290.96,
+   "duration": 3.0,
+   "text": "pressure"
+  },
+  {
+   "start": 292.0,
+   "duration": 4.12,
+   "text": "that are kind of neglected, that are not"
+  },
+  {
+   "start": 293.96,
+   "duration": 3.92,
+   "text": "talked about much, both for these folks,"
+  },
+  {
+   "start": 296.12,
+   "duration": 4.36,
+   "text": "particularly interesting for people with"
+  },
+  {
+   "start": 297.88,
+   "duration": 4.64,
+   "text": "inverse salt sensitivity, but also that"
+  },
+  {
+   "start": 300.48,
+   "duration": 3.4,
+   "text": "work in general."
+  },
+  {
+   "start": 302.52,
+   "duration": 4.12,
+   "text": "But first, I just want to point out a"
+  },
+  {
+   "start": 303.88,
+   "duration": 3.96,
+   "text": "caveat. This result, this heterogeneity"
+  },
+  {
+   "start": 306.64,
+   "duration": 3.64,
+   "text": "in some people"
+  },
+  {
+   "start": 307.84,
+   "duration": 5.16,
+   "text": "having this paradoxical response,"
+  },
+  {
+   "start": 310.28,
+   "duration": 4.6,
+   "text": "in all rigor, this could just be"
+  },
+  {
+   "start": 313.0,
+   "duration": 3.72,
+   "text": "variability. That you run the trial,"
+  },
+  {
+   "start": 314.88,
+   "duration": 4.36,
+   "text": "there's going to be a spread of results,"
+  },
+  {
+   "start": 316.72,
+   "duration": 4.0,
+   "text": "and if you test the same people again,"
+  },
+  {
+   "start": 319.24,
+   "duration": 4.32,
+   "text": "that those people are now going to go"
+  },
+  {
+   "start": 320.72,
+   "duration": 4.68,
+   "text": "up, so that they're not legit inverse"
+  },
+  {
+   "start": 323.56,
+   "duration": 2.8,
+   "text": "salt sensitivity. The real way to nail"
+  },
+  {
+   "start": 325.4,
+   "duration": 3.24,
+   "text": "this"
+  },
+  {
+   "start": 326.36,
+   "duration": 4.48,
+   "text": "is to run the trial twice, basically."
+  },
+  {
+   "start": 328.64,
+   "duration": 4.32,
+   "text": "You want to test the exact same people"
+  },
+  {
+   "start": 330.84,
+   "duration": 3.72,
+   "text": "twice on the same"
+  },
+  {
+   "start": 332.96,
+   "duration": 3.72,
+   "text": "exact diets, and you want to check that"
+  },
+  {
+   "start": 334.56,
+   "duration": 3.84,
+   "text": "the response is the same. Both times,"
+  },
+  {
+   "start": 336.68,
+   "duration": 3.72,
+   "text": "when you raise the salt, their blood"
+  },
+  {
+   "start": 338.4,
+   "duration": 4.56,
+   "text": "pressure drops. As far as I know, this"
+  },
+  {
+   "start": 340.4,
+   "duration": 5.56,
+   "text": "has not been done specifically for this"
+  },
+  {
+   "start": 342.96,
+   "duration": 4.8,
+   "text": "population of inverse salt sensitivity,"
+  },
+  {
+   "start": 345.96,
+   "duration": 3.76,
+   "text": "so it hasn't been"
+  },
+  {
+   "start": 347.76,
+   "duration": 3.4,
+   "text": "formally proven. I think it's very"
+  },
+  {
+   "start": 349.72,
+   "duration": 4.04,
+   "text": "likely that this is real, not just"
+  },
+  {
+   "start": 351.16,
+   "duration": 3.88,
+   "text": "because we see it over and over, but"
+  },
+  {
+   "start": 353.76,
+   "duration": 3.16,
+   "text": "they've even identified some of the"
+  },
+  {
+   "start": 355.04,
+   "duration": 3.84,
+   "text": "genetic differences in some studies"
+  },
+  {
+   "start": 356.92,
+   "duration": 4.24,
+   "text": "between these folks and those that have"
+  },
+  {
+   "start": 358.88,
+   "duration": 4.0,
+   "text": "a more typical response where the blood"
+  },
+  {
+   "start": 361.16,
+   "duration": 4.96,
+   "text": "pressure goes up with salt. So, I think"
+  },
+  {
+   "start": 362.88,
+   "duration": 5.56,
+   "text": "it's probably real, but for rigor, we"
+  },
+  {
+   "start": 366.12,
+   "duration": 4.4,
+   "text": "should state that. And if this is a real"
+  },
+  {
+   "start": 368.44,
+   "duration": 3.0,
+   "text": "phenomenon, think about the implications"
+  },
+  {
+   "start": 370.52,
+   "duration": 2.92,
+   "text": "because the guidelines, the"
+  },
+  {
+   "start": 371.44,
+   "duration": 4.4,
+   "text": "recommendations are the same for"
+  },
+  {
+   "start": 373.44,
+   "duration": 4.0,
+   "text": "everyone, but they could have a"
+  },
+  {
+   "start": 375.84,
+   "duration": 3.32,
+   "text": "monumentally different impact on"
+  },
+  {
+   "start": 377.44,
+   "duration": 3.32,
+   "text": "different people. It's true that most"
+  },
+  {
+   "start": 379.16,
+   "duration": 3.84,
+   "text": "people in that experiment saw their"
+  },
+  {
+   "start": 380.76,
+   "duration": 5.36,
+   "text": "blood pressure go up when they up the"
+  },
+  {
+   "start": 383.0,
+   "duration": 4.68,
+   "text": "salt. So, the average aligns with the"
+  },
+  {
+   "start": 386.12,
+   "duration": 3.52,
+   "text": "guidelines with the recommendations. And"
+  },
+  {
+   "start": 387.68,
+   "duration": 3.6,
+   "text": "it's true that a lot of people in our"
+  },
+  {
+   "start": 389.64,
+   "duration": 3.8,
+   "text": "society, a lot of Westerners and a lot"
+  },
+  {
+   "start": 391.28,
+   "duration": 3.72,
+   "text": "of non-Westerners as well, consume too"
+  },
+  {
+   "start": 393.44,
+   "duration": 3.4,
+   "text": "much sodium and would be better off"
+  },
+  {
+   "start": 395.0,
+   "duration": 3.28,
+   "text": "consuming less, right? That's all true"
+  },
+  {
+   "start": 396.84,
+   "duration": 2.88,
+   "text": "and in fact, that's my case. When I"
+  },
+  {
+   "start": 398.28,
+   "duration": 2.52,
+   "text": "reduce sodium, my blood pressure comes"
+  },
+  {
+   "start": 399.72,
+   "duration": 3.0,
+   "text": "down"
+  },
+  {
+   "start": 400.8,
+   "duration": 3.84,
+   "text": "10 points or more. But according to that"
+  },
+  {
+   "start": 402.72,
+   "duration": 4.72,
+   "text": "experiment, it's also true that for a"
+  },
+  {
+   "start": 404.64,
+   "duration": 4.36,
+   "text": "chunk of people, that doesn't apply. And"
+  },
+  {
+   "start": 407.44,
+   "duration": 3.28,
+   "text": "that's potentially millions of people."
+  },
+  {
+   "start": 409.0,
+   "duration": 4.16,
+   "text": "Now, of course, guidelines for millions"
+  },
+  {
+   "start": 410.72,
+   "duration": 4.76,
+   "text": "of people have to give you some general"
+  },
+  {
+   "start": 413.16,
+   "duration": 4.52,
+   "text": "direction that has to be aligned with"
+  },
+  {
+   "start": 415.48,
+   "duration": 4.92,
+   "text": "the average. So, that's understandable,"
+  },
+  {
+   "start": 417.68,
+   "duration": 5.04,
+   "text": "but at an individual level, do you care"
+  },
+  {
+   "start": 420.4,
+   "duration": 3.8,
+   "text": "what the average of the population is?"
+  },
+  {
+   "start": 422.72,
+   "duration": 3.32,
+   "text": "Not at all. You care what happens to"
+  },
+  {
+   "start": 424.2,
+   "duration": 3.64,
+   "text": "you. So, measuring your own blood"
+  },
+  {
+   "start": 426.04,
+   "duration": 4.56,
+   "text": "pressure, which is quick and painless"
+  },
+  {
+   "start": 427.84,
+   "duration": 4.08,
+   "text": "and non-invasive and playing with the"
+  },
+  {
+   "start": 430.6,
+   "duration": 2.88,
+   "text": "factors in the food and watching what"
+  },
+  {
+   "start": 431.92,
+   "duration": 3.08,
+   "text": "happens over time"
+  },
+  {
+   "start": 433.48,
+   "duration": 2.84,
+   "text": "is going to be much more informative for"
+  },
+  {
+   "start": 435.0,
+   "duration": 3.76,
+   "text": "you and your health"
+  },
+  {
+   "start": 436.32,
+   "duration": 4.28,
+   "text": "than going by these cutoffs that are the"
+  },
+  {
+   "start": 438.76,
+   "duration": 4.28,
+   "text": "average for everyone. Now, how does this"
+  },
+  {
+   "start": 440.6,
+   "duration": 4.84,
+   "text": "work? Why do some people seem to have"
+  },
+  {
+   "start": 443.04,
+   "duration": 4.4,
+   "text": "this paradoxical response?"
+  },
+  {
+   "start": 445.44,
+   "duration": 4.08,
+   "text": "The exact details are being worked out,"
+  },
+  {
+   "start": 447.44,
+   "duration": 5.04,
+   "text": "but one proposed mechanism is that when"
+  },
+  {
+   "start": 449.52,
+   "duration": 5.0,
+   "text": "most people cut salt, there's a specific"
+  },
+  {
+   "start": 452.48,
+   "duration": 3.16,
+   "text": "pathway called the renin-angiotensin"
+  },
+  {
+   "start": 454.52,
+   "duration": 4.0,
+   "text": "pathway"
+  },
+  {
+   "start": 455.64,
+   "duration": 5.12,
+   "text": "that signals to your kidney to hold on"
+  },
+  {
+   "start": 458.52,
+   "duration": 4.4,
+   "text": "to more sodium, to reabsorb that, to"
+  },
+  {
+   "start": 460.76,
+   "duration": 4.36,
+   "text": "pull that from the urine and basically"
+  },
+  {
+   "start": 462.92,
+   "duration": 3.68,
+   "text": "for your body to conserve more sodium."
+  },
+  {
+   "start": 465.12,
+   "duration": 3.16,
+   "text": "Basically, your body is sensing that"
+  },
+  {
+   "start": 466.6,
+   "duration": 4.08,
+   "text": "there's less sodium coming in through"
+  },
+  {
+   "start": 468.28,
+   "duration": 4.6,
+   "text": "the diet, and so it's compensating by"
+  },
+  {
+   "start": 470.68,
+   "duration": 4.12,
+   "text": "holding on to more of it. It's an"
+  },
+  {
+   "start": 472.88,
+   "duration": 4.64,
+   "text": "evolutionary mechanism. Now, in most"
+  },
+  {
+   "start": 474.8,
+   "duration": 5.28,
+   "text": "people, this compensation is incomplete,"
+  },
+  {
+   "start": 477.52,
+   "duration": 4.68,
+   "text": "especially over the long run, and so"
+  },
+  {
+   "start": 480.08,
+   "duration": 4.6,
+   "text": "blood pressure ends up going down if you"
+  },
+  {
+   "start": 482.2,
+   "duration": 4.2,
+   "text": "cut salt. But, the proposed idea here is"
+  },
+  {
+   "start": 484.68,
+   "duration": 4.48,
+   "text": "that in some individuals, their"
+  },
+  {
+   "start": 486.4,
+   "duration": 4.6,
+   "text": "compensatory mechanism is so effective"
+  },
+  {
+   "start": 489.16,
+   "duration": 3.96,
+   "text": "that they overshoot. Their body now"
+  },
+  {
+   "start": 491.0,
+   "duration": 4.16,
+   "text": "conserves so much sodium when they cut"
+  },
+  {
+   "start": 493.12,
+   "duration": 3.48,
+   "text": "salt that their blood pressure actually"
+  },
+  {
+   "start": 495.16,
+   "duration": 4.48,
+   "text": "goes up. Now, the million-dollar"
+  },
+  {
+   "start": 496.6,
+   "duration": 5.4,
+   "text": "question is, if you have inverse salt"
+  },
+  {
+   "start": 499.64,
+   "duration": 4.16,
+   "text": "sensitivity, should you just load up"
+  },
+  {
+   "start": 502.0,
+   "duration": 4.36,
+   "text": "with salt in the diet? There's very"
+  },
+  {
+   "start": 503.8,
+   "duration": 4.36,
+   "text": "little research on these folks to"
+  },
+  {
+   "start": 506.36,
+   "duration": 4.24,
+   "text": "understand the long-term"
+  },
+  {
+   "start": 508.16,
+   "duration": 5.12,
+   "text": "consequences of each choice. It's"
+  },
+  {
+   "start": 510.6,
+   "duration": 4.72,
+   "text": "probably true that these people don't"
+  },
+  {
+   "start": 513.28,
+   "duration": 4.04,
+   "text": "need to be as strict as everybody else,"
+  },
+  {
+   "start": 515.32,
+   "duration": 3.6,
+   "text": "but one thing to bear in mind"
+  },
+  {
+   "start": 517.32,
+   "duration": 3.76,
+   "text": "is that there are other consequences,"
+  },
+  {
+   "start": 518.92,
+   "duration": 4.4,
+   "text": "other conditions that are linked to"
+  },
+  {
+   "start": 521.08,
+   "duration": 4.28,
+   "text": "excessive salt intake beyond high blood"
+  },
+  {
+   "start": 523.32,
+   "duration": 4.76,
+   "text": "pressure and cardiovascular disease. For"
+  },
+  {
+   "start": 525.36,
+   "duration": 4.28,
+   "text": "example, the risk of stomach cancer goes"
+  },
+  {
+   "start": 528.08,
+   "duration": 4.52,
+   "text": "up as well. Okay, let's talk about some"
+  },
+  {
+   "start": 529.64,
+   "duration": 5.16,
+   "text": "key mechanisms to lower blood pressure"
+  },
+  {
+   "start": 532.6,
+   "duration": 4.44,
+   "text": "that are natural, that are usually not"
+  },
+  {
+   "start": 534.8,
+   "duration": 4.16,
+   "text": "talked about much because sodium and"
+  },
+  {
+   "start": 537.04,
+   "duration": 3.76,
+   "text": "salt is the main thing we hear about."
+  },
+  {
+   "start": 538.96,
+   "duration": 4.48,
+   "text": "So, let's go over the five main ones"
+  },
+  {
+   "start": 540.8,
+   "duration": 4.96,
+   "text": "real quick, and these work in general"
+  },
+  {
+   "start": 543.44,
+   "duration": 4.56,
+   "text": "for most people, but they're especially"
+  },
+  {
+   "start": 545.76,
+   "duration": 4.2,
+   "text": "interesting for people with inverse salt"
+  },
+  {
+   "start": 548.0,
+   "duration": 4.52,
+   "text": "sensitivity. So, one key nutrient when"
+  },
+  {
+   "start": 549.96,
+   "duration": 5.68,
+   "text": "it comes to blood pressure regulation is"
+  },
+  {
+   "start": 552.52,
+   "duration": 5.84,
+   "text": "magnesium. Magnesium supports nitric"
+  },
+  {
+   "start": 555.64,
+   "duration": 4.48,
+   "text": "oxide production in your endothelium,"
+  },
+  {
+   "start": 558.36,
+   "duration": 4.36,
+   "text": "that's the lining inside the arteries."
+  },
+  {
+   "start": 560.12,
+   "duration": 4.0,
+   "text": "So, that helps you relax your blood"
+  },
+  {
+   "start": 562.72,
+   "duration": 3.8,
+   "text": "vessels, and the blood pressure comes"
+  },
+  {
+   "start": 564.12,
+   "duration": 5.12,
+   "text": "down. And magnesium is present in a lot"
+  },
+  {
+   "start": 566.52,
+   "duration": 6.08,
+   "text": "of healthy foods, but it's very often"
+  },
+  {
+   "start": 569.24,
+   "duration": 6.04,
+   "text": "under-consumed in our society. The top"
+  },
+  {
+   "start": 572.6,
+   "duration": 4.68,
+   "text": "most concentrated food in magnesium is"
+  },
+  {
+   "start": 575.28,
+   "duration": 5.0,
+   "text": "actually pumpkin seeds, and then hemp"
+  },
+  {
+   "start": 577.28,
+   "duration": 5.2,
+   "text": "seeds and cacao powder are two of the"
+  },
+  {
+   "start": 580.28,
+   "duration": 4.96,
+   "text": "other really concentrated sources. Chia"
+  },
+  {
+   "start": 582.48,
+   "duration": 5.0,
+   "text": "seeds and black beans are other good"
+  },
+  {
+   "start": 585.24,
+   "duration": 4.12,
+   "text": "sources of magnesium as well. Okay, next"
+  },
+  {
+   "start": 587.48,
+   "duration": 4.4,
+   "text": "powerful trigger to regulate blood"
+  },
+  {
+   "start": 589.36,
+   "duration": 4.76,
+   "text": "pressure is potassium. Potassium has a"
+  },
+  {
+   "start": 591.88,
+   "duration": 5.2,
+   "text": "fascinating mechanism. It signals your"
+  },
+  {
+   "start": 594.12,
+   "duration": 5.6,
+   "text": "kidney to excrete, to get rid of more"
+  },
+  {
+   "start": 597.08,
+   "duration": 3.92,
+   "text": "sodium. So, this works in general for"
+  },
+  {
+   "start": 599.72,
+   "duration": 4.08,
+   "text": "most people. This has been shown in"
+  },
+  {
+   "start": 601.0,
+   "duration": 5.72,
+   "text": "randomized trials. Increasing potassium"
+  },
+  {
+   "start": 603.8,
+   "duration": 4.16,
+   "text": "in your diet helps lower blood pressure."
+  },
+  {
+   "start": 606.72,
+   "duration": 3.4,
+   "text": "But this could be particularly"
+  },
+  {
+   "start": 607.96,
+   "duration": 4.08,
+   "text": "interesting for people with inverse salt"
+  },
+  {
+   "start": 610.12,
+   "duration": 4.44,
+   "text": "sensitivity because remember, the"
+  },
+  {
+   "start": 612.04,
+   "duration": 3.92,
+   "text": "problem there may be that they hold on"
+  },
+  {
+   "start": 614.56,
+   "duration": 4.24,
+   "text": "to too much sodium."
+  },
+  {
+   "start": 615.96,
+   "duration": 4.88,
+   "text": "Right? So, if potassium counters that,"
+  },
+  {
+   "start": 618.8,
+   "duration": 3.68,
+   "text": "it could be a great strategy. That"
+  },
+  {
+   "start": 620.84,
+   "duration": 2.96,
+   "text": "hasn't been shown scientifically. Again,"
+  },
+  {
+   "start": 622.48,
+   "duration": 4.0,
+   "text": "we have very little research,"
+  },
+  {
+   "start": 623.8,
+   "duration": 4.16,
+   "text": "unfortunately, on inverse salt"
+  },
+  {
+   "start": 626.48,
+   "duration": 3.2,
+   "text": "sensitivity people."
+  },
+  {
+   "start": 627.96,
+   "duration": 3.88,
+   "text": "But this is something I would 100% test"
+  },
+  {
+   "start": 629.68,
+   "duration": 4.12,
+   "text": "if I was in those shoes. The most"
+  },
+  {
+   "start": 631.84,
+   "duration": 3.64,
+   "text": "concentrated source of potassium, a lot"
+  },
+  {
+   "start": 633.8,
+   "duration": 3.84,
+   "text": "of people don't know this, are green"
+  },
+  {
+   "start": 635.48,
+   "duration": 5.16,
+   "text": "vegetables, beet greens, or Swiss chard."
+  },
+  {
+   "start": 637.64,
+   "duration": 4.76,
+   "text": "Beans and fruit are good sources as"
+  },
+  {
+   "start": 640.64,
+   "duration": 3.72,
+   "text": "well. It's funny that if you ask people,"
+  },
+  {
+   "start": 642.4,
+   "duration": 5.56,
+   "text": "\"What has potassium?\" everybody says"
+  },
+  {
+   "start": 644.36,
+   "duration": 5.8,
+   "text": "banana. A medium banana has about 400 mg"
+  },
+  {
+   "start": 647.96,
+   "duration": 5.84,
+   "text": "of potassium, but the same mass, the"
+  },
+  {
+   "start": 650.16,
+   "duration": 6.36,
+   "text": "same weight of cooked beet greens has"
+  },
+  {
+   "start": 653.8,
+   "duration": 4.44,
+   "text": "about 900. Okay, next trigger."
+  },
+  {
+   "start": 656.52,
+   "duration": 3.48,
+   "text": "One common question and one thing that"
+  },
+  {
+   "start": 658.24,
+   "duration": 4.32,
+   "text": "comes up a lot when we talk about blood"
+  },
+  {
+   "start": 660.0,
+   "duration": 5.2,
+   "text": "pressure is insulin. A lot of people"
+  },
+  {
+   "start": 662.56,
+   "duration": 4.92,
+   "text": "ask, \"Is insulin a trigger? Is it a"
+  },
+  {
+   "start": 665.2,
+   "duration": 4.48,
+   "text": "cause of hypertension?\" And we know that"
+  },
+  {
+   "start": 667.48,
+   "duration": 4.6,
+   "text": "when we lose weight, our insulin levels"
+  },
+  {
+   "start": 669.68,
+   "duration": 5.48,
+   "text": "consistently drop, especially fasting"
+  },
+  {
+   "start": 672.08,
+   "duration": 4.88,
+   "text": "insulin. So, it could be that insulin is"
+  },
+  {
+   "start": 675.16,
+   "duration": 4.4,
+   "text": "one of the mechanisms, one of the"
+  },
+  {
+   "start": 676.96,
+   "duration": 4.8,
+   "text": "reasons that weight loss is so powerful"
+  },
+  {
+   "start": 679.56,
+   "duration": 5.48,
+   "text": "at bringing down blood pressure because"
+  },
+  {
+   "start": 681.76,
+   "duration": 5.96,
+   "text": "insulin can also signal to the kidney to"
+  },
+  {
+   "start": 685.04,
+   "duration": 4.88,
+   "text": "hold on to more sodium. So, just like we"
+  },
+  {
+   "start": 687.72,
+   "duration": 4.2,
+   "text": "saw with potassium,"
+  },
+  {
+   "start": 689.92,
+   "duration": 3.24,
+   "text": "weight loss works in general. It's been"
+  },
+  {
+   "start": 691.92,
+   "duration": 3.48,
+   "text": "shown in randomized trials, very"
+  },
+  {
+   "start": 693.16,
+   "duration": 4.64,
+   "text": "powerful. But it could be particularly"
+  },
+  {
+   "start": 695.4,
+   "duration": 4.4,
+   "text": "interesting, particularly effective for"
+  },
+  {
+   "start": 697.8,
+   "duration": 4.36,
+   "text": "people with inverse salt sensitivity."
+  },
+  {
+   "start": 699.8,
+   "duration": 4.88,
+   "text": "Okay, the last two triggers real quick."
+  },
+  {
+   "start": 702.16,
+   "duration": 4.56,
+   "text": "One is reducing alcohol intake."
+  },
+  {
+   "start": 704.68,
+   "duration": 4.72,
+   "text": "Randomized trials have shown a drop of"
+  },
+  {
+   "start": 706.72,
+   "duration": 4.92,
+   "text": "about 5 points millimeters mercury of"
+  },
+  {
+   "start": 709.4,
+   "duration": 4.44,
+   "text": "your systolic blood pressure when"
+  },
+  {
+   "start": 711.64,
+   "duration": 5.0,
+   "text": "alcohol intake is reduced. However, this"
+  },
+  {
+   "start": 713.84,
+   "duration": 4.36,
+   "text": "is seen in people who regularly consume"
+  },
+  {
+   "start": 716.64,
+   "duration": 3.04,
+   "text": "substantial amounts, more than two"
+  },
+  {
+   "start": 718.2,
+   "duration": 2.68,
+   "text": "drinks a day, which is pretty"
+  },
+  {
+   "start": 719.68,
+   "duration": 2.96,
+   "text": "substantial."
+  },
+  {
+   "start": 720.88,
+   "duration": 3.84,
+   "text": "If your intake of alcohol is more"
+  },
+  {
+   "start": 722.64,
+   "duration": 4.48,
+   "text": "modest, you might not see"
+  },
+  {
+   "start": 724.72,
+   "duration": 4.64,
+   "text": "as big a drop. And finally, improving"
+  },
+  {
+   "start": 727.12,
+   "duration": 3.4,
+   "text": "sleep quality and reducing your stress"
+  },
+  {
+   "start": 729.36,
+   "duration": 3.08,
+   "text": "levels"
+  },
+  {
+   "start": 730.52,
+   "duration": 3.36,
+   "text": "also seem to help reduce blood pressure."
+  },
+  {
+   "start": 732.44,
+   "duration": 3.0,
+   "text": "There's some promising data there. And"
+  },
+  {
+   "start": 733.88,
+   "duration": 4.04,
+   "text": "we covered all the tips and tricks to"
+  },
+  {
+   "start": 735.44,
+   "duration": 4.52,
+   "text": "naturally improve your sleep in this"
+  },
+  {
+   "start": 737.92,
+   "duration": 4.64,
+   "text": "previous video, so check that out and"
+  },
+  {
+   "start": 739.96,
+   "duration": 2.6,
+   "text": "I'll see you in there."
+  }
+ ]
+}
