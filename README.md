@@ -46,6 +46,25 @@ Short list; details in the Design Doc (§6) and [Future Product Options](./Futur
 - Container on Cloud Run / ECS / Fly behind auth and rate limits; key in a secret manager; logs to proper tracing and dashboards.
 - Content rights: fine for personal use, not for a public product as is.
 
+## Engineering standards
+
+**Followed**
+- Design doc first; it stays the source of truth.
+- One source of types: Pydantic models generate the LLM schemas and the API.
+- Secure by default: read-only DB, parameterized SQL, LLM output is data, secrets only in `.env`, non-root container.
+- Config over code: creators and models are config.
+- Tests on the real index with the LLM faked; ruff, mypy and `tsc` clean.
+- Reproducible: lock files, index and model baked into the image.
+- One JSON log line per question.
+
+**Skipped, on purpose**
+- Auth, rate limits, multiple users: single-user demo.
+- Real database and migrations: the index is built offline, read-only.
+- Streaming and retries: Groq doesn't stream structured output.
+- Tracing and metrics: logs are enough for one user.
+- Frontend tests and a generated API client: TS types are mirrored by hand.
+- CI: next on the list.
+
 ## How I used AI tools
 
 I used **Claude Code (CLI)**. I wrote the Design Doc with it first and kept it in the repo as the shared context: every session starts from the doc, and code changes go back into the doc when a decision changes. Claude Code then implemented one part at a time (fetcher, index, backend, frontend), each reviewed and committed separately. See [`CLAUDE.md`](./CLAUDE.md) for the rules it follows.
