@@ -16,6 +16,7 @@ import sqlite3
 import statistics
 from dataclasses import dataclass
 from datetime import UTC, datetime
+from itertools import pairwise
 from pathlib import Path
 
 import numpy as np
@@ -123,7 +124,7 @@ def sentences(video: dict) -> list[Sentence]:
         if (SENTENCE_END.search(w) and not NOT_AN_END.match(w)) or len(cur) >= MAX_SENTENCE_WORDS:
             close(t + 0.3)
     close(video_end)
-    for a, b in zip(out, out[1:], strict=False):  # a sentence ends where the next one starts
+    for a, b in pairwise(out):  # a sentence ends where the next one starts
         a.end = b.start
     return out
 
