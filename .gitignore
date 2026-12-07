@@ -7,3 +7,4 @@ __pycache__/
 *.db.tmp
 frontend/node_modules/
 frontend/dist/
+Assignment*.docx
