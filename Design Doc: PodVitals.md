@@ -1,6 +1,6 @@
 # PodVitals — Design Doc
 
-**Status:** Draft v4 (follow-ups, Groq) · 2026-12-07 · **Progress:** ✅ seed data complete (4 channels, 60 videos, 18 h, 181k words) · ✅ index built (905 chunks)
+**Status:** Draft v4 (follow-ups, Groq) · 2026-12-07 · **Progress:** ✅ seed data complete (4 channels, 60 videos, 18 h, 181k words) · ✅ index built (905 chunks) · ✅ React frontend (`frontend/`, shadcn/ui)
 **Type:** Take-home assignment, Option 1: Chat With Your Docs
 **Stack:** FastAPI (Python) · React + TypeScript · one SQLite file (+ sqlite-vec) · gpt-oss on Groq (OpenAI-compatible API) for answers
 
@@ -108,7 +108,7 @@ Strict JSON schema (`response_format: json_schema, strict: true`), one of two ty
 
 ## 4. Presentation
 
-Layout: **library sidebar** (doctors and videos) · **chat** · **video player** that jumps to the quoted moment.
+Layout: **library sidebar** (doctors and videos) · **chat** · **video player** that jumps to the quoted moment. ✅ Built in `frontend/` (Vite, React, TypeScript, shadcn/ui); on small screens the library and the player open as side sheets.
 
 ```
 ┌ Q: Do they agree on intermittent fasting? ──────────────────────┐
