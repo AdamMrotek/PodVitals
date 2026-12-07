@@ -4,6 +4,8 @@ Ask questions about what a few preventive-health YouTube doctors said, see wheth
 
 The full reasoning lives in the **[Design Doc](./Design%20Doc:%20PodVitals.md)**; this README is the short version.
 
+![PodVitals app: an answer with agreement stats, cited clips and the video player](docs/app.png)
+
 ![Architecture](docs/architecture.png)
 
 ## Setup
