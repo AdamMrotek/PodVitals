@@ -15,7 +15,7 @@ dependencies = [
 ]
 
 [dependency-groups]
-dev = ["pytest>=8", "httpx>=0.27", "ruff>=0.6", "mypy>=1.11"]
+dev = ["pytest>=8", "httpx>=0.27", "ruff>=0.6", "mypy>=1.11", "types-PyYAML>=6.0"]
 fetcher = ["yt-dlp>=2026.12", "youtube-transcript-api>=1.2,<2"]
 
 [tool.uv]
@@ -28,3 +28,7 @@ testpaths = ["tests"]
 
 [tool.ruff]
 line-length = 110
+
+[[tool.mypy.overrides]]
+module = ["sqlite_vec", "fastembed"]  # no type information shipped
+ignore_missing_imports = true
