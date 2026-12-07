@@ -1,0 +1,56 @@
+import { AlertCircle, RotateCcw } from 'lucide-react'
+import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
+import { Button } from '@/components/ui/button'
+import { Skeleton } from '@/components/ui/skeleton'
+import type { Chunk } from '@/lib/types'
+import { Answer } from './Answer'
+import type { Exchange as ExchangeData } from './useChat'
+
+/** One question and its answer, error or loading state. */
+export function Exchange({
+  exchange,
+  names,
+  onPlay,
+  onRetry,
+}: {
+  exchange: ExchangeData
+  names: Record<string, string>
+  onPlay: (chunk: Chunk, sid: string) => void
+  onRetry: () => void
+}) {
+  return (
+    <>
+      <h2 className="text-lg leading-snug font-semibold tracking-tight text-balance">{exchange.question}</h2>
+      {exchange.response ? (
+        <Answer response={exchange.response} names={names} onPlay={onPlay} onRetry={onRetry} />
+      ) : exchange.error ? (
+        <Alert variant="destructive">
+          <AlertCircle />
+          <AlertTitle>No answer this time</AlertTitle>
+          <AlertDescription>{exchange.error}</AlertDescription>
+          <Button size="sm" variant="outline" className="col-start-2 mt-2 w-fit" onClick={onRetry}>
+            <RotateCcw /> Try again
+          </Button>
+        </Alert>
+      ) : (
+        <Thinking />
+      )}
+    </>
+  )
+}
+
+function Thinking() {
+  return (
+    <div className="space-y-3" role="status">
+      <p className="text-muted-foreground text-sm">
+        <span className="animate-pulse">Searching the transcripts and writing an answer…</span> This usually takes 5–15 seconds.
+      </p>
+      <div className="ring-foreground/10 space-y-3 rounded-xl p-5 ring-1">
+        <Skeleton className="h-4 w-11/12" />
+        <Skeleton className="h-4 w-4/5" />
+        <Skeleton className="h-4 w-2/3" />
+        <Skeleton className="mt-4 h-16 w-full" />
+      </div>
+    </div>
+  )
+}
