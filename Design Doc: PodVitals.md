@@ -1,12 +1,12 @@
 # PodVitals — Design Doc
 
 **Status:** Draft v5 (frontend, container) · 2026-12-07 · **Progress:** ✅ seed data (4 channels, 60 videos, 18 h, 181k words) · ✅ index (905 chunks) · ✅ backend (33 tests) · ✅ frontend · ✅ container builds · ⬜ eval set · ⬜ CI
-**Type:** Take-home assignment, Option 1: Chat With Your Docs
+**Type:** Chat with your docs
 **Stack:** FastAPI (Python) · React + TypeScript + shadcn/ui · one SQLite file (+ sqlite-vec) · gpt-oss on Groq (OpenAI-compatible API) for answers
 
 I follow a few preventive-health doctors on YouTube. I forget who said what, and I can't tell whether they agree without rewatching hours of video. PodVitals lets me ask questions about these videos and get an overview, quotes and links to the exact moment in each video.
 
-Product ideas beyond the assignment: [Future Product Options](./Future%20Product%20Options:%20PodVitals.md).
+Product ideas beyond this version: [Future Product Options](./Future%20Product%20Options:%20PodVitals.md).
 
 ---
 

@@ -1,6 +1,6 @@
 # PodVitals
 
-Ask questions about what a few preventive-health YouTube doctors said, see whether they agree, and jump to the exact second in the video. Option 1 of the assignment (chat with your docs), with YouTube transcripts as the documents.
+Ask questions about what a few preventive-health YouTube doctors said, see whether they agree, and jump to the exact second in the video. A chat-with-your-docs app, with YouTube transcripts as the documents.
 
 The full reasoning lives in the **[Design Doc](./Design%20Doc:%20PodVitals.md)**; this README is the short version.
 
