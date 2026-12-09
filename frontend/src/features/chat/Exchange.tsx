@@ -2,28 +2,27 @@ import { AlertCircle, RotateCcw } from 'lucide-react'
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
 import { Button } from '@/components/ui/button'
 import { Skeleton } from '@/components/ui/skeleton'
-import type { Chunk } from '@/lib/schemas'
+import type { PlaySourceHandler } from '@/features/player/playerStore'
 import { Answer } from './Answer'
 import type { Exchange as ExchangeData } from './chatStore'
 
-/** One question and its answer, error or loading state. */
-export function Exchange({
-  exchange,
-  creatorNames,
-  onPlay,
-  onRetry,
-}: {
+export interface ExchangeProps {
   exchange: ExchangeData
   creatorNames: Record<string, string>
-  onPlay: (chunk: Chunk, sid: string) => void
+  onPlay: PlaySourceHandler
   onRetry: () => void
-}) {
+}
+
+/** One question and, depending on its status, its answer, its error, or a loading state. */
+export function Exchange({ exchange, creatorNames, onPlay, onRetry }: ExchangeProps) {
   return (
     <>
       <h2 className="text-lg leading-snug font-semibold tracking-tight text-balance">{exchange.question}</h2>
-      {exchange.status === 'answered' ? (
-        <Answer response={exchange.response} names={creatorNames} onPlay={onPlay} onRetry={onRetry} />
-      ) : exchange.status === 'failed' ? (
+      {exchange.status === 'waiting' && <Thinking />}
+      {exchange.status === 'answered' && (
+        <Answer response={exchange.response} creatorNames={creatorNames} onPlay={onPlay} onRetry={onRetry} />
+      )}
+      {exchange.status === 'failed' && (
         <Alert variant="destructive">
           <AlertCircle />
           <AlertTitle>No answer this time</AlertTitle>
@@ -32,8 +31,6 @@ export function Exchange({
             <RotateCcw /> Try again
           </Button>
         </Alert>
-      ) : (
-        <Thinking />
       )}
     </>
   )
