@@ -1,8 +1,8 @@
 import { ArrowUp, SquarePen } from 'lucide-react'
 import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from 'react'
 import { Button } from '@/components/ui/button'
+import { InputGroup, InputGroupAddon, InputGroupButton, InputGroupText, InputGroupTextarea } from '@/components/ui/input-group'
 import { Kbd } from '@/components/ui/kbd'
-import { Textarea } from '@/components/ui/textarea'
 import { MAX_FOLLOW_UPS, MAX_QUESTION } from '@/lib/api'
 import { cn } from 'cn'
 
@@ -65,39 +65,38 @@ export function Composer({ questionsCounted, chatFull, waiting, onSend, onNewCha
   const showCharacterCount = text.length > MAX_QUESTION * 0.8
 
   return (
-    <form
-      className="bg-background focus-within:ring-ring/50 focus-within:border-ring rounded-xl border shadow-sm transition-shadow focus-within:ring-3"
-      onSubmit={handleSubmit}
-    >
+    <form onSubmit={handleSubmit}>
       <label htmlFor="question" className="sr-only">
         Your question
       </label>
-      <Textarea
-        id="question"
-        ref={textareaRef}
-        value={text}
-        onChange={(event) => setText(event.target.value)}
-        onKeyDown={handleKeyDown}
-        placeholder={placeholder}
-        rows={1}
-        aria-invalid={tooLong || undefined}
-        className="max-h-48 min-h-12 resize-none border-0 bg-transparent px-4 pt-3 text-[15px] shadow-none focus-visible:ring-0 dark:bg-transparent"
-      />
-      <div className="flex items-center justify-between gap-2 px-3 pb-2.5">
-        <p className="text-muted-foreground hidden items-center gap-1 text-xs sm:flex">
-          <Kbd>Enter</Kbd> to ask · <Kbd>Shift</Kbd>+<Kbd>Enter</Kbd> for a new line
-        </p>
-        <div className="ml-auto flex items-center gap-3">
-          {showCharacterCount && (
-            <span className={cn('text-xs tabular-nums', tooLong ? 'text-destructive' : 'text-muted-foreground')}>
-              {text.length.toLocaleString()} / {MAX_QUESTION.toLocaleString()}
-            </span>
-          )}
-          <Button type="submit" size="icon" disabled={!canSend} aria-label="Ask">
-            <ArrowUp />
-          </Button>
-        </div>
-      </div>
+      <InputGroup className="bg-background rounded-xl shadow-sm dark:bg-background">
+        <InputGroupTextarea
+          id="question"
+          ref={textareaRef}
+          value={text}
+          onChange={(event) => setText(event.target.value)}
+          onKeyDown={handleKeyDown}
+          placeholder={placeholder}
+          rows={1}
+          aria-invalid={tooLong || undefined}
+          className="max-h-48 min-h-12 px-4 pt-3 text-[15px] md:text-[15px]"
+        />
+        <InputGroupAddon align="block-end" className="px-3 pb-2.5">
+          <InputGroupText className="hidden gap-1 text-xs font-normal sm:flex">
+            <Kbd>Enter</Kbd> to ask · <Kbd>Shift</Kbd>+<Kbd>Enter</Kbd> for a new line
+          </InputGroupText>
+          <div className="ml-auto flex items-center gap-3">
+            {showCharacterCount && (
+              <span className={cn('text-xs font-normal tabular-nums', tooLong ? 'text-destructive' : 'text-muted-foreground')}>
+                {text.length.toLocaleString()} / {MAX_QUESTION.toLocaleString()}
+              </span>
+            )}
+            <InputGroupButton type="submit" variant="default" size="icon-sm" disabled={!canSend} aria-label="Ask">
+              <ArrowUp />
+            </InputGroupButton>
+          </div>
+        </InputGroupAddon>
+      </InputGroup>
     </form>
   )
 }
