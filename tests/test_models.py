@@ -3,7 +3,8 @@ import json
 import pytest
 from pydantic import ValidationError
 
-from backend.models import CREATOR_IDS, FirstAnswer, FollowUpAnswer, SearchPlan, strict_schema
+from backend.llm import strict_schema
+from backend.models import CREATOR_IDS, FirstAnswer, FollowUpAnswer, SearchPlan
 
 
 def objects(node):

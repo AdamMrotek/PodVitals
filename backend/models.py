@@ -1,14 +1,13 @@
 """Every shape the backend sends or receives: the LLM's structured outputs and the API's bodies.
 
-The LLM schemas are generated from these classes (`strict_schema`) and the replies are parsed back
+The LLM schemas are generated from these classes (`llm.strict_schema`) and the replies are parsed back
 into them, so the prompt contract, the validation and the API types can't drift apart.
 """
 
 from __future__ import annotations
 
-from functools import cache
 from pathlib import Path
-from typing import Annotated, Any, Literal
+from typing import Annotated, Literal
 
 import yaml
 from pydantic import (
@@ -196,34 +195,3 @@ class Creator(Model):
 class Health(Model):
     ok: bool
     creators: int
-
-
-# Strict JSON schema for structured outputs -------------------------------------------------------
-
-@cache
-def strict_schema(model: type[BaseModel]) -> dict:
-    """Pydantic's JSON schema in the subset strict mode accepts: $refs inlined, every field required,
-    no extra fields, no titles or defaults, `const` as a one-value enum."""
-    schema = model.model_json_schema()
-    defs = schema.pop("$defs", {})
-
-    def walk(node: Any) -> Any:
-        if isinstance(node, list):
-            return [walk(n) for n in node]
-        if not isinstance(node, dict):
-            return node
-        if "$ref" in node:
-            return walk(defs[node["$ref"].rsplit("/", 1)[-1]])
-        out = {k: ({p: walk(s) for p, s in v.items()} if k == "properties" else walk(v))
-               for k, v in node.items() if k not in ("title", "default", "discriminator")}
-        if "const" in out:
-            out["enum"] = [out.pop("const")]
-        if "oneOf" in out:
-            out["anyOf"] = out.pop("oneOf")
-        if out.get("type") == "object":
-            out.pop("description", None)  # class docstrings are notes for developers, not the model
-            out["required"] = list(out.get("properties", {}))
-            out["additionalProperties"] = False
-        return out
-
-    return walk(schema)

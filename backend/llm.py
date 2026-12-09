@@ -11,6 +11,7 @@ import os
 import time
 from functools import cache
 from pathlib import Path
+from typing import Any
 
 from dotenv import load_dotenv
 from openai import OpenAI
@@ -25,7 +26,6 @@ from backend.models import (
     Message,
     Model,
     SearchPlan,
-    strict_schema,
 )
 
 # Real environment variables win over .env (e.g. in the container).
@@ -83,6 +83,44 @@ def _call[T: BaseModel](model: str, output: type[T], messages: list[dict], effor
     }
     return parsed, usage
 
+
+@cache
+def strict_schema(model: type[BaseModel]) -> dict:
+    """Pydantic's JSON schema in the subset strict mode accepts: $refs inlined, every field required,
+    no extra fields, no titles or defaults, `const` as a one-value enum."""
+    schema = model.model_json_schema()
+    definitions = schema.pop("$defs", {})
+
+    def to_strict(node: Any) -> Any:
+        if isinstance(node, list):
+            return [to_strict(item) for item in node]
+        if not isinstance(node, dict):
+            return node
+        if "$ref" in node:
+            definition_name = node["$ref"].rsplit("/", 1)[-1]
+            return to_strict(definitions[definition_name])
+
+        strict: dict[str, Any] = {}
+        for key, value in node.items():
+            if key in ("title", "default", "discriminator"):
+                continue
+            if key == "properties":
+                # Field names, not schema keywords: a field called "title" must stay.
+                strict[key] = {field_name: to_strict(field) for field_name, field in value.items()}
+            else:
+                strict[key] = to_strict(value)
+
+        if "const" in strict:
+            strict["enum"] = [strict.pop("const")]
+        if "oneOf" in strict:
+            strict["anyOf"] = strict.pop("oneOf")
+        if strict.get("type") == "object":
+            strict.pop("description", None)  # class docstrings are notes for developers, not the model
+            strict["required"] = list(strict.get("properties", {}))
+            strict["additionalProperties"] = False
+        return strict
+
+    return to_strict(schema)
 
 # 1. Prep ---------------------------------------------------------------------------------------
 
