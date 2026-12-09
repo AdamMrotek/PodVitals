@@ -1,4 +1,5 @@
 import { ChevronRight } from 'lucide-react'
+import { Badge } from '@/components/ui/badge'
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible'
 import { Skeleton } from '@/components/ui/skeleton'
 import { clock, shortCreatorName, shortDate } from '@/lib/format'
@@ -80,7 +81,7 @@ function CreatorSection({ creator, citedVideoIds, playingVideoId, onPlay }: Crea
           {shortCreatorName(creator.name)}
         </span>
         {citedCount > 0 && (
-          <span className="bg-foreground text-background rounded-full px-1.5 text-[11px] font-medium tabular-nums">{citedCount} cited</span>
+          <Badge className="h-4 px-1.5 text-[11px] tabular-nums">{citedCount} cited</Badge>
         )}
         <span className="text-muted-foreground text-xs tabular-nums">{creator.videos.length}</span>
       </CollapsibleTrigger>
