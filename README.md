@@ -27,7 +27,7 @@ docker build -t podvitals .
 docker run --rm -p 8000:8000 --env-file .env podvitals   # http://localhost:8000
 ```
 
-Tests: `uv run pytest` (the LLM is faked; the real index and embedding model are used).
+Tests: `uv run pytest` (the LLM is faked; the real index and embedding model are used). `uv run pytest --llm` also runs live tests against the real models.
 
 To refresh the library: `uv run python fetcher/fetch_seed.py`, then `uv run python scripts/build_index.py`.
 
@@ -35,6 +35,7 @@ To refresh the library: `uv run python fetcher/fetch_seed.py`, then `uv run pyth
 
 - **Offline:** `fetcher/` pulls transcripts and metadata from YouTube once; `scripts/build_index.py` chunks (~2 min, never across chapters), embeds with local `bge-small-en-v1.5` and writes one SQLite file with `sqlite-vec`.
 - **Runtime:** one FastAPI container, no state. Each question runs prep (small LLM picks a search phrase and doctor filter) → search (fixed parameterized query) → answer (larger LLM, strict JSON) → verify (code drops bad citations, hides quotes that aren't word for word, counts agreement).
+- **Backend code:** one module per job: routes (`app.py`), the turn (`chat.py`), checks and counts (`checks.py`), LLM calls (`llm.py`), database (`search.py`), shapes (`models.py`).
 - **Frontend:** React + TypeScript + shadcn/ui. Library sidebar, chat, and a YouTube player that opens at the quoted second. The browser keeps the chat and sends it back with each question.
 
 Choices considered for the LLM, embeddings, vector store, prompts, guardrails, quality and observability: [Design Doc](./Design%20Doc:%20PodVitals.md) §2–5.
@@ -57,7 +58,8 @@ Short list; details in the Design Doc (§6) and [Future Product Options](./Futur
 - Config over code: creators and models are config.
 - Tests on the real index with the LLM faked; ruff, mypy and `tsc` clean.
 - Reproducible: lock files, index and model baked into the image.
-- One JSON log line per question.
+- One JSON log line per question, errors included.
+- Readable code: full names, one module per job.
 
 **Skipped, on purpose**
 - Auth, rate limits, multiple users: single-user demo.
@@ -73,6 +75,6 @@ I used **Claude Code (CLI)**. I wrote the Design Doc with it first and kept it i
 
 ## With more time
 
-- An eval set (expected video per question, out-of-library questions, follow-up chats) run in CI.
+- A full eval set (expected video per question, out-of-library questions, follow-up chats) run in CI; 5 live tests so far (`pytest --llm`).
 - CI for lint, types and tests; frontend tests.
 - Keyword search next to vectors for exact terms like ApoB, and best chunks per doctor.
