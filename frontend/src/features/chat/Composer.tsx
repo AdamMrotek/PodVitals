@@ -91,7 +91,16 @@ export function Composer({ questionsCounted, chatFull, waiting, onSend, onNewCha
                 {text.length.toLocaleString()} / {MAX_QUESTION.toLocaleString()}
               </span>
             )}
-            <InputGroupButton type="submit" variant="default" size="icon-sm" disabled={!canSend} aria-label="Ask">
+            {/* aria-disabled, not disabled: InputGroup fades the whole box when any control in it is disabled.
+                submit() already refuses when there's nothing to send. */}
+            <InputGroupButton
+              type="submit"
+              variant="default"
+              size="icon-sm"
+              aria-disabled={!canSend}
+              className="aria-disabled:cursor-not-allowed aria-disabled:opacity-50"
+              aria-label="Ask"
+            >
               <ArrowUp />
             </InputGroupButton>
           </div>
