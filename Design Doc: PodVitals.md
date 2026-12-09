@@ -138,6 +138,8 @@ Layout: **library sidebar** (doctors and videos) · **chat** · **video player**
 
 ### Frontend ✅
 Vite + React + TypeScript + plain shadcn/ui (`components/ui/` generated, own code in `features/`). Colour only for stances.
+- **State:** Zustand stores (chat, player, library); containers read them, presentational components get typed props. Why: no prop chains, no Context providers.
+- **API shapes:** Zod schemas check every response; types come from them. Why: the mirror of `models.py` fails loudly when it drifts.
 
 ---
 
