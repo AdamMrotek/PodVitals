@@ -3,6 +3,10 @@ import { createRoot } from 'react-dom/client'
 import { TooltipProvider } from '@/components/ui/tooltip'
 import './index.css'
 import App from './App.tsx'
+import { useLibraryStore } from '@/features/library/libraryStore'
+
+// Load the library once, as the page opens.
+void useLibraryStore.getState().load()
 
 // Follow the system's light or dark setting.
 const dark = window.matchMedia('(prefers-color-scheme: dark)')

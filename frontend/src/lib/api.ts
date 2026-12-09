@@ -23,8 +23,8 @@ async function readBody<Schema extends z.ZodType>(response: Response, schema: Sc
   return result.data
 }
 
-export async function getLibrary(signal?: AbortSignal): Promise<Creator[]> {
-  return readBody(await fetch('/api/library', { signal }), LibrarySchema)
+export async function getLibrary(): Promise<Creator[]> {
+  return readBody(await fetch('/api/library'), LibrarySchema)
 }
 
 export async function ask(question: string, history: Turn[], signal?: AbortSignal): Promise<ChatResponse> {

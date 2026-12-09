@@ -3,17 +3,19 @@ import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/component
 import { Skeleton } from '@/components/ui/skeleton'
 import { clock, shortDate } from '@/lib/format'
 import type { Creator, Video } from '@/lib/schemas'
+import type { Library as LibraryData } from './libraryStore'
 import { cn } from 'cn'
 
 interface Props {
-  creators: Creator[] | null
-  error: string | null
+  library: LibraryData
   citedVideos: Set<string>
   playingVideo: string | null
   onPlay: (creator: Creator, video: Video) => void
 }
 
-export function Library({ creators, error, citedVideos, playingVideo, onPlay }: Props) {
+export function Library({ library, citedVideos, playingVideo, onPlay }: Props) {
+  const creators = library.status === 'ready' ? library.creators : null
+  const error = library.status === 'failed' ? library.error : null
   const total = creators?.reduce((n, c) => n + c.videos.length, 0) ?? 0
   return (
     <div className="flex h-full min-h-0 flex-col">

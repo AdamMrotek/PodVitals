@@ -1,32 +1,24 @@
 import { Library as LibraryIcon, SquarePen, TvMinimalPlay } from 'lucide-react'
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef } from 'react'
 import { Button } from '@/components/ui/button'
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from '@/components/ui/sheet'
 import { Composer } from '@/features/chat/Composer'
 import { Exchange } from '@/features/chat/Exchange'
 import { citedSourcesOf, isChatFull, useChatStore } from '@/features/chat/chatStore'
 import { Welcome } from '@/features/chat/Welcome'
+import { useMobilePanelStore } from '@/features/layout/mobilePanelStore'
 import { Library } from '@/features/library/Library'
-import { momentFromChunk, videoOf, type Moment } from '@/features/player/moment'
+import { creatorsOf, useLibraryStore } from '@/features/library/libraryStore'
 import { Player } from '@/features/player/Player'
-import { getLibrary } from '@/lib/api'
-import type { Chunk, Creator, Video } from '@/lib/schemas'
-
-const isDesktop = () => window.matchMedia('(min-width: 1024px)').matches
+import { usePlayerStore } from '@/features/player/playerStore'
 
 export default function App() {
-  const [creators, setCreators] = useState<Creator[] | null>(null)
-  const [libraryError, setLibraryError] = useState<string | null>(null)
-  const [moment, setMoment] = useState<Moment | null>(null)
-  const [libraryOpen, setLibraryOpen] = useState(false)
-  const [playerOpen, setPlayerOpen] = useState(false)
+  const libraryData = useLibraryStore((state) => state.library)
+  const creators = creatorsOf(libraryData)
+  const { moment, playSource, playVideo, stop } = usePlayerStore()
+  const { openPanel, open, close } = useMobilePanelStore()
   const chat = useChatStore()
   const lastRef = useRef<HTMLDivElement>(null)
-  const playKey = useRef(0)
-
-  useEffect(() => {
-    getLibrary().then(setCreators, (e: Error) => setLibraryError(e.message))
-  }, [])
 
   // Bring the newest question to the top of the chat when it's asked and when its answer lands.
   const last = chat.exchanges.at(-1)
@@ -42,36 +34,24 @@ export default function App() {
   }, [creators, chat.exchanges])
 
   // Every excerpt the chat has cited, in order: S# never change within a chat.
-  const cited = useMemo(() => citedSourcesOf(chat.exchanges).map(({ sourceId, chunk }) => ({ sid: sourceId, chunk })), [chat.exchanges])
+  const cited = useMemo(() => citedSourcesOf(chat.exchanges), [chat.exchanges])
   const citedVideos = useMemo(() => new Set(cited.map((c) => c.chunk.video_id)), [cited])
-
-  const show = useCallback((m: Omit<Moment, 'key'>) => {
-    setMoment({ ...m, key: ++playKey.current })
-    if (!isDesktop()) {
-      setLibraryOpen(false)
-      setPlayerOpen(true)
-    }
-  }, [])
-  const playChunk = useCallback((chunk: Chunk, sid: string) => show(momentFromChunk(chunk, sid)), [show])
-  const playVideo = useCallback(
-    (c: Creator, v: Video) => show({ url: v.url, title: v.title, creatorName: c.name, startSec: 0 }),
-    [show],
-  )
+  const playChunk = playSource
 
   const newChat = () => {
     chat.reset()
-    setMoment(null)
+    stop()
   }
 
   const library = (
-    <Library creators={creators} error={libraryError} citedVideos={citedVideos} playingVideo={moment ? videoOf(moment) : null} onPlay={playVideo} />
+    <Library library={libraryData} citedVideos={citedVideos} playingVideo={moment ? moment.videoId : null} onPlay={playVideo} />
   )
-  const player = <Player moment={moment} moments={cited} onPlay={playChunk} />
+  const player = <Player moment={moment} citedSources={cited} onPlay={playChunk} />
 
   return (
     <div className="flex h-dvh flex-col">
       <header className="flex h-14 shrink-0 items-center gap-2 border-b px-3 lg:px-4">
-        <Button variant="ghost" size="icon" className="lg:hidden" onClick={() => setLibraryOpen(true)} aria-label="Open library">
+        <Button variant="ghost" size="icon" className="lg:hidden" onClick={() => open('library')} aria-label="Open library">
           <LibraryIcon />
         </Button>
         <a href="/" className="flex items-center gap-2 font-semibold tracking-tight" onClick={(e) => (e.preventDefault(), newChat())}>
@@ -84,7 +64,7 @@ export default function App() {
               <SquarePen /> New chat
             </Button>
           )}
-          <Button variant="ghost" size="icon" className="lg:hidden" onClick={() => setPlayerOpen(true)} aria-label="Open player">
+          <Button variant="ghost" size="icon" className="lg:hidden" onClick={() => open('player')} aria-label="Open player">
             <TvMinimalPlay />
           </Button>
         </div>
@@ -121,7 +101,7 @@ export default function App() {
         </aside>
       </div>
 
-      <Sheet open={libraryOpen} onOpenChange={setLibraryOpen}>
+      <Sheet open={openPanel === 'library'} onOpenChange={(isOpen) => (isOpen ? open('library') : close())}>
         <SheetContent side="left" className="w-[85vw] max-w-sm gap-0 p-0">
           <SheetHeader className="sr-only">
             <SheetTitle>Library</SheetTitle>
@@ -130,7 +110,7 @@ export default function App() {
           {library}
         </SheetContent>
       </Sheet>
-      <Sheet open={playerOpen} onOpenChange={setPlayerOpen}>
+      <Sheet open={openPanel === 'player'} onOpenChange={(isOpen) => (isOpen ? open('player') : close())}>
         <SheetContent side="right" className="w-full gap-0 p-0 pt-10 sm:max-w-md">
           <SheetHeader className="sr-only">
             <SheetTitle>Player</SheetTitle>
