@@ -1,4 +1,4 @@
-from backend.chat import agreement, quote_found, stats, verify
+from backend.checks import agreement, quote_found, stats, verify
 from backend.models import Chunk, DraftDoctor, DraftOverview, Message, Stats
 
 A, B = "gil_carvalho", "michael_greger"
