@@ -164,7 +164,7 @@ Vite + React + TypeScript + plain shadcn/ui (`components/ui/` generated, own cod
 
 I'd run it before changing the prompt, the model, the chunk size or the cutoff. The retrieval part doesn't call the LLM, so it's free and can run in CI.
 
-Today: 33 pytest tests, LLM faked.
+Today: 33 pytest tests, LLM faked. Started: 3 live flow tests (doctor filter, citations, not covered), run with `pytest --llm`; findings in `Evals: PodVitals.md`.
 
 ### Observability
 - **One JSON log line per question:** the question, the search phrase and doctor filter, the chunk IDs found with their scores, the model, tokens, time per step (search / LLM) and any failed quote or citation checks.
