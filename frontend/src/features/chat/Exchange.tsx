@@ -1,6 +1,7 @@
 import { AlertCircle, RotateCcw } from 'lucide-react'
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
 import { Button } from '@/components/ui/button'
+import { Card } from '@/components/ui/card'
 import { Skeleton } from '@/components/ui/skeleton'
 import type { PlaySourceHandler } from '@/features/player/playerStore'
 import { Answer } from './Answer'
@@ -42,12 +43,12 @@ function Thinking() {
       <p className="text-muted-foreground text-sm">
         <span className="animate-pulse">Searching the transcripts and writing an answer…</span> This usually takes 5–15 seconds.
       </p>
-      <div className="ring-foreground/10 space-y-3 rounded-xl p-5 ring-1">
+      <Card className="gap-3 p-5">
         <Skeleton className="h-4 w-11/12" />
         <Skeleton className="h-4 w-4/5" />
         <Skeleton className="h-4 w-2/3" />
         <Skeleton className="mt-4 h-16 w-full" />
-      </div>
+      </Card>
     </div>
   )
 }

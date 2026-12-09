@@ -1,6 +1,7 @@
 import { AlertCircle, Info, Play, RotateCcw, SearchX } from 'lucide-react'
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
 import { Button } from '@/components/ui/button'
+import { Card, CardContent, CardFooter } from '@/components/ui/card'
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip'
 import type { PlaySourceHandler } from '@/features/player/playerStore'
 import { clock } from '@/lib/format'
@@ -69,19 +70,21 @@ export function Answer({ response, creatorNames, onPlay, onRetry }: AnswerProps)
   const citedSourceIds = answer.sources.filter((sourceId) => sourceId in response.sources)
   return (
     <div className="space-y-3">
-      <div className="bg-card ring-foreground/10 rounded-xl px-4 py-3 text-[15px] leading-relaxed ring-1">
-        <p className="text-pretty whitespace-pre-line">{removeSourceIds(answer.text)}</p>
-        {citedSourceIds.length > 0 && (
-          <div className="mt-2 flex flex-wrap gap-1.5">
-            {citedSourceIds.map((sourceId) => (
-              <SourceButton key={sourceId} sourceId={sourceId} chunk={response.sources[sourceId]} onPlay={onPlay} showTitle />
-            ))}
+      <Card className="gap-0 py-3 text-[15px] leading-relaxed">
+        <CardContent>
+          <p className="text-pretty whitespace-pre-line">{removeSourceIds(answer.text)}</p>
+          {citedSourceIds.length > 0 && (
+            <div className="mt-2 flex flex-wrap gap-1.5">
+              {citedSourceIds.map((sourceId) => (
+                <SourceButton key={sourceId} sourceId={sourceId} chunk={response.sources[sourceId]} onPlay={onPlay} showTitle />
+              ))}
+            </div>
+          )}
+          <div className="mt-3">
+            <Disclaimer />
           </div>
-        )}
-        <div className="mt-3">
-          <Disclaimer />
-        </div>
-      </div>
+        </CardContent>
+      </Card>
       <WhyPanel debug={debug} citedSources={response.sources} creatorNames={creatorNames} onPlay={onPlay} />
     </div>
   )
@@ -97,11 +100,11 @@ interface OverviewCardProps {
 
 function OverviewCard({ overview, stats, sources, creatorNames, onPlay }: OverviewCardProps) {
   return (
-    <article className="bg-card ring-foreground/10 overflow-hidden rounded-xl ring-1">
-      <div className="space-y-4 p-4 sm:p-5">
+    <Card className="gap-0 py-0">
+      <CardContent className="space-y-4 p-4 sm:p-5">
         <p className="max-w-[68ch] text-[15px] leading-relaxed text-pretty">{removeSourceIds(overview.overview)}</p>
         {stats && <Confidence stats={stats} doctors={overview.doctors} creatorNames={creatorNames} />}
-      </div>
+      </CardContent>
       {overview.doctors.length > 0 && (
         <ul className="divide-y border-t">
           {overview.doctors.map((doctor) => (
@@ -115,10 +118,10 @@ function OverviewCard({ overview, stats, sources, creatorNames, onPlay }: Overvi
           ))}
         </ul>
       )}
-      <div className="border-t px-4 py-2.5 sm:px-5">
+      <CardFooter className="bg-transparent px-4 py-2.5 sm:px-5">
         <Disclaimer />
-      </div>
-    </article>
+      </CardFooter>
+    </Card>
   )
 }
 
