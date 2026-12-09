@@ -1,12 +1,16 @@
 """The library: data/podvitals.db (built by scripts/build_index.py) plus the bge model.
 
 The connection is read-only three times over: the file is opened with mode=ro, the connection is
-set to query_only, and an authorizer refuses every statement that isn't a plain SELECT. SQL here
-is fixed text with `?` placeholders; values from the user or the LLM are only ever bound parameters.
+set to query_only, and an authorizer refuses every statement that isn't a plain SELECT.
+
+Every query is a constant string. Values (some from the user or the LLM) go in as `?` parameters,
+so they can never change the SQL itself. A `?` holds one value, so a list goes in as one JSON
+array, which `json_each(?)` turns back into rows: `id IN (SELECT value FROM json_each(?))`.
 """
 
 from __future__ import annotations
 
+import json
 import sqlite3
 import threading
 from pathlib import Path
@@ -25,11 +29,6 @@ ALLOWED = {sqlite3.SQLITE_SELECT, sqlite3.SQLITE_READ, sqlite3.SQLITE_FUNCTION}
 
 def _read_only(action: int, *_: object) -> int:
     return sqlite3.SQLITE_OK if action in ALLOWED else sqlite3.SQLITE_DENY
-
-
-def _marks(values: list) -> str:
-    """`?, ?, ?` for an IN (...) list: values are bound, never pasted into the SQL."""
-    return ", ".join("?" * len(values))
 
 
 class Library:
@@ -74,8 +73,8 @@ class Library:
             "SELECT c.id, c.creator_id, cr.name AS creator_name, c.video_id, v.title, v.url, c.start_sec, "
             "       c.chapter, c.text "
             "FROM chunks c JOIN videos v ON v.id = c.video_id JOIN creators cr ON cr.id = c.creator_id "
-            f"WHERE c.id IN ({_marks(ids)})",
-            ids,
+            "WHERE c.id IN (SELECT value FROM json_each(?))",
+            [json.dumps(ids)],
         )
         return {row["id"]: Chunk(**dict(row)) for row in rows}
 
@@ -87,9 +86,10 @@ class Library:
         creators = creator_ids or CREATOR_IDS
         rows = self._query(
             "SELECT id, vec_distance_cosine(embedding, ?) AS distance FROM chunks "
-            f"WHERE creator_id IN ({_marks(creators)}) AND id NOT IN ({_marks(exclude)}) "
+            "WHERE creator_id IN (SELECT value FROM json_each(?)) "
+            "  AND id NOT IN (SELECT value FROM json_each(?)) "
             "ORDER BY distance LIMIT ?",
-            [embedding.tobytes(), *creators, *exclude, k],
+            [embedding.tobytes(), json.dumps(creators), json.dumps(exclude), k],
         )
         chunks_by_id = self.chunks([row["id"] for row in rows])
         return [(chunks_by_id[row["id"]], row["distance"]) for row in rows]
