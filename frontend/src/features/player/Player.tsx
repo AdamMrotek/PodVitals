@@ -1,26 +1,27 @@
 import { ExternalLink, Play, TvMinimalPlay } from 'lucide-react'
 import { Empty, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from '@/components/ui/empty'
-import { clock, videoId } from '@/lib/format'
+import type { CitedSource } from '@/features/chat/chatStore'
+import { clock } from '@/lib/format'
 import type { Chunk } from '@/lib/schemas'
-import type { Moment } from './moment'
+import type { Moment } from './playerStore'
 import { cn } from 'cn'
 
 interface Props {
   moment: Moment | null
-  moments: { sid: string; chunk: Chunk }[]
+  citedSources: CitedSource[]
   onPlay: (chunk: Chunk, sid: string) => void
 }
 
-export function Player({ moment, moments, onPlay }: Props) {
+export function Player({ moment, citedSources, onPlay }: Props) {
   return (
     <div className="h-full min-h-0 overflow-y-auto">
       {moment ? (
         <div className="space-y-3 p-4">
           <div className="bg-muted aspect-video overflow-hidden rounded-lg">
             <iframe
-              key={moment.key}
+              key={moment.playCount}
               className="size-full"
-              src={`https://www.youtube-nocookie.com/embed/${videoId(moment.url)}?start=${Math.floor(moment.startSec)}&autoplay=1&rel=0`}
+              src={`https://www.youtube-nocookie.com/embed/${moment.videoId}?start=${Math.floor(moment.startSec)}&autoplay=1&rel=0`}
               title={moment.title}
               allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
               allowFullScreen
@@ -38,7 +39,7 @@ export function Player({ moment, moments, onPlay }: Props) {
           {moment.excerpt && (
             <figure className="bg-muted/60 rounded-lg p-3">
               <figcaption className="text-muted-foreground mb-1 text-xs font-medium">
-                Transcript excerpt{moment.sid ? ` ${moment.sid}` : ''}
+                Transcript excerpt{moment.sourceId ? ` ${moment.sourceId}` : ''}
               </figcaption>
               <blockquote className="max-h-40 overflow-y-auto text-[13px] leading-relaxed">{moment.excerpt}</blockquote>
             </figure>
@@ -66,17 +67,17 @@ export function Player({ moment, moments, onPlay }: Props) {
         </Empty>
       )}
 
-      {moments.length > 0 && (
+      {citedSources.length > 0 && (
         <div className="border-t px-2 py-3">
           <h3 className="text-muted-foreground px-2 pb-2 text-xs font-medium">Cited in this chat</h3>
           <ul>
-            {moments.map(({ sid, chunk }) => {
-              const active = moment?.sid === sid
+            {citedSources.map(({ sourceId, chunk }) => {
+              const active = moment?.sourceId === sourceId
               return (
-                <li key={sid}>
+                <li key={sourceId}>
                   <button
                     type="button"
-                    onClick={() => onPlay(chunk, sid)}
+                    onClick={() => onPlay(chunk, sourceId)}
                     className={cn(
                       'hover:bg-muted focus-visible:ring-ring/50 grid w-full grid-cols-[auto_1fr_auto] items-start gap-2 rounded-md px-2 py-1.5 text-left outline-none focus-visible:ring-3',
                       active && 'bg-muted',
