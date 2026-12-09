@@ -1,6 +1,6 @@
 # PodVitals — Design Doc
 
-**Status:** Draft v5 (frontend, container) · 2026-12-07 · **Progress:** ✅ seed data (4 channels, 60 videos, 18 h, 181k words) · ✅ index (905 chunks) · ✅ backend (33 tests) · ✅ frontend · ✅ container builds · ⬜ eval set · ⬜ CI
+**Status:** Draft v5 (frontend, container) · 2026-12-07 · **Progress:** ✅ seed data (4 channels, 60 videos, 18 h, 181k words) · ✅ index (905 chunks) · ✅ backend (34 tests) · ✅ frontend · ✅ container builds · ⬜ eval set · ⬜ CI
 **Type:** Chat with your docs
 **Stack:** FastAPI (Python) · React + TypeScript + shadcn/ui · one SQLite file (+ sqlite-vec) · gpt-oss on Groq (OpenAI-compatible API) for answers
 
@@ -164,10 +164,10 @@ Vite + React + TypeScript + plain shadcn/ui (`components/ui/` generated, own cod
 
 I'd run it before changing the prompt, the model, the chunk size or the cutoff. The retrieval part doesn't call the LLM, so it's free and can run in CI.
 
-Today: 33 pytest tests, LLM faked. Started: 3 live flow tests (doctor filter, citations, not covered), run with `pytest --llm`; findings in `Evals: PodVitals.md`.
+Today: 34 pytest tests, LLM faked. Started: 5 live flow tests (doctor filter, citations, not covered, follow-up reply type), run with `pytest --llm`; findings in `Evals: PodVitals.md`.
 
 ### Observability
-- **One JSON log line per question:** the question, the search phrase and doctor filter, the chunk IDs found with their scores, the model, tokens, time per step (search / LLM) and any failed quote or citation checks.
+- **One JSON log line per question:** the question, the search phrase and doctor filter, the chunk IDs found with their scores, model, tokens and time per LLM call, any failed quote or citation checks, and the error kind. Written on errors too.
 - ✅ **"Why this answer?" panel:** search phrase, excerpts with scores, LLM calls, dropped checks. Was it the search or the model?
 - No extra tooling for v1. Logs plus this panel are enough for one user. In production these would go to proper traces and dashboards.
 
@@ -185,3 +185,5 @@ Today: 33 pytest tests, LLM faked. Started: 3 live flow tests (doctor filter, ci
 ## 7. How it's built
 
 Claude Code CLI, with this doc as shared context and `CLAUDE.md` for standing rules.
+
+**Backend code:** one module per job, no layer folders (too few files): routes `app.py` · the turn `chat.py` · checks and counts `checks.py` · LLM calls `llm.py` · database `search.py` · shapes `models.py`.
