@@ -1,6 +1,6 @@
 import { useCallback, useRef, useState } from 'react'
 import { ApiError, ask, MAX_FOLLOW_UPS } from '@/lib/api'
-import type { ChatResponse, Turn } from '@/lib/types'
+import type { ChatResponse, Turn } from '@/lib/schemas'
 
 export interface Exchange {
   id: number

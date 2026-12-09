@@ -1,5 +1,5 @@
 import { Button } from '@/components/ui/button'
-import type { Creator } from '@/lib/types'
+import type { Creator } from '@/lib/schemas'
 
 const EXAMPLES = [
   'Do they agree on the fastest way to lower LDL cholesterol?',

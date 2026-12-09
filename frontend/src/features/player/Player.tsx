@@ -1,7 +1,7 @@
 import { ExternalLink, Play, TvMinimalPlay } from 'lucide-react'
 import { Empty, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from '@/components/ui/empty'
 import { clock, videoId } from '@/lib/format'
-import type { Chunk } from '@/lib/types'
+import type { Chunk } from '@/lib/schemas'
 import type { Moment } from './moment'
 import { cn } from 'cn'
 

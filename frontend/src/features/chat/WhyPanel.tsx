@@ -1,7 +1,7 @@
 import { ChevronRight } from 'lucide-react'
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible'
 import { clock } from '@/lib/format'
-import type { Chunk, Debug } from '@/lib/types'
+import type { Chunk, Debug } from '@/lib/schemas'
 import { cn } from 'cn'
 
 /** "Why this answer?": what was searched, what came back and how close, and what the checks dropped. */

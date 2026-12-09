@@ -3,7 +3,7 @@ import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
 import { Button } from '@/components/ui/button'
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip'
 import { clock } from '@/lib/format'
-import type { ChatResponse, Chunk, Doctor, Overview, Stance, Stats } from '@/lib/types'
+import type { ChatResponse, Chunk, Doctor, Overview, Stance, Stats } from '@/lib/schemas'
 import { cn } from 'cn'
 import { WhyPanel } from './WhyPanel'
 
