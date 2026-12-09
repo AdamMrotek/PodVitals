@@ -2,7 +2,7 @@ import { AlertCircle, RotateCcw } from 'lucide-react'
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
 import { Button } from '@/components/ui/button'
 import { Skeleton } from '@/components/ui/skeleton'
-import type { Chunk } from '@/lib/types'
+import type { Chunk } from '@/lib/schemas'
 import { Answer } from './Answer'
 import type { Exchange as ExchangeData } from './useChat'
 

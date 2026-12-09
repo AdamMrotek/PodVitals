@@ -2,7 +2,7 @@ import { ChevronRight } from 'lucide-react'
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible'
 import { Skeleton } from '@/components/ui/skeleton'
 import { clock, shortDate } from '@/lib/format'
-import type { Creator, Video } from '@/lib/types'
+import type { Creator, Video } from '@/lib/schemas'
 import { cn } from 'cn'
 
 interface Props {

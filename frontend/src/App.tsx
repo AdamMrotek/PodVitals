@@ -10,7 +10,7 @@ import { Library } from '@/features/library/Library'
 import { momentFromChunk, videoOf, type Moment } from '@/features/player/moment'
 import { Player } from '@/features/player/Player'
 import { getLibrary } from '@/lib/api'
-import type { Chunk, Creator, Video } from '@/lib/types'
+import type { Chunk, Creator, Video } from '@/lib/schemas'
 
 const isDesktop = () => window.matchMedia('(min-width: 1024px)').matches
 

@@ -1,4 +1,4 @@
-import type { Chunk } from '@/lib/types'
+import type { Chunk } from '@/lib/schemas'
 
 /** What the player shows: a cited excerpt, or a whole video picked in the library. */
 export interface Moment {
