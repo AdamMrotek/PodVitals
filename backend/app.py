@@ -52,10 +52,13 @@ def chat(body: ChatRequest, request: Request) -> ChatResponse:
     # A sync route: FastAPI runs it in a worker thread, so slow LLM calls don't block the server.
     response = run_turn(_lib(request), body.question, body.history)
     # One JSON line per question (design doc §5): the debug info, with hits as [S#, chunk id, distance].
-    d = response.debug
+    debug = response.debug
     log.info(json.dumps({
-        "question": body.question, "turn": len(body.history) + 1, "answered": response.turn is not None,
-        **d.model_dump(exclude={"hits"}), "hits": [[h.sid, h.chunk.id, h.distance] for h in d.hits],
+        "question": body.question,
+        "turn": len(body.history) + 1,
+        "answered": response.turn is not None,
+        **debug.model_dump(exclude={"hits"}),
+        "hits": [[hit.sid, hit.chunk.id, hit.distance] for hit in debug.hits],
     }))
     return response
 

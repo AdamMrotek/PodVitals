@@ -57,8 +57,8 @@ def _client() -> OpenAI:
 
 
 def _call[T: BaseModel](model: str, output: type[T], messages: list[dict], effort: str) -> tuple[T, dict]:
-    t0 = time.monotonic()
-    resp = _client().chat.completions.create(  # type: ignore[call-overload]
+    started = time.monotonic()
+    response = _client().chat.completions.create(  # type: ignore[call-overload]
         model=model,
         messages=messages,
         response_format={"type": "json_schema", "json_schema": {
@@ -66,20 +66,20 @@ def _call[T: BaseModel](model: str, output: type[T], messages: list[dict], effor
         }},
         reasoning_effort=effort,
     )
-    msg = resp.choices[0].message
-    if not msg.content:
-        raise LLMError(getattr(msg, "refusal", None) or "empty reply")
+    message = response.choices[0].message
+    if not message.content:
+        raise LLMError(getattr(message, "refusal", None) or "empty reply")
     try:
-        parsed = output.model_validate_json(msg.content)
-    except ValidationError as e:
-        raise LLMError(f"reply doesn't match {output.__name__}: {e}") from e
-    u = resp.usage
+        parsed = output.model_validate_json(message.content)
+    except ValidationError as error:
+        raise LLMError(f"reply doesn't match {output.__name__}: {error}") from error
+    tokens = response.usage
     usage = {
         "model": model,
-        "ms": round((time.monotonic() - t0) * 1000),
-        "prompt_tokens": u.prompt_tokens if u else None,
-        "cached_tokens": getattr(getattr(u, "prompt_tokens_details", None), "cached_tokens", None),
-        "completion_tokens": u.completion_tokens if u else None,
+        "ms": round((time.monotonic() - started) * 1000),
+        "prompt_tokens": tokens.prompt_tokens if tokens else None,
+        "cached_tokens": getattr(getattr(tokens, "prompt_tokens_details", None), "cached_tokens", None),
+        "completion_tokens": tokens.completion_tokens if tokens else None,
     }
     return parsed, usage
 
@@ -122,12 +122,14 @@ def strict_schema(model: type[BaseModel]) -> dict:
 
     return to_strict(schema)
 
+
 # 1. Prep ---------------------------------------------------------------------------------------
 
 def prep(question: str, earlier: list[str], creators: dict[str, str]) -> tuple[SearchPlan, dict]:
-    channels = "\n".join(f"- {cid}: {name}" for cid, name in creators.items())
+    channels = "\n".join(f"- {creator_id}: {name}" for creator_id, name in creators.items())
     system = (PROMPTS / "prep.md").read_text().replace("{channels}", channels)
-    user = "".join(f"Earlier question: {q}\n" for q in earlier) + f"Question: {question}"
+    user = "".join(f"Earlier question: {earlier_question}\n" for earlier_question in earlier)
+    user += f"Question: {question}"
     return _call(PREP_MODEL, SearchPlan, [
         {"role": "system", "content": system},
         {"role": "user", "content": user},
@@ -141,10 +143,10 @@ def answer(turns: list[PromptTurn]) -> tuple[DraftOverview | Message, dict]:
     # The chat only grows at the end and earlier turns are rebuilt byte for byte, so Groq's prompt
     # cache can reuse everything before the last question.
     messages: list[dict] = [{"role": "system", "content": (PROMPTS / "answer.md").read_text()}]
-    for t in turns:
-        messages.append({"role": "user", "content": _user_message(t)})
-        if t.answer is not None:
-            messages.append({"role": "assistant", "content": json.dumps({"reply": t.answer.model_dump()})})
+    for turn in turns:
+        messages.append({"role": "user", "content": _user_message(turn)})
+        if turn.answer is not None:
+            messages.append({"role": "assistant", "content": json.dumps({"reply": turn.answer.model_dump()})})
     if len(turns) == 1:
         first, usage = _call(ANSWER_MODEL, FirstAnswer, messages, effort="medium")
         return first.reply, usage
@@ -155,15 +157,17 @@ def answer(turns: list[PromptTurn]) -> tuple[DraftOverview | Message, dict]:
 def _user_message(turn: PromptTurn) -> str:
     if turn.sources:
         excerpts = "\n\n".join(
-            f'[{sid}] Channel: {c.creator_name} ({c.creator_id}) | Video: "{c.title}" | {timestamp(c.start_sec)}'
-            f'\n"{c.text}"'
-            for sid, c in turn.sources.items()
+            f'[{source_id}] Channel: {chunk.creator_name} ({chunk.creator_id}) | Video: "{chunk.title}" | '
+            f'{timestamp(chunk.start_sec)}\n"{chunk.text}"'
+            for source_id, chunk in turn.sources.items()
         )
     else:
         excerpts = "(no new excerpts: use the ones above)"
     return f"Excerpts:\n\n{excerpts}\n\nQuestion: {turn.question}"
 
 
-def timestamp(sec: float) -> str:
-    h, rest = divmod(int(sec), 3600)
-    return f"{h}:{rest // 60:02d}:{rest % 60:02d}" if h else f"{rest // 60}:{rest % 60:02d}"
+def timestamp(seconds: float) -> str:
+    """1:02:03, or 2:03 under an hour."""
+    hours, rest = divmod(int(seconds), 3600)
+    minutes, seconds_left = divmod(rest, 60)
+    return f"{hours}:{minutes:02d}:{seconds_left:02d}" if hours else f"{minutes}:{seconds_left:02d}"

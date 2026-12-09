@@ -21,7 +21,7 @@ from pydantic import (
 )
 
 CREATORS_FILE = Path(__file__).resolve().parent.parent / "config" / "creators.yaml"
-CREATOR_IDS: list[str] = [c["id"] for c in yaml.safe_load(CREATORS_FILE.read_text())["creators"]]
+CREATOR_IDS: list[str] = [creator["id"] for creator in yaml.safe_load(CREATORS_FILE.read_text())["creators"]]
 
 
 def _known_creator(v: str) -> str:
