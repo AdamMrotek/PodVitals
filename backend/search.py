@@ -43,11 +43,12 @@ class Library:
         self._db.row_factory = sqlite3.Row  # columns by name
         self._lock = threading.Lock()  # one connection, shared by FastAPI's worker threads
 
-        meta = {r["key"]: r["value"] for r in self._query("SELECT key, value FROM meta")}
+        meta = {row["key"]: row["value"] for row in self._query("SELECT key, value FROM meta")}
         self._query_prefix = meta["query_prefix"]
         # The same model that embedded the chunks (build_index.py records it in `meta`).
         self._model = TextEmbedding(meta["embed_model"])
-        self.creators = {r["id"]: r["name"] for r in self._query("SELECT id, name FROM creators ORDER BY rowid")}
+        creator_rows = self._query("SELECT id, name FROM creators ORDER BY rowid")
+        self.creators = {row["id"]: row["name"] for row in creator_rows}
         if list(self.creators) != CREATOR_IDS:
             raise RuntimeError("config/creators.yaml and the index differ: re-run scripts/build_index.py")
 
@@ -59,8 +60,11 @@ class Library:
         """Doctors and their videos, newest first, for the sidebar."""
         sql = ("SELECT id, title, url, published_at, duration_sec, thumbnail_url FROM videos "
                "WHERE creator_id = ? ORDER BY published_at DESC")
-        return [Creator(id=cid, name=name, videos=[Video(**dict(r)) for r in self._query(sql, [cid])])
-                for cid, name in self.creators.items()]
+        creators = []
+        for creator_id, name in self.creators.items():
+            videos = [Video(**dict(row)) for row in self._query(sql, [creator_id])]
+            creators.append(Creator(id=creator_id, name=name, videos=videos))
+        return creators
 
     def chunks(self, ids: list[int]) -> dict[int, Chunk]:
         """The only query that reads chunks: by id, with their video and channel."""
@@ -73,18 +77,19 @@ class Library:
             f"WHERE c.id IN ({_marks(ids)})",
             ids,
         )
-        return {r["id"]: Chunk(**dict(r)) for r in rows}
+        return {row["id"]: Chunk(**dict(row)) for row in rows}
 
     def search(self, phrase: str, creator_ids: list[str], exclude: list[int], k: int) -> list[tuple[Chunk, float]]:
         """The one fixed search: the k nearest chunks, optionally only these creators, minus `exclude`.
         -> [(chunk, cosine distance)], closest first (0 = same meaning)."""
-        vec = next(iter(self._model.embed([self._query_prefix + phrase])))
-        vec = (vec / np.linalg.norm(vec)).astype(np.float32)
+        embedding = next(iter(self._model.embed([self._query_prefix + phrase])))
+        embedding = (embedding / np.linalg.norm(embedding)).astype(np.float32)
+        creators = creator_ids or CREATOR_IDS
         rows = self._query(
             "SELECT id, vec_distance_cosine(embedding, ?) AS distance FROM chunks "
-            f"WHERE creator_id IN ({_marks(creator_ids or CREATOR_IDS)}) AND id NOT IN ({_marks(exclude)}) "
+            f"WHERE creator_id IN ({_marks(creators)}) AND id NOT IN ({_marks(exclude)}) "
             "ORDER BY distance LIMIT ?",
-            [vec.tobytes(), *(creator_ids or CREATOR_IDS), *exclude, k],
+            [embedding.tobytes(), *creators, *exclude, k],
         )
-        found = self.chunks([r["id"] for r in rows])
-        return [(found[r["id"]], r["distance"]) for r in rows]
+        chunks_by_id = self.chunks([row["id"] for row in rows])
+        return [(chunks_by_id[row["id"]], row["distance"]) for row in rows]
