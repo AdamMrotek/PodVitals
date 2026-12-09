@@ -2,40 +2,43 @@ import { AlertCircle, Info, Play, RotateCcw, SearchX } from 'lucide-react'
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
 import { Button } from '@/components/ui/button'
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip'
+import type { PlaySourceHandler } from '@/features/player/playerStore'
 import { clock } from '@/lib/format'
 import type { ChatResponse, Chunk, Doctor, Overview, Stance, Stats } from '@/lib/schemas'
 import { cn } from 'cn'
 import { WhyPanel } from './WhyPanel'
 
-type PlayFn = (chunk: Chunk, sid: string) => void
-
-const STANCE: Record<Stance, { label: string; text: string; bg: string }> = {
-  supports: { label: 'Supports', text: 'text-supports', bg: 'bg-supports' },
-  mixed: { label: 'Mixed', text: 'text-mixed', bg: 'bg-mixed' },
-  against: { label: 'Against', text: 'text-against', bg: 'bg-against' },
+const STANCE_STYLE: Record<Stance, { label: string; textColor: string; background: string }> = {
+  supports: { label: 'Supports', textColor: 'text-supports', background: 'bg-supports' },
+  mixed: { label: 'Mixed', textColor: 'text-mixed', background: 'bg-mixed' },
+  against: { label: 'Against', textColor: 'text-against', background: 'bg-against' },
 }
 
-/** The model is told not to write IDs in its text; drop any that slip through. */
-const clean = (text: string) => text.replace(/\s*[[(]S\d+(?:\s*,\s*S\d+)*[\])]/g, '')
+/** The model is told not to write source IDs like "(S3, S4)" in its text; drop any that slip through. */
+function removeSourceIds(text: string): string {
+  return text.replace(/\s*[[(]S\d+(?:\s*,\s*S\d+)*[\])]/g, '')
+}
 
-export function Answer({
-  response,
-  names,
-  onPlay,
-  onRetry,
-}: {
+function nameOf(creatorId: string, creatorNames: Record<string, string>): string {
+  return creatorNames[creatorId] ?? creatorId
+}
+
+export interface AnswerProps {
   response: ChatResponse
-  names: Record<string, string>
-  onPlay: PlayFn
+  creatorNames: Record<string, string>
+  onPlay: PlaySourceHandler
   onRetry: () => void
-}) {
+}
+
+/** The server's reply: an overview of the doctors, a short message, or why there's no answer. */
+export function Answer({ response, creatorNames, onPlay, onRetry }: AnswerProps) {
   const { answer, debug } = response
 
   if (answer.type === 'overview') {
     return (
       <div className="space-y-3">
-        <OverviewCard overview={answer} stats={response.stats} sources={response.sources} names={names} onPlay={onPlay} />
-        <WhyPanel debug={debug} cited={response.sources} names={names} onPlay={onPlay} />
+        <OverviewCard overview={answer} stats={response.stats} sources={response.sources} creatorNames={creatorNames} onPlay={onPlay} />
+        <WhyPanel debug={debug} citedSources={response.sources} creatorNames={creatorNames} onPlay={onPlay} />
       </div>
     )
   }
@@ -58,54 +61,57 @@ export function Answer({
             </Button>
           )}
         </Alert>
-        {debug.hits.length > 0 && <WhyPanel debug={debug} cited={{}} names={names} onPlay={onPlay} />}
+        {debug.hits.length > 0 && <WhyPanel debug={debug} citedSources={{}} creatorNames={creatorNames} onPlay={onPlay} />}
       </div>
     )
   }
 
+  const citedSourceIds = answer.sources.filter((sourceId) => sourceId in response.sources)
   return (
     <div className="space-y-3">
       <div className="bg-card ring-foreground/10 rounded-xl px-4 py-3 text-[15px] leading-relaxed ring-1">
-        <p className="text-pretty whitespace-pre-line">{clean(answer.text)}</p>
-        {answer.sources.length > 0 && (
+        <p className="text-pretty whitespace-pre-line">{removeSourceIds(answer.text)}</p>
+        {citedSourceIds.length > 0 && (
           <div className="mt-2 flex flex-wrap gap-1.5">
-            {answer.sources.map((sid) =>
-              response.sources[sid] ? <SourceButton key={sid} sid={sid} chunk={response.sources[sid]} onPlay={onPlay} showTitle /> : null,
-            )}
+            {citedSourceIds.map((sourceId) => (
+              <SourceButton key={sourceId} sourceId={sourceId} chunk={response.sources[sourceId]} onPlay={onPlay} showTitle />
+            ))}
           </div>
         )}
         <div className="mt-3">
           <Disclaimer />
         </div>
       </div>
-      <WhyPanel debug={debug} cited={response.sources} names={names} onPlay={onPlay} />
+      <WhyPanel debug={debug} citedSources={response.sources} creatorNames={creatorNames} onPlay={onPlay} />
     </div>
   )
 }
 
-function OverviewCard({
-  overview,
-  stats,
-  sources,
-  names,
-  onPlay,
-}: {
+interface OverviewCardProps {
   overview: Overview
   stats: Stats | null
   sources: Record<string, Chunk>
-  names: Record<string, string>
-  onPlay: PlayFn
-}) {
+  creatorNames: Record<string, string>
+  onPlay: PlaySourceHandler
+}
+
+function OverviewCard({ overview, stats, sources, creatorNames, onPlay }: OverviewCardProps) {
   return (
     <article className="bg-card ring-foreground/10 overflow-hidden rounded-xl ring-1">
       <div className="space-y-4 p-4 sm:p-5">
-        <p className="max-w-[68ch] text-[15px] leading-relaxed text-pretty">{clean(overview.overview)}</p>
-        {stats && <Confidence stats={stats} doctors={overview.doctors} names={names} />}
+        <p className="max-w-[68ch] text-[15px] leading-relaxed text-pretty">{removeSourceIds(overview.overview)}</p>
+        {stats && <Confidence stats={stats} doctors={overview.doctors} creatorNames={creatorNames} />}
       </div>
       {overview.doctors.length > 0 && (
         <ul className="divide-y border-t">
-          {overview.doctors.map((d) => (
-            <DoctorRow key={d.creator_id} doctor={d} name={names[d.creator_id] ?? d.creator_id} sources={sources} onPlay={onPlay} />
+          {overview.doctors.map((doctor) => (
+            <DoctorRow
+              key={doctor.creator_id}
+              doctor={doctor}
+              name={nameOf(doctor.creator_id, creatorNames)}
+              sources={sources}
+              onPlay={onPlay}
+            />
           ))}
         </ul>
       )}
@@ -116,10 +122,20 @@ function OverviewCard({
   )
 }
 
+interface ConfidenceProps {
+  stats: Stats
+  doctors: Doctor[]
+  creatorNames: Record<string, string>
+}
+
 /** Computed in code by the backend, never by the model (design doc §4). */
-function Confidence({ stats, doctors, names }: { stats: Stats; doctors: Doctor[]; names: Record<string, string> }) {
-  const counts = { supports: 0, mixed: 0, against: 0 }
-  doctors.forEach((d) => counts[d.stance]++)
+function Confidence({ stats, doctors, creatorNames }: ConfidenceProps) {
+  const stanceCounts: Record<Stance, number> = { supports: 0, mixed: 0, against: 0 }
+  for (const doctor of doctors) {
+    stanceCounts[doctor.stance] += 1
+  }
+  const agreementLabel = `${stanceCounts.supports} supports, ${stanceCounts.mixed} mixed, ${stanceCounts.against} against`
+
   return (
     <div className="bg-muted/50 grid gap-3 rounded-lg p-3 text-sm sm:grid-cols-2 sm:gap-6">
       <div className="space-y-1.5">
@@ -129,8 +145,11 @@ function Confidence({ stats, doctors, names }: { stats: Stats; doctors: Doctor[]
         </div>
         <div className="flex items-center gap-2">
           <span className="flex gap-1" aria-hidden>
-            {Array.from({ length: stats.of }, (_, i) => (
-              <span key={i} className={cn('size-2.5 rounded-full', i < stats.doctors ? 'bg-foreground' : 'ring-foreground/25 ring-1 ring-inset')} />
+            {Array.from({ length: stats.of }, (_, position) => (
+              <span
+                key={position}
+                className={cn('size-2.5 rounded-full', position < stats.doctors ? 'bg-foreground' : 'ring-foreground/25 ring-1 ring-inset')}
+              />
             ))}
           </span>
           <span>
@@ -146,14 +165,14 @@ function Confidence({ stats, doctors, names }: { stats: Stats; doctors: Doctor[]
       </div>
       <div className="space-y-1.5">
         <div className="text-muted-foreground text-xs font-medium">Agreement</div>
-        <div className="flex h-2 gap-0.5 overflow-hidden rounded-full" role="img" aria-label={`${counts.supports} supports, ${counts.mixed} mixed, ${counts.against} against`}>
-          {doctors.map((d) => (
-            <Tooltip key={d.creator_id}>
+        <div className="flex h-2 gap-0.5 overflow-hidden rounded-full" role="img" aria-label={agreementLabel}>
+          {doctors.map((doctor) => (
+            <Tooltip key={doctor.creator_id}>
               <TooltipTrigger asChild>
-                <span className={cn('flex-1', STANCE[d.stance].bg)} />
+                <span className={cn('flex-1', STANCE_STYLE[doctor.stance].background)} />
               </TooltipTrigger>
               <TooltipContent>
-                {names[d.creator_id] ?? d.creator_id}: {STANCE[d.stance].label.toLowerCase()}
+                {nameOf(doctor.creator_id, creatorNames)}: {STANCE_STYLE[doctor.stance].label.toLowerCase()}
               </TooltipContent>
             </Tooltip>
           ))}
@@ -179,31 +198,41 @@ function ConfidenceHelp() {
   )
 }
 
-function DoctorRow({ doctor, name, sources, onPlay }: { doctor: Doctor; name: string; sources: Record<string, Chunk>; onPlay: PlayFn }) {
-  const s = STANCE[doctor.stance]
-  const quoteChunk = doctor.quote_source ? sources[doctor.quote_source] : undefined
-  const others = doctor.sources.filter((sid) => sid !== doctor.quote_source && sources[sid])
+interface DoctorRowProps {
+  doctor: Doctor
+  name: string
+  sources: Record<string, Chunk>
+  onPlay: PlaySourceHandler
+}
+
+/** One doctor's stance, summary, quote, and the clips behind them. */
+function DoctorRow({ doctor, name, sources, onPlay }: DoctorRowProps) {
+  const stanceStyle = STANCE_STYLE[doctor.stance]
+  const quoteSourceId = doctor.quote && doctor.quote_source && doctor.quote_source in sources ? doctor.quote_source : null
+  // The quote already has its own button; list the other clips after it.
+  const otherSourceIds = doctor.sources.filter((sourceId) => sourceId !== quoteSourceId && sourceId in sources)
+
   return (
     <li className="grid gap-x-4 gap-y-1.5 px-4 py-3.5 sm:grid-cols-[11rem_1fr] sm:px-5">
       <div>
         <p className="text-sm font-medium">{name}</p>
-        <p className={cn('flex items-center gap-1.5 text-xs font-medium', s.text)}>
-          <span className={cn('size-1.5 rounded-full', s.bg)} />
-          {s.label}
+        <p className={cn('flex items-center gap-1.5 text-xs font-medium', stanceStyle.textColor)}>
+          <span className={cn('size-1.5 rounded-full', stanceStyle.background)} />
+          {stanceStyle.label}
         </p>
       </div>
       <div className="min-w-0 space-y-2">
-        <p className="text-muted-foreground text-sm leading-relaxed text-pretty">{clean(doctor.summary)}</p>
-        {doctor.quote && quoteChunk && (
+        <p className="text-muted-foreground text-sm leading-relaxed text-pretty">{removeSourceIds(doctor.summary)}</p>
+        {doctor.quote && quoteSourceId && (
           <blockquote className="flex flex-wrap items-baseline gap-x-2 gap-y-1 text-sm">
             <span className="italic">“{doctor.quote}”</span>
-            <SourceButton sid={doctor.quote_source!} chunk={quoteChunk} onPlay={onPlay} />
+            <SourceButton sourceId={quoteSourceId} chunk={sources[quoteSourceId]} onPlay={onPlay} />
           </blockquote>
         )}
-        {(others.length > 0 || (!doctor.quote && doctor.sources.length > 0)) && (
+        {otherSourceIds.length > 0 && (
           <div className="flex flex-wrap gap-1.5">
-            {(doctor.quote ? others : doctor.sources.filter((sid) => sources[sid])).map((sid) => (
-              <SourceButton key={sid} sid={sid} chunk={sources[sid]} onPlay={onPlay} showTitle />
+            {otherSourceIds.map((sourceId) => (
+              <SourceButton key={sourceId} sourceId={sourceId} chunk={sources[sourceId]} onPlay={onPlay} showTitle />
             ))}
           </div>
         )}
@@ -212,11 +241,20 @@ function DoctorRow({ doctor, name, sources, onPlay }: { doctor: Doctor; name: st
   )
 }
 
-export function SourceButton({ sid, chunk, onPlay, showTitle }: { sid: string; chunk: Chunk; onPlay: PlayFn; showTitle?: boolean }) {
+export interface SourceButtonProps {
+  sourceId: string
+  chunk: Chunk
+  onPlay: PlaySourceHandler
+  /** Show the video title next to the timestamp. */
+  showTitle?: boolean
+}
+
+/** A timestamp that plays the cited moment. */
+export function SourceButton({ sourceId, chunk, onPlay, showTitle = false }: SourceButtonProps) {
   return (
     <Tooltip>
       <TooltipTrigger asChild>
-        <Button variant="outline" size="xs" className="max-w-full tabular-nums" onClick={() => onPlay(chunk, sid)}>
+        <Button variant="outline" size="xs" className="max-w-full tabular-nums" onClick={() => onPlay(chunk, sourceId)}>
           <Play className="fill-current" />
           {clock(chunk.start_sec)}
           {showTitle && <span className="text-muted-foreground max-w-56 truncate font-normal">{chunk.title}</span>}

@@ -1,23 +1,41 @@
 import { ChevronRight } from 'lucide-react'
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible'
+import type { PlaySourceHandler } from '@/features/player/playerStore'
 import { clock } from '@/lib/format'
-import type { Chunk, Debug } from '@/lib/schemas'
+import type { Chunk, Debug, LlmCall } from '@/lib/schemas'
 import { cn } from 'cn'
 
-/** "Why this answer?": what was searched, what came back and how close, and what the checks dropped. */
-export function WhyPanel({
-  debug,
-  cited,
-  names,
-  onPlay,
-}: {
+function seconds(milliseconds: number): string {
+  return `${(milliseconds / 1000).toFixed(1)} s`
+}
+
+/** "openai/gpt-oss-120b · 2.1 s · 1830 in (1024 cached) · 412 out" */
+function describeLlmCall(llmCall: LlmCall): string {
+  const tokensIn = llmCall.prompt_tokens ?? '?'
+  const cached = llmCall.cached_tokens ? ` (${llmCall.cached_tokens} cached)` : ''
+  const tokensOut = llmCall.completion_tokens ?? '?'
+  return `${llmCall.model} · ${seconds(llmCall.ms)} · ${tokensIn} in${cached} · ${tokensOut} out`
+}
+
+export interface WhyPanelProps {
   debug: Debug
-  cited: Record<string, Chunk>
-  names: Record<string, string>
-  onPlay: (chunk: Chunk, sid: string) => void
-}) {
-  const filter = debug.doctors.length ? debug.doctors.map((d) => names[d] ?? d).join(', ') : 'All channels'
-  const ms = debug.llm_calls.reduce((n, c) => n + (typeof c.ms === 'number' ? c.ms : 0), 0)
+  /** The excerpts the answer cites, by source ID: marked "Cited" in the table. */
+  citedSources: Record<string, Chunk>
+  creatorNames: Record<string, string>
+  onPlay: PlaySourceHandler
+}
+
+/** "Why this answer?": what was searched, what came back and how close, and what the checks dropped. */
+export function WhyPanel({ debug, citedSources, creatorNames, onPlay }: WhyPanelProps) {
+  let channels = 'All channels'
+  if (debug.doctors.length > 0) {
+    channels = debug.doctors.map((creatorId) => creatorNames[creatorId] ?? creatorId).join(', ')
+  }
+  let totalMilliseconds = 0
+  for (const llmCall of debug.llm_calls) {
+    totalMilliseconds += llmCall.ms
+  }
+
   return (
     <Collapsible className="group/why">
       <CollapsibleTrigger className="text-muted-foreground hover:text-foreground focus-visible:ring-ring/50 inline-flex items-center gap-1 rounded-md px-1 text-xs font-medium outline-none focus-visible:ring-3">
@@ -30,18 +48,17 @@ export function WhyPanel({
             <dt className="text-muted-foreground">Searched for</dt>
             <dd className="font-medium">{debug.search_phrase ? `“${debug.search_phrase}”` : '—'}</dd>
             <dt className="text-muted-foreground">Channels</dt>
-            <dd>{filter}</dd>
+            <dd>{channels}</dd>
             {debug.llm_calls.length > 0 && (
               <>
                 <dt className="text-muted-foreground">AI calls</dt>
                 <dd className="tabular-nums">
-                  {debug.llm_calls.map((c, i) => (
-                    <span key={i} className="block">
-                      {String(c.model)} · {(Number(c.ms) / 1000).toFixed(1)} s · {String(c.prompt_tokens ?? '?')} in
-                      {c.cached_tokens ? ` (${String(c.cached_tokens)} cached)` : ''} · {String(c.completion_tokens ?? '?')} out
+                  {debug.llm_calls.map((llmCall, position) => (
+                    <span key={position} className="block">
+                      {describeLlmCall(llmCall)}
                     </span>
                   ))}
-                  <span className="text-muted-foreground block">{(ms / 1000).toFixed(1)} s in total</span>
+                  <span className="text-muted-foreground block">{seconds(totalMilliseconds)} in total</span>
                 </dd>
               </>
             )}
@@ -70,27 +87,28 @@ export function WhyPanel({
                     </tr>
                   </thead>
                   <tbody>
-                    {debug.hits.map((h) => (
-                      <tr key={h.sid} className="border-b last:border-0">
-                        <td className="py-1.5 pr-2 tabular-nums">{h.sid}</td>
-                        <td className="py-1.5 pr-2">
-                          <button
-                            type="button"
-                            className="hover:text-foreground block w-full truncate text-left underline-offset-2 hover:underline"
-                            onClick={() => onPlay(h.chunk, h.sid)}
-                            title={h.chunk.title}
-                          >
-                            <span className="text-muted-foreground">{h.chunk.creator_name} · </span>
-                            {h.chunk.title}
-                          </button>
-                        </td>
-                        <td className="py-1.5 pr-2 text-right tabular-nums">{clock(h.chunk.start_sec)}</td>
-                        <td className="py-1.5 pr-2 text-right tabular-nums">{h.distance.toFixed(3)}</td>
-                        <td className={cn('py-1.5', cited[h.sid] ? 'font-medium' : 'text-muted-foreground')}>
-                          {cited[h.sid] ? 'Cited' : '—'}
-                        </td>
-                      </tr>
-                    ))}
+                    {debug.hits.map((hit) => {
+                      const cited = hit.sid in citedSources
+                      return (
+                        <tr key={hit.sid} className="border-b last:border-0">
+                          <td className="py-1.5 pr-2 tabular-nums">{hit.sid}</td>
+                          <td className="py-1.5 pr-2">
+                            <button
+                              type="button"
+                              className="hover:text-foreground block w-full truncate text-left underline-offset-2 hover:underline"
+                              onClick={() => onPlay(hit.chunk, hit.sid)}
+                              title={hit.chunk.title}
+                            >
+                              <span className="text-muted-foreground">{hit.chunk.creator_name} · </span>
+                              {hit.chunk.title}
+                            </button>
+                          </td>
+                          <td className="py-1.5 pr-2 text-right tabular-nums">{clock(hit.chunk.start_sec)}</td>
+                          <td className="py-1.5 pr-2 text-right tabular-nums">{hit.distance.toFixed(3)}</td>
+                          <td className={cn('py-1.5', cited ? 'font-medium' : 'text-muted-foreground')}>{cited ? 'Cited' : '—'}</td>
+                        </tr>
+                      )
+                    })}
                   </tbody>
                 </table>
               </div>
@@ -101,8 +119,8 @@ export function WhyPanel({
             <div>
               <p className="text-muted-foreground mb-1">Removed by the checks</p>
               <ul className="list-disc space-y-0.5 pl-4">
-                {debug.problems.map((p, i) => (
-                  <li key={i}>{p}</li>
+                {debug.problems.map((problem, position) => (
+                  <li key={position}>{problem}</li>
                 ))}
               </ul>
             </div>

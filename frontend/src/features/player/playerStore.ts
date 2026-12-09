@@ -16,9 +16,12 @@ export interface Moment {
   sourceId: string | null
 }
 
+/** What a timestamp button calls: play this cited excerpt. Shared by every component that shows one. */
+export type PlaySourceHandler = (chunk: Chunk, sourceId: string) => void
+
 interface PlayerState {
   moment: Moment | null
-  playSource: (chunk: Chunk, sourceId: string) => void
+  playSource: PlaySourceHandler
   playVideo: (creator: Creator, video: Video) => void
   stop: () => void
 }
