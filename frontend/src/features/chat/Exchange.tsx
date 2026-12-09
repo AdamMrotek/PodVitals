@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button'
 import { Skeleton } from '@/components/ui/skeleton'
 import type { Chunk } from '@/lib/schemas'
 import { Answer } from './Answer'
-import type { Exchange as ExchangeData } from './useChat'
+import type { Exchange as ExchangeData } from './chatStore'
 
 /** One question and its answer, error or loading state. */
 export function Exchange({
@@ -21,9 +21,9 @@ export function Exchange({
   return (
     <>
       <h2 className="text-lg leading-snug font-semibold tracking-tight text-balance">{exchange.question}</h2>
-      {exchange.response ? (
+      {exchange.status === 'answered' ? (
         <Answer response={exchange.response} names={names} onPlay={onPlay} onRetry={onRetry} />
-      ) : exchange.error ? (
+      ) : exchange.status === 'failed' ? (
         <Alert variant="destructive">
           <AlertCircle />
           <AlertTitle>No answer this time</AlertTitle>

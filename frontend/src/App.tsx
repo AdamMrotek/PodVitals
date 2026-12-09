@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button'
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from '@/components/ui/sheet'
 import { Composer } from '@/features/chat/Composer'
 import { Exchange } from '@/features/chat/Exchange'
-import { useChat } from '@/features/chat/useChat'
+import { citedSourcesOf, isChatFull, useChatStore } from '@/features/chat/chatStore'
 import { Welcome } from '@/features/chat/Welcome'
 import { Library } from '@/features/library/Library'
 import { momentFromChunk, videoOf, type Moment } from '@/features/player/moment'
@@ -20,7 +20,7 @@ export default function App() {
   const [moment, setMoment] = useState<Moment | null>(null)
   const [libraryOpen, setLibraryOpen] = useState(false)
   const [playerOpen, setPlayerOpen] = useState(false)
-  const chat = useChat()
+  const chat = useChatStore()
   const lastRef = useRef<HTMLDivElement>(null)
   const playKey = useRef(0)
 
@@ -32,21 +32,17 @@ export default function App() {
   const last = chat.exchanges.at(-1)
   useEffect(() => {
     lastRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-  }, [last?.id, last?.response, last?.error])
+  }, [last?.id, last?.status])
 
   const names = useMemo(() => {
     const map: Record<string, string> = {}
     creators?.forEach((c) => (map[c.id] = c.name))
-    chat.exchanges.forEach((x) => Object.values(x.response?.sources ?? {}).forEach((c) => (map[c.creator_id] ??= c.creator_name)))
+    chat.exchanges.forEach((x) => x.status === 'answered' && Object.values(x.response.sources).forEach((c) => (map[c.creator_id] ??= c.creator_name)))
     return map
   }, [creators, chat.exchanges])
 
   // Every excerpt the chat has cited, in order: S# never change within a chat.
-  const cited = useMemo(() => {
-    const seen = new Map<string, Chunk>()
-    chat.exchanges.forEach((x) => Object.entries(x.response?.sources ?? {}).forEach(([sid, c]) => seen.set(sid, c)))
-    return [...seen].map(([sid, chunk]) => ({ sid, chunk }))
-  }, [chat.exchanges])
+  const cited = useMemo(() => citedSourcesOf(chat.exchanges).map(({ sourceId, chunk }) => ({ sid: sourceId, chunk })), [chat.exchanges])
   const citedVideos = useMemo(() => new Set(cited.map((c) => c.chunk.video_id)), [cited])
 
   const show = useCallback((m: Omit<Moment, 'key'>) => {
@@ -103,7 +99,7 @@ export default function App() {
           <div className="min-h-0 flex-1 overflow-y-auto">
             <div className="mx-auto w-full max-w-3xl px-4 py-6 sm:px-6">
               {chat.exchanges.length === 0 ? (
-                <Welcome creators={creators} onAsk={chat.send} />
+                <Welcome creators={creators} onAsk={(question) => void chat.send(question)} />
               ) : (
                 <div className="space-y-10 pb-[40vh]">
                   {chat.exchanges.map((x, i) => (
@@ -116,7 +112,7 @@ export default function App() {
             </div>
           </div>
           <div className="mx-auto w-full max-w-3xl px-4 pt-2 pb-4 sm:px-6">
-            <Composer turns={chat.history.length} full={chat.full} pending={chat.pending} onSend={chat.send} onNewChat={newChat} />
+            <Composer turns={chat.history.length} full={isChatFull(chat.history)} pending={chat.waiting} onSend={(question) => void chat.send(question)} onNewChat={newChat} />
           </div>
         </main>
 
