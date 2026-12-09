@@ -1,9 +1,9 @@
 import { ChevronRight } from 'lucide-react'
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible'
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table'
 import type { PlaySourceHandler } from '@/features/player/playerStore'
 import { clock } from '@/lib/format'
 import type { Chunk, Debug, LlmCall } from '@/lib/schemas'
-import { cn } from 'cn'
 
 function seconds(milliseconds: number): string {
   return `${(milliseconds / 1000).toFixed(1)} s`
@@ -75,43 +75,41 @@ export function WhyPanel({ debug, citedSources, creatorNames, onPlay }: WhyPanel
               <p className="text-muted-foreground mb-1.5">
                 Excerpts found, closest first. Distance: 0 means the same meaning; over 0.33 counts as not covered.
               </p>
-              <div className="overflow-x-auto">
-                <table className="w-full min-w-[30rem] table-fixed text-left">
-                  <thead className="text-muted-foreground">
-                    <tr className="border-b">
-                      <th className="w-10 py-1.5 pr-2 font-medium">ID</th>
-                      <th className="py-1.5 pr-2 font-medium">Channel · video</th>
-                      <th className="w-14 py-1.5 pr-2 text-right font-medium">At</th>
-                      <th className="w-18 py-1.5 pr-2 text-right font-medium">Distance</th>
-                      <th className="w-12 py-1.5 font-medium">Used</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {debug.hits.map((hit) => {
-                      const cited = hit.sid in citedSources
-                      return (
-                        <tr key={hit.sid} className="border-b last:border-0">
-                          <td className="py-1.5 pr-2 tabular-nums">{hit.sid}</td>
-                          <td className="py-1.5 pr-2">
-                            <button
-                              type="button"
-                              className="hover:text-foreground block w-full truncate text-left underline-offset-2 hover:underline"
-                              onClick={() => onPlay(hit.chunk, hit.sid)}
-                              title={hit.chunk.title}
-                            >
-                              <span className="text-muted-foreground">{hit.chunk.creator_name} · </span>
-                              {hit.chunk.title}
-                            </button>
-                          </td>
-                          <td className="py-1.5 pr-2 text-right tabular-nums">{clock(hit.chunk.start_sec)}</td>
-                          <td className="py-1.5 pr-2 text-right tabular-nums">{hit.distance.toFixed(3)}</td>
-                          <td className={cn('py-1.5', cited ? 'font-medium' : 'text-muted-foreground')}>{cited ? 'Cited' : '—'}</td>
-                        </tr>
-                      )
-                    })}
-                  </tbody>
-                </table>
-              </div>
+              <Table className="min-w-[30rem] table-fixed text-xs">
+                <TableHeader>
+                  <TableRow className="hover:bg-transparent">
+                    <TableHead className="text-muted-foreground h-8 w-10">ID</TableHead>
+                    <TableHead className="text-muted-foreground h-8">Channel · video</TableHead>
+                    <TableHead className="text-muted-foreground h-8 w-16 text-right">At</TableHead>
+                    <TableHead className="text-muted-foreground h-8 w-20 text-right">Distance</TableHead>
+                    <TableHead className="text-muted-foreground h-8 w-14">Used</TableHead>
+                  </TableRow>
+                </TableHeader>
+                <TableBody>
+                  {debug.hits.map((hit) => {
+                    const cited = hit.sid in citedSources
+                    return (
+                      <TableRow key={hit.sid}>
+                        <TableCell className="tabular-nums">{hit.sid}</TableCell>
+                        <TableCell>
+                          <button
+                            type="button"
+                            className="hover:text-foreground block w-full truncate text-left underline-offset-2 hover:underline"
+                            onClick={() => onPlay(hit.chunk, hit.sid)}
+                            title={hit.chunk.title}
+                          >
+                            <span className="text-muted-foreground">{hit.chunk.creator_name} · </span>
+                            {hit.chunk.title}
+                          </button>
+                        </TableCell>
+                        <TableCell className="text-right tabular-nums">{clock(hit.chunk.start_sec)}</TableCell>
+                        <TableCell className="text-right tabular-nums">{hit.distance.toFixed(3)}</TableCell>
+                        <TableCell className={cited ? 'font-medium' : 'text-muted-foreground'}>{cited ? 'Cited' : '—'}</TableCell>
+                      </TableRow>
+                    )
+                  })}
+                </TableBody>
+              </Table>
             </div>
           )}
 
