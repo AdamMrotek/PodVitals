@@ -9,7 +9,7 @@
 - `frontend/src/components/ui/`: shadcn components, generated; re-add with `npx shadcn add`, don't hand-edit. Our own components live in `frontend/src/features/`. `lib/types.ts` mirrors the API section of `backend/models.py`.
 
 ## Rules
-- The database is read-only at runtime. SQL is fixed text with `?` parameters; LLM output is data, never SQL.
+- The database is read-only at runtime. Never put user or LLM text into SQL: every query is a constant string and values go in as `?` parameters (lists as one JSON array via `json_each(?)`). This blocks SQL injection.
 - Never hardcode a creator: everything comes from `config/creators.yaml`.
 - Counts and agreement are computed in code, never by the model.
 - Keep it simple: no new framework or service without a reason written in the design doc.
