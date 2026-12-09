@@ -36,15 +36,21 @@ log = logging.getLogger("podvitals")
 
 def run_turn(library: Library, question: str, history: list[Turn]) -> ChatResponse:
     debug = Debug()
-    earlier_turns = _rebuild_earlier_turns(library, history)
-    if earlier_turns is None:
-        return _plain_reply(STALE_CHAT, debug)
     try:
+        earlier_turns = _rebuild_earlier_turns(library, history)
+        if earlier_turns is None:
+            return _plain_reply(STALE_CHAT, debug)
         if earlier_turns:
             return _answer_follow_up(library, question, earlier_turns, debug)
         return _answer_first_question(library, question, debug)
     except (OpenAIError, llm.LLMError) as error:
         return _reply_to_llm_error(question, error, debug)
+    except Exception as error:
+        # Anything else (a bug, the database): still a reply and the usual log line, with what `debug`
+        # has so far. The traceback stays in the server log.
+        log.exception(json.dumps({"question": question, "error": type(error).__name__}))
+        debug.error = type(error).__name__
+        return _plain_reply(FAILED, debug)
 
 
 # The two flows -----------------------------------------------------------------------------------

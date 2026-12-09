@@ -150,7 +150,7 @@ Vite + React + TypeScript + plain shadcn/ui (`components/ui/` generated, own cod
 - **Citations:** any `S#` that wasn't in the context is removed. A doctor's stance with no valid source is dropped.
 - **Quotes:** each quote must appear in the chunk it cites, otherwise it's hidden (§4).
 - **No medical advice:** the app summarizes what the doctors said and never prescribes. There's a permanent disclaimer under every answer.
-- **Model refusal or API error:** handled with a friendly message instead of an error.
+- **Any error** (model refusal, API, database or a bug): a friendly message instead of an error; details only in the server log.
 
 ### Quality checks
 ⬜ **Not built yet.** The plan: a small test set, `eval/questions.yaml`: **about 15 questions**, each with the video I expect it to find, plus 3 questions the library can't answer ("how do I treat a broken leg?"), plus 3 three-turn chats with the expected search phrase, doctor filter and reply type ("Do they agree on IF?" → "and for women?" → *"intermittent fasting for women"*, all doctors, `overview`).

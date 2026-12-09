@@ -1,6 +1,8 @@
 """The API end to end against the real index and bge, with both LLM calls replaced by fakes."""
 
 import json
+import logging
+import sqlite3
 
 import httpx
 import pytest
@@ -10,6 +12,7 @@ from openai import RateLimitError
 from backend import chat, llm
 from backend.app import app
 from backend.models import DraftDoctor, DraftOverview, SearchPlan
+from backend.search import Library
 
 
 @pytest.fixture(scope="module")
@@ -119,3 +122,19 @@ def test_llm_failure_is_a_friendly_message(client, monkeypatch, caplog):
     assert r["debug"]["error"] == "RateLimitError (429)"  # the browser only gets the kind of error
     assert "org_secret123" not in json.dumps(r)
     assert "org_secret123" in caplog.text  # the details are in the server log
+
+
+def test_unexpected_error_still_replies_and_logs(client, fake_llm, monkeypatch, caplog):
+    def broken_search(*args, **kwargs):
+        raise sqlite3.OperationalError("disk I/O error at /secret/path")
+
+    monkeypatch.setattr(Library, "search", broken_search)
+    caplog.set_level(logging.INFO, logger="podvitals")
+    r = ask(client, "intermittent fasting")
+    assert r["answer"]["text"] == chat.FAILED and r["turn"] is None
+    assert r["debug"]["error"] == "OperationalError"
+    assert r["debug"]["search_phrase"] == "intermittent fasting"  # what ran before the error is kept
+    assert "/secret/path" not in json.dumps(r)
+    assert "/secret/path" in caplog.text  # the traceback is in the server log
+    log_lines = [json.loads(rec.message) for rec in caplog.records if rec.levelno == logging.INFO]
+    assert log_lines[-1]["answered"] is False and log_lines[-1]["error"] == "OperationalError"
