@@ -7,24 +7,24 @@ import { MAX_FOLLOW_UPS, MAX_QUESTION } from '@/lib/api'
 import { cn } from 'cn'
 
 interface Props {
-  turns: number // questions that counted so far
-  full: boolean
-  pending: boolean
+  questionsCounted: number
+  chatFull: boolean
+  waiting: boolean
   onSend: (q: string) => void
   onNewChat: () => void
 }
 
-export function Composer({ turns, full, pending, onSend, onNewChat }: Props) {
+export function Composer({ questionsCounted, chatFull, waiting, onSend, onNewChat }: Props) {
   const [text, setText] = useState('')
   const ref = useRef<HTMLTextAreaElement>(null)
   const over = text.length > MAX_QUESTION
-  const canSend = text.trim().length > 0 && !over && !pending
+  const canSend = text.trim().length > 0 && !over && !waiting
 
   useEffect(() => {
-    if (!pending) ref.current?.focus()
-  }, [pending])
+    if (!waiting) ref.current?.focus()
+  }, [waiting])
 
-  if (full) {
+  if (chatFull) {
     return (
       <div className="bg-muted/60 flex flex-col items-center justify-between gap-3 rounded-xl px-4 py-3 text-sm sm:flex-row">
         <p>That’s the end of this chat. Start a new chat to ask about something else.</p>
@@ -41,9 +41,9 @@ export function Composer({ turns, full, pending, onSend, onNewChat }: Props) {
     setText('')
   }
 
-  const left = MAX_FOLLOW_UPS + 1 - turns
+  const left = MAX_FOLLOW_UPS + 1 - questionsCounted
   const placeholder =
-    turns === 0 ? 'Ask what the doctors said about a health topic…' : `Ask a follow-up (${left} left in this chat)…`
+    questionsCounted === 0 ? 'Ask what the doctors said about a health topic…' : `Ask a follow-up (${left} left in this chat)…`
 
   return (
     <form
