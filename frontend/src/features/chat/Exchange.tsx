@@ -9,12 +9,12 @@ import type { Exchange as ExchangeData } from './chatStore'
 /** One question and its answer, error or loading state. */
 export function Exchange({
   exchange,
-  names,
+  creatorNames,
   onPlay,
   onRetry,
 }: {
   exchange: ExchangeData
-  names: Record<string, string>
+  creatorNames: Record<string, string>
   onPlay: (chunk: Chunk, sid: string) => void
   onRetry: () => void
 }) {
@@ -22,7 +22,7 @@ export function Exchange({
     <>
       <h2 className="text-lg leading-snug font-semibold tracking-tight text-balance">{exchange.question}</h2>
       {exchange.status === 'answered' ? (
-        <Answer response={exchange.response} names={names} onPlay={onPlay} onRetry={onRetry} />
+        <Answer response={exchange.response} names={creatorNames} onPlay={onPlay} onRetry={onRetry} />
       ) : exchange.status === 'failed' ? (
         <Alert variant="destructive">
           <AlertCircle />

@@ -8,12 +8,12 @@ import { cn } from 'cn'
 
 interface Props {
   library: LibraryData
-  citedVideos: Set<string>
-  playingVideo: string | null
+  citedVideoIds: Set<string>
+  playingVideoId: string | null
   onPlay: (creator: Creator, video: Video) => void
 }
 
-export function Library({ library, citedVideos, playingVideo, onPlay }: Props) {
+export function Library({ library, citedVideoIds, playingVideoId, onPlay }: Props) {
   const creators = library.status === 'ready' ? library.creators : null
   const error = library.status === 'failed' ? library.error : null
   const total = creators?.reduce((n, c) => n + c.videos.length, 0) ?? 0
@@ -35,7 +35,7 @@ export function Library({ library, citedVideos, playingVideo, onPlay }: Props) {
           </div>
         )}
         {creators?.map((c) => {
-          const cited = c.videos.filter((v) => citedVideos.has(v.id)).length
+          const cited = c.videos.filter((v) => citedVideoIds.has(v.id)).length
           return (
             <Collapsible key={c.id} className="group/creator">
               <CollapsibleTrigger className="hover:bg-muted focus-visible:ring-ring/50 flex w-full items-center gap-2 rounded-md px-2 py-2 text-left text-sm outline-none focus-visible:ring-3">
@@ -59,11 +59,11 @@ export function Library({ library, citedVideos, playingVideo, onPlay }: Props) {
                         onClick={() => onPlay(c, v)}
                         className={cn(
                           'hover:bg-muted focus-visible:ring-ring/50 flex w-full flex-col gap-0.5 rounded-md px-2 py-1.5 text-left outline-none focus-visible:ring-3',
-                          playingVideo === v.id && 'bg-muted',
+                          playingVideoId === v.id && 'bg-muted',
                         )}
                       >
                         <span className="line-clamp-2 text-[13px] leading-snug">
-                          {citedVideos.has(v.id) && (
+                          {citedVideoIds.has(v.id) && (
                             <span className="bg-foreground mr-1.5 inline-block size-1.5 -translate-y-0.5 rounded-full" aria-label="Cited in this chat" />
                           )}
                           {v.title}

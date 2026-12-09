@@ -1,5 +1,7 @@
 import { useMemo } from 'react'
 import { create } from 'zustand'
+import { useLibraryStore, type Library } from '@/features/library/libraryStore'
+import { usePlayerStore } from '@/features/player/playerStore'
 import { ApiError, ask, MAX_FOLLOW_UPS } from '@/lib/api'
 import type { ChatResponse, Chunk, Turn } from '@/lib/schemas'
 
@@ -118,4 +120,35 @@ export function citedSourcesOf(exchanges: Exchange[]): CitedSource[] {
 export function useCitedSources(): CitedSource[] {
   const exchanges = useChatStore((state) => state.exchanges)
   return useMemo(() => citedSourcesOf(exchanges), [exchanges])
+}
+
+/** Clears the chat and the player: what the "New chat" buttons do. */
+export function startNewChat(): void {
+  useChatStore.getState().reset()
+  usePlayerStore.getState().stop()
+}
+
+/** Creator id to display name: from the library, or from the cited excerpts if the library didn't load. */
+export function creatorNamesOf(library: Library, exchanges: Exchange[]): Record<string, string> {
+  const names: Record<string, string> = {}
+  if (library.status === 'ready') {
+    for (const creator of library.creators) {
+      names[creator.id] = creator.name
+    }
+  }
+  for (const exchange of exchanges) {
+    if (exchange.status !== 'answered') continue
+    for (const chunk of Object.values(exchange.response.sources)) {
+      if (!(chunk.creator_id in names)) {
+        names[chunk.creator_id] = chunk.creator_name
+      }
+    }
+  }
+  return names
+}
+
+export function useCreatorNames(): Record<string, string> {
+  const library = useLibraryStore((state) => state.library)
+  const exchanges = useChatStore((state) => state.exchanges)
+  return useMemo(() => creatorNamesOf(library, exchanges), [library, exchanges])
 }
