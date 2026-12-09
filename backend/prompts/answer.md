@@ -23,4 +23,6 @@ Reply types:
   - `quote`: a short phrase (under 20 words) copied word for word from one of those excerpts, or an empty string.
 - `message`: a short plain reply, for follow-ups that clarify, reformat or point to one source ("which video was that?"). Put the IDs it relies on in `sources`.
 
-The first question always gets an `overview`. For a follow-up, use `overview` for a new topic or claim and `message` otherwise.
+The first question always gets an `overview`. For a follow-up, decide by what the user wants:
+- `message` when they want something done with your earlier answer: list, summarize, shorten, explain it, or find its source ("a list of the foods mentioned", "which video was that?").
+- `overview` when they want the channels' views on a topic or claim your earlier answers didn't cover ("Do they agree on creatine?", "and for women?").
