@@ -2,6 +2,7 @@ import { AlertCircle, Info, Play, RotateCcw, SearchX } from 'lucide-react'
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardFooter } from '@/components/ui/card'
+import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover'
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip'
 import type { PlaySourceHandler } from '@/features/player/playerStore'
 import { clock } from '@/lib/format'
@@ -168,36 +169,71 @@ function Confidence({ stats, doctors, creatorNames }: ConfidenceProps) {
       </div>
       <div className="space-y-1.5">
         <div className="text-muted-foreground text-xs font-medium">Agreement</div>
-        <div className="flex h-2 gap-0.5 overflow-hidden rounded-full" role="img" aria-label={agreementLabel}>
-          {doctors.map((doctor) => (
-            <Tooltip key={doctor.creator_id}>
-              <TooltipTrigger asChild>
-                <span className={cn('flex-1', STANCE_STYLE[doctor.stance].background)} />
-              </TooltipTrigger>
-              <TooltipContent>
-                {nameOf(doctor.creator_id, creatorNames)}: {STANCE_STYLE[doctor.stance].label.toLowerCase()}
-              </TooltipContent>
-            </Tooltip>
-          ))}
-        </div>
+        <AgreementBar doctors={doctors} creatorNames={creatorNames} agreementLabel={agreementLabel} />
         <p className="font-medium">{stats.agreement === 'One doctor' ? 'Only one doctor' : stats.agreement}</p>
       </div>
     </div>
   )
 }
 
+interface AgreementBarProps {
+  doctors: Doctor[]
+  creatorNames: Record<string, string>
+  /** "2 supports, 1 mixed, 0 against", for screen readers. */
+  agreementLabel: string
+}
+
+/** One segment per doctor, colored by stance. A popover, not a tooltip, so it opens on tap too. */
+function AgreementBar({ doctors, creatorNames, agreementLabel }: AgreementBarProps) {
+  return (
+    <Popover>
+      <PopoverTrigger asChild>
+        <button
+          type="button"
+          className="focus-visible:ring-ring/50 block w-full cursor-pointer rounded-full py-1 outline-none hover:opacity-80 focus-visible:ring-3"
+          aria-label={`${agreementLabel}. Show each doctor’s stance`}
+        >
+          <span className="flex h-2 gap-0.5 overflow-hidden rounded-full">
+            {doctors.map((doctor) => (
+              <span key={doctor.creator_id} className={cn('flex-1', STANCE_STYLE[doctor.stance].background)} />
+            ))}
+          </span>
+        </button>
+      </PopoverTrigger>
+      <PopoverContent className="w-60 text-xs">
+        <ul className="space-y-1">
+          {doctors.map((doctor) => (
+            <li key={doctor.creator_id} className="flex items-center justify-between gap-3">
+              <span className="truncate">{nameOf(doctor.creator_id, creatorNames)}</span>
+              <span className={cn('flex shrink-0 items-center gap-1.5 font-medium', STANCE_STYLE[doctor.stance].textColor)}>
+                <span className={cn('size-1.5 rounded-full', STANCE_STYLE[doctor.stance].background)} />
+                {STANCE_STYLE[doctor.stance].label}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </PopoverContent>
+    </Popover>
+  )
+}
+
+/** A popover, not a tooltip, so it opens on tap too. */
 function ConfidenceHelp() {
   return (
-    <Tooltip>
-      <TooltipTrigger asChild>
-        <button type="button" className="text-muted-foreground hover:text-foreground rounded-full" aria-label="About these numbers">
+    <Popover>
+      <PopoverTrigger asChild>
+        <button
+          type="button"
+          className="text-muted-foreground hover:text-foreground focus-visible:ring-ring/50 rounded-full outline-none focus-visible:ring-3"
+          aria-label="About these numbers"
+        >
           <Info className="size-3.5" />
         </button>
-      </TooltipTrigger>
-      <TooltipContent className="max-w-64">
+      </PopoverTrigger>
+      <PopoverContent className="w-64 text-xs leading-relaxed">
         How much your doctors discuss this and whether they agree. Not whether it’s medically true. Counted from the cited clips, not by the AI.
-      </TooltipContent>
-    </Tooltip>
+      </PopoverContent>
+    </Popover>
   )
 }
 
