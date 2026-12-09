@@ -66,7 +66,7 @@ export function Answer({
   return (
     <div className="space-y-3">
       <div className="bg-card ring-foreground/10 rounded-xl px-4 py-3 text-[15px] leading-relaxed ring-1">
-        <p className="text-pretty">{clean(answer.text)}</p>
+        <p className="text-pretty whitespace-pre-line">{clean(answer.text)}</p>
         {answer.sources.length > 0 && (
           <div className="mt-2 flex flex-wrap gap-1.5">
             {answer.sources.map((sid) =>
