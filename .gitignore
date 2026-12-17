@@ -4,7 +4,8 @@ __pycache__/
 .ruff_cache/
 .pytest_cache/
 .env
-*.db.tmp
+# Transcripts and the index built from them: other people's content, never published.
+/data/
 frontend/node_modules/
 frontend/dist/
 Assignment*.docx
