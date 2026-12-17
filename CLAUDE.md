@@ -9,6 +9,7 @@
 - `frontend/src/components/ui/`: shadcn components, generated; re-add with `npx shadcn add`, don't hand-edit. Our own components live in `frontend/src/features/`: Zustand stores (`*Store.ts`), containers that read them (`*Panel`, `ChatThread`, `ComposerBar`, `Header`), and presentational components that only get props (each exports an `XProps` interface). `lib/schemas.ts` mirrors the API section of `backend/models.py` as Zod schemas; `lib/api.ts` checks every response against them.
 
 ## Rules
+- `data/` is git-ignored: transcripts are the creators' content. Never commit or force-add it.
 - The database is read-only at runtime. Never put user or LLM text into SQL: every query is a constant string and values go in as `?` parameters (lists as one JSON array via `json_each(?)`). This blocks SQL injection.
 - Never hardcode a creator: everything comes from `config/creators.yaml`.
 - Counts and agreement are computed in code, never by the model.

@@ -21,9 +21,11 @@ Product ideas beyond this version: [Future Product Options](./Future%20Product%2
 - **Rough auto-captions:** medical terms get misheard ("a po B" for ApoB).
 - **No speaker attribution:** in interviews a guest's words land under the channel's doctor, so the app says "on Dr A's channel", not "Dr A said".
 - **YouTube blocks frequent transcript calls,** so the data is fetched once, offline, with 2–5 s pauses.
-- **Content rights:** fine for personal use, not for a public product.
+- **Content rights:** fine for personal use, not for a public product. The repo is public, so `data/` stays out of git.
 
-*Later:* pick up new videos via RSS and run our own transcription, with a medical vocabulary for the jargon and speaker attribution for interviews ([Future Product Options](./Future%20Product%20Options:%20PodVitals.md)).
+*Next:* a bigger library and one command to update it ([Ingestion](./Design%20Doc:%20Ingestion.md), proposal).
+
+*Later:* run our own transcription, with a medical vocabulary for the jargon and speaker attribution for interviews ([Future Product Options](./Future%20Product%20Options:%20PodVitals.md)).
 
 ---
 

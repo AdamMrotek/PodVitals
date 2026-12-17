@@ -10,11 +10,15 @@ The full reasoning lives in the **[Design Doc](./Design%20Doc:%20PodVitals.md)**
 
 ## Setup
 
-Needs Python 3.12 with [uv](https://docs.astral.sh/uv/), Node 20+, and a Groq API key. The index (`data/podvitals.db`) is in the repo, so nothing has to be fetched.
+Needs Python 3.12 with [uv](https://docs.astral.sh/uv/), Node 20+, and a Groq API key.
+
+The transcripts and the index aren't in the repo, because they're the creators' content. Build your own library first. The app, the tests and the Docker build all need it.
 
 ```bash
 cp .env.example .env            # add GROQ_API_KEY
 uv sync
+uv run python fetcher/fetch_seed.py             # newest videos per channel, from YouTube
+uv run python scripts/build_index.py             # writes data/podvitals.db
 uv run uvicorn backend.app:app --reload          # API on :8000
 
 cd frontend && npm install && npm run dev        # app on http://localhost:5173
@@ -29,7 +33,7 @@ docker run --rm -p 8000:8000 --env-file .env podvitals   # http://localhost:8000
 
 Tests: `uv run pytest` (the LLM is faked; the real index and embedding model are used). `uv run pytest --llm` also runs live tests against the real models.
 
-To refresh the library: `uv run python fetcher/fetch_seed.py`, then `uv run python scripts/build_index.py`.
+To refresh the library, run the fetch and build steps again: saved videos are skipped. If YouTube blocks the fetcher, wait and re-run it.
 
 ## Architecture
 
